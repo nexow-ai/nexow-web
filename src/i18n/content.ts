@@ -21,125 +21,66 @@ export interface Step {
 }
 
 /**
- * One act of the home page's scroll story.
- *
- * `beats` are the things the act teaches, revealed one per scroll beat.
- * They are copy, not configuration — the scene decides how to draw each one.
+ * The product home page (/). English-only for now: other locales fall back to
+ * it through `useContent`, the same way `surfacePages` does.
  */
-export interface ActCopy {
-  /** Two-digit step marker, e.g. "01". */
-  step: string;
-  eyebrow: string;
-  title: string;
-  body: string;
-  beats: { label: string; detail: string }[];
-}
-
-/** See `home.art`. Keep translations about as short as the English: they sit in fixed-size SVG. */
-export interface HomeArtCopy {
-  followLabel: string;
-  bots: {
-    chrome: string;
-    watching: string;
-    fired: string;
-    source: string;
-    sourceName: string;
-    processor: string;
-    signal: string;
-    conditionTrue: string;
-    caption: string;
+export interface LandingCopy {
+  hero: {
+    /** Right-rail label for the opening screen. */
+    rail: string;
+    badge: string;
+    /** Two lines; `\n` splits them. */
+    title: string;
+    subtitle: string;
+    promptLabel: string;
+    promptPlaceholder: string;
+    send: string;
+    secondary: string;
+    note: string;
+    platforms: string[];
+    stageAlt: string;
   };
-  privacy: {
-    chrome: string;
-    scoped: string;
-    vault: string;
-    encrypted: string;
-    runtime: string;
-    sandboxed: string;
-    history: string;
-    historyValue: string;
-    connections: string;
-    leastPrivilege: string;
-    sync: string;
-    ready: string;
+  build: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    steps: { title: string; body: string }[];
+    videoAlt: string;
+    wallLabel: string;
   };
-  security: { vault: string; runtime: string; scopes: string; access: string; sync: string };
-  playground: {
-    tools: { add: string; layout: string; undo: string; lock: string; sync: string };
-    toolbar: string;
-    mosaic: string;
-    generating: string;
-    local: string;
-    outside: string;
-    clear: string;
-    streak: string;
-    days: string;
-    goal: string;
-    moodboard: string;
-    layers: string;
-    saved: string;
-    mood: { hero: string; type: string; ink: string; sky: string };
-    palette: string;
-    habits: string;
-    heatDays: string[];
-    habitsBest: string;
-    memory: string;
-    pairs: string;
-    airQuality: string;
-    good: string;
-    notes: string;
-    journal: string[];
-    orderBook: string;
-    positions: string;
-    funding: string;
-    next: string;
-    tape: string;
-    quakeMap: string;
-    magnitude: string;
-    depth: string;
-    events: string;
-    region: string;
-    chileCoast: string;
-    feltReports: string;
-    feltWindow: string;
-    feltPeak: string;
-    alerts: string;
-    tsunamiWatch: string;
-    aftershocks: string;
-    watchlist: string;
-    live: string;
-    tickers: string;
-    last: string;
-    trend: string;
-    sectors: string;
-    movers: string;
-    earnings: string;
-    soon: string;
-    etfFlows: string;
-    flowIn: string;
-    flowOut: string;
-    topStories: string;
-    ago: string;
-    headlines: string[];
-    sentiment: string;
-    bull: string;
-    neutral: string;
-    bear: string;
-    keywords: string;
-    keywordList: string[];
-    briefing: string;
-    desk: string;
-    briefingLines: string[];
-    briefingFoot: string;
-    sources: string;
-    screen: string;
-    workspacesLabel: string;
-    activeTab: string;
-    tabs: string[];
-    activeWorkspace: string;
-    workspaces: string[];
-    dock: { copilot: string; community: string; notices: string; messages: string };
+  canvas: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    /** `id` names the still in `src/assets/dashboards/<id>.*`; a tab without one is skipped. */
+    tabs: { id: string; label: string; caption: string; alt: string }[];
+    chips: string[];
   };
+  agents: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    /** `id` names the recording `public/video/home-<id>.*`. */
+    tiles: { id: string; icon: string; title: string; body: string; alt: string }[];
+  };
+  everywhere: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    surfaces: { id: 'web' | 'desktop' | 'mobile'; title: string; body: string; points: string[]; cta: string; alt: string }[];
+    mcp: string;
+    /** Alt text for the phone reel, in `PhoneReel` order. */
+    phoneScreens: string[];
+  };
+  connect: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    countLabel: string;
+    connectorsCta: string;
+    communityCta: string;
+  };
+  ctaSecondary: string;
 }
 
 export interface Faq {
@@ -584,201 +525,8 @@ export interface SiteContent {
   };
   home: {
     meta: { title: string; description: string };
-    hero: {
-      badge: string;
-      title: string;
-      /**
-       * One supporting line under the headline. Optional so a locale can
-       * ship the title alone and fall back to English via `useContent`.
-       */
-      titleKicker?: string;
-      subtitle: string;
-      ctaPrimary: string;
-      ctaSecondary: string;
-      note: string;
-      promptExample: string;
-      promptPlaceholder: string;
-      /**
-       * Starter prompts under the hero composer. Clicking one fills the
-       * textarea and re-points the launch CTA at that prompt. Optional so
-       * locales can omit them and fall back to English via `useContent` merge.
-       * `icon` is a stable `icon-paths` id (locale-agnostic); the first
-       * ten entries show up front, the rest behind “more”.
-       */
-      promptExamplesLabel?: string;
-      promptExamplesMore?: string;
-      promptExamples?: { icon: string; label: string; prompt: string }[];
-    };
-    ticker: { label: string };
-    /**
-     * Real-screenshot demo section. Optional: locales without a translation
-     * fall back to the English strings built into AppShowcase.astro.
-     * `shots` must keep the component's order: trading desk, project board, founder HQ.
-     */
-    appShowcase?: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      badge: string;
-      cta: string;
-      ctaNote: string;
-      shots: { label: string; prompt: string; alt: string; chip: string; caption: string }[];
-    };
-    trust: string;
-    stats: { n: number; prefix?: string; suffix?: string; label: string }[];
-    showcase: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      generatedBadge: string;
-      tabs: { label: string; prompt: string; caption: string }[];
-    };
-    features: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      /** Flat list used for schema / locales that have not migrated to groups yet. */
-      items: Feature[];
-      /**
-       * Optional product-area groups. Home FeatureMap uses groups for layout
-       * and resolves node copy by stable icon id (items as fallback).
-       */
-      groups?: { title: string; items: Feature[] }[];
-      /** Chrome strings for the interactive home FeatureMap explorer. */
-      map?: {
-        hint: string;
-        moreLabel: string;
-        openLabel: string;
-        closeLabel: string;
-      };
-    };
-    how: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      steps: Step[];
-    };
-    /**
-     * The home page's scroll story. Optional so a locale that has not been
-     * translated yet falls back to English through the `useContent` merge
-     * rather than shipping a half-empty page.
-     */
-    acts?: {
-      widget: ActCopy;
-      canvas: ActCopy;
-      connectors: ActCopy;
-      bots: ActCopy;
-      agents: ActCopy;
-      dao: ActCopy;
-      useCases: ActCopy;
-    };
-    automate: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      liveLabel: string;
-      soonLabel: string;
-      items: PillarItem[];
-      /** Decorative agent-harness chips shown on the Agents card. */
-      harnessChips: string[];
-      /** Decorative example prompts shown on the Copilot card. */
-      copilotPrompts: string[];
-    };
-    /**
-     * Bots & Agents deep-dive: the two kinds of teammate, a scroll-scrubbed
-     * anatomy of one run, and the use-case gallery. Optional — locales without
-     * a translation fall back to the English strings (see BotsAgents.astro).
-     */
-    botsAgents?: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      /** [bots, agents] — order matters, the component pairs them with visuals. */
-      kinds: {
-        badge: string;
-        title: string;
-        body: string;
-        points: string[];
-      }[];
-      run: {
-        eyebrow: string;
-        title: string;
-        subtitle: string;
-        /** Nudge under the diagram telling people the stages follow the scroll. */
-        hint: string;
-        /** Four inputs, in diagram order: web, socials, markets, stores. */
-        sources: string[];
-        /** Six harness pieces: model, memory, skills, tools, knowledge, triggers. */
-        harness: string[];
-        /** Four outputs, in diagram order: widgets, inbox, webhook, database. */
-        deliveries: string[];
-        sourcesLabel: string;
-        harnessLabel: string;
-        deliveriesLabel: string;
-        /** Exactly four — the diagram scrubs through them as you scroll. */
-        stages: { n: string; title: string; body: string }[];
-      };
-      cases: {
-        eyebrow: string;
-        title: string;
-        subtitle: string;
-        botLabel: string;
-        agentLabel: string;
-        items: UseCaseItem[];
-      };
-      more: {
-        title: string;
-        items: string[];
-      };
-      cta: string;
-      ctaNote: string;
-    };
-    connectors: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      /** May contain `{live}` / `{total}` — filled from the generated catalog. */
-      note: string;
-      countLabel: string;
-      groups: Record<ConnectorGroupKey, string>;
-    };
-    network: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      liveLabel: string;
-      soonLabel: string;
-      items: PillarItem[];
-      accountBadge: string;
-      accountTitle: string;
-      accountBody: string;
-      accountPoints: string[];
-      accountCta: string;
-    };
-    plans: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      cta: string;
-    };
-    privacy: {
-      eyebrow: string;
-      title: string;
-      body: string;
-      points: string[];
-      /** Standard designations — identical in every locale; only the label above them translates. */
-      certificationsLabel: string;
-      certifications: string[];
-      cta: string;
-    };
-    roadmap: {
-      eyebrow: string;
-      title: string;
-      subtitle: string;
-      shipped: string;
-      soon: string;
-      items: { status: 'shipped' | 'soon'; title: string; body: string }[];
-    };
+    /** Shared launch words: the features page reads these too. */
+    hero: { ctaPrimary: string; promptExample: string };
     faq: {
       eyebrow: string;
       title: string;
@@ -791,35 +539,8 @@ export interface SiteContent {
       primary: string;
       secondary: string;
     };
-    /**
-     * Right-rail stops on the home page. Short chrome names (Hero, Dao,
-     * Footer…), not the act headlines — those already live in the scene.
-     * Optional so locales fall back to English through `useContent`.
-     */
-    rail?: {
-      surfaces?: string;
-      hero: string;
-      widget: string;
-      canvas: string;
-      connectors: string;
-      bots: string;
-      agents: string;
-      dao: string;
-      useCases: string;
-      features: string;
-      privacy: string;
-      plans: string;
-      rewards: string;
-      faq: string;
-      footer: string;
-    };
-    /**
-     * Words drawn inside the home page's diagrams and mocks. Tickers, venue
-     * names and units stay in the markup; only readable words live here.
-     * Optional so locales fall back to English through `useContent`.
-     */
-    art?: HomeArtCopy;
   };
+  landing?: LandingCopy;
   features: {
     meta: { title: string; description: string };
     hero: { badge: string; title: string; subtitle: string };
@@ -1032,18 +753,6 @@ export interface SiteContent {
     traders: UseCaseLandingContent;
     founders: UseCaseLandingContent;
     builders: UseCaseLandingContent;
-  };
-  /** Plans billing waitlist (optional — EN defines; others inherit). */
-  waitlist?: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    placeholder: string;
-    submit: string;
-    submitting: string;
-    success: string;
-    error: string;
-    invalid: string;
   };
 }
 

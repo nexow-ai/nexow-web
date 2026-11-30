@@ -281,15 +281,6 @@ describe('compliance claims', () => {
       expect(new Set(statuses).size, `${lang} mixes certification statuses`).toBe(1);
     }
   });
-
-  it('shows the same trust marks on the home page as the security page', () => {
-    for (const lang of LANGS) {
-      const home = useContent(lang).home.privacy.certifications;
-      expect(home, `${lang} home badges drifted from /security`).toEqual(
-        compliance(lang).items.map((i) => i.standard),
-      );
-    }
-  });
 });
 
 describe('English source copy', () => {

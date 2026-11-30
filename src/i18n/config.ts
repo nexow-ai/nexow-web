@@ -41,8 +41,6 @@ export const SITE = {
   docsUrl: '/help',
   /** Marketing newsletter signup (Nuxt API on the app host). */
   newsletterUrl: 'https://x.nexow.ai/api/newsletter',
-  /** Billing / plans waitlist — same newsletter pipeline with a source tag. */
-  waitlistUrl: 'https://x.nexow.ai/api/newsletter',
   /** Contact form (Nuxt API on the app host). Routes by inquiry type server-side. */
   contactUrl: 'https://x.nexow.ai/api/contact',
   email: 'admin@nexow.ai',

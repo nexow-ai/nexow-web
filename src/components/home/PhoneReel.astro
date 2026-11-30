@@ -1,0 +1,63 @@
+---
+/**
+ * The native app in a phone frame: real screens from ../nexow-mobile cross-fading on a CSS loop.
+ * Reduced motion keeps the first screen. Alt text comes in the same order as SCREENS.
+ */
+import { Image } from 'astro:assets';
+import widgets from '../../assets/mobile/widgets.png';
+import store from '../../assets/mobile/store.png';
+import kwami from '../../assets/mobile/kwami.png';
+import messages from '../../assets/mobile/messages.png';
+import copilot from '../../assets/mobile/copilot.png';
+
+interface Props {
+  alts: string[];
+  eager?: boolean;
+  class?: string;
+}
+const { alts, eager = false, class: className = '' } = Astro.props;
+const SCREENS = [widgets, store, kwami, messages, copilot];
+const SECONDS = 3.2;
+---
+
+<div
+  class:list={['phone-reel relative mx-auto w-full max-w-[16rem] overflow-hidden rounded-[2.6rem] border-[7px] border-ink-950 bg-ink-950 shadow-2xl shadow-ink-950/30 ring-1 ring-white/10 dark:border-ink-800 dark:shadow-black/60', className]}
+  style={`aspect-ratio:${widgets.width}/${widgets.height};--reel:${SCREENS.length * SECONDS}s`}
+>
+  {
+    SCREENS.map((src, i) => (
+      <Image
+        src={src}
+        alt={alts[i] ?? ''}
+        width={Math.min(540, src.width)}
+        height={Math.round((Math.min(540, src.width) * src.height) / src.width)}
+        loading={eager && i === 0 ? 'eager' : 'lazy'}
+        class="phone-reel__screen absolute inset-0 size-full object-cover object-top"
+        style={`animation-delay:${i * SECONDS}s`}
+      />
+    ))
+  }
+</div>
+
+<style>
+  .phone-reel__screen {
+    opacity: 0;
+    animation: phone-reel var(--reel) infinite;
+  }
+  .phone-reel__screen:first-child {
+    opacity: 1;
+  }
+  /* Keyframes assume five screens: each slot is a fifth of the loop (fade in, hold, fade out). */
+  @keyframes phone-reel {
+    0% { opacity: 0; transform: scale(1.03); }
+    4% { opacity: 1; transform: scale(1); }
+    20% { opacity: 1; transform: scale(1); }
+    24% { opacity: 0; }
+    100% { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .phone-reel__screen {
+      animation: none;
+    }
+  }
+</style>

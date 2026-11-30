@@ -36,10 +36,8 @@
 
   /* The header bar, not the whole `#site-header`: the mobile menu is a
    * viewport-filling overlay inside it, so it belongs to the page's tone
-   * rather than to the band under the bar. `.world__crown` is the fade that
-   * keeps WebGL screens out of the nav — it has to flip with the band too,
-   * or it paints a white wash onto a black stripe (and the reverse). */
-  const TOP = '#site-nav, .world__crown';
+   * rather than to the band under the bar. */
+  const TOP = '#site-nav';
   const FOOT = '#tour-hud, .page-nav';
 
   let abort: AbortController | undefined;
