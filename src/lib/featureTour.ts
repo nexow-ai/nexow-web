@@ -190,7 +190,7 @@ export function mountTour(root: HTMLElement): () => void {
     helix.position.y = current * RISE;
     for (const [j, c] of cards.entries()) {
       const d = Math.abs(j - current);
-      const o = Math.max(0, 1 - d * 0.45);
+      const o = Math.max(0, 1 - d * 0.6);
       c.group.visible = o > 0.01;
       c.group.scale.setScalar(1 + 0.12 * Math.max(0, 1 - d));
       c.mat.opacity = o;
@@ -221,11 +221,11 @@ export function mountTour(root: HTMLElement): () => void {
     camera.aspect = w / h;
     const narrow = camera.aspect < 0.9;
     const tan = Math.tan((camera.fov * Math.PI) / 360);
-    // Far enough that the front card takes ~half the width (most of it on a phone) and ~40% of the height.
-    const dist = Math.max(3.8 / ((narrow ? 0.85 : 0.48) * 2 * tan * camera.aspect), 2.6 / (0.42 * 2 * tan));
+    // Far enough that the front card takes ~half the width (70% on a phone) and ~40% of the height.
+    const dist = Math.max(3.8 / ((narrow ? 0.7 : 0.48) * 2 * tan * camera.aspect), 2.6 / (0.42 * 2 * tan));
     const vh = 2 * dist * tan;
-    // Desktop: the card sits right of the copy panel. Phone: above the bottom sheet.
-    camera.position.set(narrow ? 0 : -0.12 * vh * camera.aspect, narrow ? -0.1 * vh : 0.04 * vh, RADIUS + dist);
+    // Desktop: the card sits right of the copy panel. Phone: between the chips and the bottom sheet.
+    camera.position.set(narrow ? 0 : -0.12 * vh * camera.aspect, narrow ? -0.12 * vh : 0.04 * vh, RADIUS + dist);
     camera.updateProjectionMatrix();
     dirty = true;
   };

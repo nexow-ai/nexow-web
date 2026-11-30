@@ -64,7 +64,7 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
       <span class="tour-hotspot" data-tour-hotspot aria-hidden="true"></span>
 
       <div class="tour-head container-page">
-        <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-900/10 bg-white/80 px-3 py-1 font-mono text-xs font-medium uppercase tracking-wider text-ink-700 backdrop-blur dark:border-white/10 dark:bg-white/[0.04] dark:text-ink-300">
+        <span class="tour-badge inline-flex items-center gap-1.5 rounded-full border border-ink-900/10 bg-white/80 px-3 py-1 font-mono text-xs font-medium uppercase tracking-wider text-ink-700 backdrop-blur dark:border-white/10 dark:bg-white/[0.04] dark:text-ink-300">
           {badgeIcon && <Icon name={badgeIcon} class="size-3.5 shrink-0" />}
           {t.hero.badge}
         </span>
@@ -408,11 +408,13 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
   .feature-tour[data-3d] .tour-title {
     font-size: clamp(1.75rem, 3.6vw, 3rem);
   }
-  .feature-tour[data-3d] .tour-sub,
+  /* The copy panel needs the room; the subtitle stays for the list and for search. */
+  .feature-tour[data-3d] .tour-sub {
+    display: none;
+  }
   .feature-tour[data-3d] .tour-hint {
     transition: opacity 0.4s;
   }
-  .feature-tour[data-3d][data-scrolled] .tour-sub,
   .feature-tour[data-3d][data-scrolled] .tour-hint {
     opacity: 0;
   }
@@ -545,12 +547,21 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
     display: none;
   }
 
+  /* Phone: a compact head and sheet leave the middle band to the 3D card. */
   @media (max-width: 47.99rem) {
-    .feature-tour[data-3d] .tour-sub {
-      display: none;
+    .feature-tour[data-3d] .tour-head {
+      padding-top: 5rem;
     }
+    .feature-tour[data-3d] .tour-badge,
     .feature-tour[data-3d] .tour-hint {
       display: none;
+    }
+    .feature-tour[data-3d] .tour-title {
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+    .feature-tour[data-3d] .tour-chips {
+      margin-top: 1rem;
     }
     .feature-tour[data-3d] .tour-chips {
       flex-wrap: nowrap;
@@ -562,7 +573,7 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
       right: 1rem;
       width: auto;
       bottom: 5.5rem;
-      max-height: 44svh;
+      max-height: 40svh;
       padding: 1rem;
     }
     .feature-tour[data-3d] .tour-arrows {
