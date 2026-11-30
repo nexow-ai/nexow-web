@@ -374,11 +374,7 @@ html:not(.dark) .chrome-invert {
  * tint what is behind them.
  * ------------------------------------------------------------------ */
 .tone-invert {
-  /* Above the world. `.world` is a positioned `z-index: 0` stacking context,
-   * which paints over the backgrounds of non-positioned blocks that follow it
-   * in the DOM — so an unpositioned wrapper had the world's fixed canvas
-   * drawing straight through its ground. Positioning it puts the band on top,
-   * where a later sibling belongs. */
+  /* Positioned so the band paints over the fixed DotField behind the page. */
   position: relative;
   z-index: 1;
 }
@@ -452,16 +448,6 @@ html:not(.dark) .tone-invert {
   .dark body {
     background-color: var(--color-ink-950);
     color: var(--color-ink-200);
-  }
-
-  /* Home world owns the page through the footer — don't flash the marketing
-   * white under a transparent canvas at the bottom of the document. */
-  html[data-world] body {
-    background-color: #ffffff !important;
-  }
-
-  html[data-world].dark body {
-    background-color: #000000 !important;
   }
 
   /*
@@ -763,7 +749,7 @@ html:not(.dark) .tone-invert {
  * ------------------------------------------------------------------ */
 :root {
   --page-slide: 1;
-  /* Inline direction for scroll-driven travel; see `.act`. */
+  /* Inline direction for scroll-driven travel. */
   --dir: 1;
 }
 [dir='rtl'] {
@@ -1192,39 +1178,6 @@ html.dark .theme-glyph-light {
   .tour-toggle {
     display: none;
   }
-}
-
-/* ------------------------------------------------------------------ *
- * Header over the world.
- *
- * `/` opens straight into `components/world/World.astro`. The world follows
- * the page theme, so the header's own light and dark chrome are already right
- * over it; the only case left is a page with no JavaScript, below.
- * ------------------------------------------------------------------ */
-/* No backdrop blur over the world. A blur re-samples whatever is behind it on
- * every frame that backdrop changes, and the canvas changes every frame — so
- * the header pill was a full-width blur pass per frame for the length of the
- * story. The pill is 92–95% opaque; the blur was never visible through it.
- * Unlayered, so it beats the `backdrop-blur-md` utility the header toggles. */
-html[data-world] #site-nav {
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-}
-
-/* Without JavaScript there is no `.is-scrolled` to switch on, so the header can
- * never know which surface it is over. Give it its solid pill from the start
- * instead: legible over the world at the top and over the page at the bottom,
- * which the transparent state cannot be at both ends. */
-html[data-world]:not(.js) #site-nav {
-  border-color: color-mix(in oklab, var(--color-ink-900) 10%, transparent);
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(12px);
-  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-}
-
-html[data-world]:not(.js).dark #site-nav {
-  border-color: rgba(255, 255, 255, 0.1);
-  background: color-mix(in oklab, var(--color-ink-900) 92%, transparent);
 }
 
 /* Marquee for the connector / ticker strip. */
