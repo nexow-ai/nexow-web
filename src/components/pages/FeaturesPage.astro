@@ -13,6 +13,7 @@ import { type Lang } from '../../i18n/config';
 import { useContent } from '../../i18n/content';
 import { en } from '../../i18n/locales/en';
 import { getPageBadgeIcon } from '../../i18n/page-badge-icons';
+import { localizePath } from '../../i18n/utils';
 import { featureItemAppHref } from '../../lib/appDeepLinks';
 import Layout from '../../layouts/Layout.astro';
 import AppVideo from '../AppVideo.astro';
@@ -76,7 +77,7 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
           <button type="button" class="tour-arrow" data-tour-next aria-label={t.labels.next}>
             <Icon name="arrow" class="size-4 rtl:rotate-180" />
           </button>
-          <a href="#cta" class="tour-top__skip">{t.labels.skip}</a>
+          <a href={localizePath('/connectors', lang)} class="tour-top__skip">{t.labels.skip}</a>
         </div>
       </div>
 
