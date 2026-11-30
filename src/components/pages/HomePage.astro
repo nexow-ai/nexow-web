@@ -6,6 +6,7 @@
  */
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
+import { existsSync } from 'node:fs';
 import { SITE, type Lang } from '../../i18n/config';
 import { useContent } from '../../i18n/content';
 import { en } from '../../i18n/locales/en';
@@ -13,6 +14,7 @@ import { localizePath } from '../../i18n/utils';
 import { CONNECTOR_LIVE_COUNT } from '../../data/connectors';
 import livePlanet from '../../assets/dashboards/live-planet.jpeg';
 import perpDesk from '../../assets/dashboards/perp-desk.jpeg';
+import kwamiStill from '../../assets/stills/web-copilot.jpeg';
 import Layout from '../../layouts/Layout.astro';
 import AppVideo from '../AppVideo.astro';
 import Button from '../Button.astro';
@@ -39,6 +41,13 @@ const covers = Object.values(
 ).map((m) => m.default);
 const half = Math.ceil(covers.length / 2);
 const wall = [covers.slice(0, half), covers.slice(half)];
+
+// A slot shows media only once it has some: its recording (same check as AppVideo) or a still.
+// Until then it renders its copy alone, never an empty "Recording coming soon" card.
+const recorded = (slug: string) =>
+  existsSync(`public/video/${slug}.mp4`) && existsSync(`public/video/${slug}.webm`);
+const TILE_STILL: Partial<Record<string, ImageMetadata>> = { kwami: kwamiStill };
+const buildMedia = recorded('home-build');
 
 const SURFACE = {
   // The cards reuse the canvas tabs' clips of the same screens.
@@ -107,10 +116,10 @@ const sections = [
   <Hero lang={lang} />
 
   <section id="build" class="relative overflow-x-clip py-24 sm:py-32">
-    <div class="container-page grid items-center gap-12 lg:grid-cols-[2fr_3fr]">
+    <div class:list={['container-page grid items-center gap-12', buildMedia && 'lg:grid-cols-[2fr_3fr]']}>
       <div>
-        <SectionHeading eyebrow={l.build.eyebrow} title={l.build.title} subtitle={l.build.subtitle} align="left" />
-        <ol class="reveal-stagger mt-8 space-y-5">
+        <SectionHeading eyebrow={l.build.eyebrow} title={l.build.title} subtitle={l.build.subtitle} align={buildMedia ? 'left' : 'center'} class={buildMedia ? '' : 'mx-auto'} />
+        <ol class:list={['reveal-stagger mt-8', buildMedia ? 'space-y-5' : 'mx-auto grid max-w-5xl gap-6 sm:grid-cols-3']}>
           {
             l.build.steps.map((s, i) => (
               <li class="reveal flex gap-4">
@@ -126,9 +135,13 @@ const sections = [
           }
         </ol>
       </div>
-      <div class="reveal" data-motion="rise">
-        <AppVideo slug="home-build" alt={l.build.videoAlt} frame="browser" title="x.nexow.ai" />
-      </div>
+      {
+        buildMedia && (
+          <div class="reveal" data-motion="rise">
+            <AppVideo slug="home-build" alt={l.build.videoAlt} frame="browser" title="x.nexow.ai" />
+          </div>
+        )
+      }
     </div>
 
     <p class="container-page mt-20 text-center font-mono text-xs uppercase tracking-widest text-ink-500 dark:text-ink-400">{l.build.wallLabel}</p>
@@ -186,7 +199,9 @@ const sections = [
                   <h3 class="mt-4 text-xl font-semibold text-ink-950 dark:text-white">{tile.title}</h3>
                   <p class="mt-2 text-ink-600 dark:text-ink-300">{tile.body}</p>
                 </div>
-                <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" class="mt-auto" />
+                {(recorded(`home-${tile.id}`) || TILE_STILL[tile.id]) && (
+                  <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={TILE_STILL[tile.id]} class="mt-auto" />
+                )}
               </article>
             ))
           }
