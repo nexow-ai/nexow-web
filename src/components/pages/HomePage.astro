@@ -204,7 +204,7 @@ const sections = [
                 </div>
                 {(recorded(`home-${tile.id}`) || TILE_STILL[tile.id]) && (
                   <div class="relative mt-auto">
-                    <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={TILE_STILL[tile.id]} sound={tile.id === 'kwami'} />
+                    <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={TILE_STILL[tile.id]} />
                     {recorded(`home-${tile.id}`) && (
                       <span
                         class="pointer-events-none absolute inset-0 hidden place-items-center transition-opacity duration-300 group-hover:opacity-0 group-focus-within:opacity-0 [@media(hover:hover)]:grid"
