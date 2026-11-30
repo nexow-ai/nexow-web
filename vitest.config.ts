@@ -34,6 +34,10 @@ export default getViteConfig({
         // One-off translation payloads + the driver that injects them.
         'scripts/community-i18n/inject.mjs',
         'scripts/community-i18n/[a-z][a-z].mjs',
+        // Operator CLIs that drive ffmpeg, git or a real browser — run by hand, not by tests.
+        'scripts/encode-videos.mjs',
+        'scripts/sync-dev-with-main.mjs',
+        'scripts/record/**',
       ],
       thresholds: {
         lines: 100,
