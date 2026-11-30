@@ -42,7 +42,7 @@ const hrefMarketplace = panelAppUrl('marketplace');
 const hrefDao = communityAppUrl({ tab: 'dao' });
 
 /** Stable glyph kinds aligned with `en` proposal order (tag copy is localized). */
-const BALLOT_KINDS = ['treasury', 'rewards', 'roadmap', 'governance', 'fees', 'moderation'] as const;
+const BALLOT_KINDS = ['treasury', 'rewards', 'roadmap', 'governance', 'treasury', 'moderation'] as const;
 const hrefClaim = claimHandleAppUrl();
 
 const sections = [
@@ -468,7 +468,7 @@ const sections = [
           <p class="mt-4 max-w-xl text-sm leading-relaxed text-ink-400">{t.dao.body}</p>
           <div class="mt-8 flex flex-wrap items-center gap-3">
             <Button href={hrefDao} size="lg" variant="outline" external iconRight="arrow">
-              {t.dao.eyebrow}
+              {t.dao.cta}
             </Button>
             <SolanaBadge />
           </div>

@@ -8,6 +8,7 @@
  * Needs ffmpeg. Each file must stay well under Cloudflare Pages' 25 MiB limit (we cap at 8 MB),
  * and posters under the 400 KB raster budget enforced by tests/build.
  * Slugs ending in "-phone" are scaled for portrait (720 wide); everything else 1280 wide.
+ * Audio is kept when the capture has it (Opus in webm, AAC in mp4); pass `sound` to AppVideo.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
@@ -39,16 +40,16 @@ for (const file of files) {
 
   // Raise the CRF until each file fits the budget.
   for (const [ext, codec, crfs] of [
-    ['webm', ['-c:v', 'libvpx-vp9', '-b:v', '0', '-row-mt', '1'], [34, 38, 42, 46]],
+    ['webm', ['-c:v', 'libvpx-vp9', '-b:v', '0', '-row-mt', '1', '-c:a', 'libopus', '-b:a', '96k'], [34, 38, 42, 46]],
     [
       'mp4',
-      ['-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'],
+      ['-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '128k'],
       [26, 29, 32, 35],
     ],
   ]) {
     const out = join(OUT, `${slug}.${ext}`);
     for (const crf of crfs) {
-      ff(['-i', input, '-an', '-vf', vf, ...codec, '-crf', String(crf), out]);
+      ff(['-i', input, '-vf', vf, ...codec, '-crf', String(crf), out]);
       if (statSync(out).size <= MAX_BYTES) break;
     }
     const kb = Math.round(statSync(out).size / 1024);

@@ -175,7 +175,7 @@ export const en: SiteContent = {
       note: 'Free account · 100K AI credits to start · No card needed',
       platforms: ['Web', 'macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP'],
       stageAlt:
-        'Nexow on the web: a live canvas with a world map of air traffic beside a BTC candlestick chart',
+        'Nexow on the web: a live crypto heatmap, a Fear & Greed gauge, stablecoin supply and a Solana token desk',
     },
     build: {
       eyebrow: 'Build',
@@ -197,28 +197,52 @@ export const en: SiteContent = {
         'Drag, resize, group and wire widgets together. Sketch on the whiteboard beside them. Invite your team and watch their cursors move.',
       tabs: [
         {
+          id: 'world-events',
+          label: 'World events',
+          caption: 'Every attack, battle, quake and tsunami since 2000 on a 3D globe, with Street View and the Wikipedia story one click away.',
+          alt: 'A 3D globe of world events since 2000: a search for Israel, a zoom into its events, then the Passover massacre card, its Street View and its Wikipedia summary',
+        },
+        {
+          id: 'live-planet',
+          label: 'Live planet',
+          caption: 'Every earthquake in the last 24 hours, the ISS overhead right now and a rain radar you can scrub through.',
+          alt: 'A live planet screen: an earthquake explorer on a world map, an ISS tracker and an animated rain radar',
+        },
+        {
+          id: 'weather-sky',
+          label: 'Weather & sky',
+          caption: 'Forecast, air quality, the aurora oval, golden hour and the moon, all live.',
+          alt: 'A weather and sky screen: forecast, air quality, aurora oval, golden hour and moon phase widgets',
+        },
+        {
+          id: 'crypto-market',
+          label: 'Crypto market',
+          caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
+          alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perp desk',
+          caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
+          alt: 'A perpetuals desk: order-book depth with a live tape, Hyperliquid perps with funding and open interest, and a cross-exchange spread chart',
+        },
+        {
+          id: 'personal-finance',
+          label: 'Personal finance',
+          caption: 'Net worth, subscriptions, a loan calculator and a currency converter with alerts.',
+          alt: 'A personal finance screen: net worth trend, monthly subscriptions, a loan calculator and a USD to EUR converter',
+        },
+        {
+          id: 'creative-studio',
+          label: 'Creative studio',
+          caption: 'A sketch pad, a 16-step drum machine and a colour palette generator.',
+          alt: 'A creative screen: a sketch pad with a rainbow drawing, a drum pad sequencer and a colour palette generator',
+        },
+        {
           id: 'quant-desk',
           label: 'Quant desk',
           caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
           alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
-        },
-        {
-          id: 'world-map',
-          label: 'Live world map',
-          caption: 'Global air traffic on a satellite map, beside a live BTC candlestick chart.',
-          alt: 'A world map of live air traffic next to a BTC candlestick chart with volume',
-        },
-        {
-          id: 'order-flow',
-          label: 'Order flow',
-          caption: 'A footprint chart with bid and ask volume, CVD and open interest, next to a portfolio risk monitor.',
-          alt: 'A BTC perpetual footprint chart with delta, CVD and open interest beside a portfolio correlation and risk monitor',
-        },
-        {
-          id: 'volatility',
-          label: 'Volatility & macro',
-          caption: 'An options volatility read in plain words, this week’s macro calendar and currency strength.',
-          alt: 'An implied-volatility dashboard with plain-language readings, an economic calendar and a currency strength chart',
         },
         {
           id: 'newsroom',
@@ -517,33 +541,34 @@ export const en: SiteContent = {
       ],
     },
     dao: {
-      eyebrow: 'Governance',
-      badge: 'Coming soon',
-      title: 'Own the roadmap with the Nexow DAO.',
+      eyebrow: 'DAO',
+      badge: 'On devnet',
+      title: 'Use Nexow with it. Steer Nexow with it.',
       subtitle:
-        'NXW is the Solana utility token for governance, treasury, buying credits, and random rewards. Dry mint August 14, 2026 — 20M hard cap.',
+        'NXW is Nexow’s utility and governance token on Solana. Spend it on AI credits, goods and services; hold it to propose and vote on the roadmap and the treasury.',
       body:
-        'The DAO tab is already in the community panel as a teaser — real ballots, treasury and creator rewards land next. Until then, reputation and medals are live so early makers start ahead.',
+        'NXW was minted on Solana devnet on August 14, 2026, and the DAO is being tested there now. Mainnet has no date yet; ballots, the treasury and NXW rewards switch on with it. 20M hard cap. Earn it by building: reputation and medals are already live, so early makers start ahead.',
+      cta: 'Open the DAO tab',
       pillars: [
         {
+          icon: 'store',
+          title: 'Goods & services',
+          body: 'Pay for goods and services across Nexow. Utility NXW is minted when you earn it and burned when you spend it.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'AI credits',
+          body: 'Swap NXW for the same credits that generate and refine your widgets.',
+        },
+        {
           icon: 'vote',
-          title: 'Governance',
-          body: 'Propose features and vote in public. NXW is how the roadmap gets decided — not a slide deck in private.',
+          title: 'Propose & vote',
+          body: 'Hold NXW to put features, connectors and rules on the ballot, then vote in public.',
         },
         {
           icon: 'vault',
           title: 'Treasury',
-          body: 'Steer a shared treasury: bounties, grants, and whatever the ballots fund next.',
-        },
-        {
-          icon: 'store',
-          title: 'Goods & services',
-          body: 'Utility NXW is minted and burned when you spend it on goods and services across Nexow.',
-        },
-        {
-          icon: 'sparkles',
-          title: 'Credits & drops',
-          body: 'Spend NXW on AI credits, or catch random rewards when the DAO feels generous.',
+          body: 'Ballots decide what the shared treasury funds: bounties, grants and creator pools.',
         },
       ],
       previewTitle: 'First ballots',
@@ -555,10 +580,11 @@ export const en: SiteContent = {
         { title: 'Revenue share for marketplace creators', tag: 'Rewards', pct: 87, votes: 512 },
         { title: 'Open-source the widget runtime', tag: 'Roadmap', pct: 64, votes: 289 },
         { title: 'Lower the NXW proposal threshold to 1,000', tag: 'Governance', pct: 58, votes: 203 },
-        { title: 'Cut Solana marketplace fees to 2.5%', tag: 'Fees', pct: 81, votes: 456 },
+        { title: 'Fund a creator grant pool from the treasury', tag: 'Treasury', pct: 81, votes: 456 },
         { title: 'Elect community research board moderators', tag: 'Moderation', pct: 69, votes: 318 },
       ],
-      footer: 'Shaped in the open with the community — details land in the DAO tab first.',
+      footer:
+        'Shaped in the open — details land in the DAO tab first. NXW is a utility token: it is not a share in Nexow and pays no dividends.',
     },
     cta: {
       title: 'Claim your @handle and ship something.',
@@ -753,75 +779,425 @@ export const en: SiteContent = {
     meta: {
       title: 'Features — Nexow',
       description:
-        'Explore every Nexow surface: widgets, canvas, toolbar and dock, connectors and social apps, bots and agents, community and realtime chat, marketplace, account, themes and settings.',
+        'Every Nexow feature in one 3D tour: AI-built widgets, the live canvas, Copilot and Kwami, bots and agents, connections, community, marketplace and apps for every screen.',
     },
     hero: {
       badge: 'Features',
-      title: 'The whole app, surface by surface',
-      subtitle:
-        'Nexow is a widget canvas with a full product around it — side panels for account, community, marketplace, library, bots, agents, connectors, themes and settings, plus a toolbar and dock that keep the chrome configurable.',
+      title: 'Everything Nexow does, in one tour',
+      subtitle: 'Every feature, the newest included. Each card shows the real app and walks you through how it works.',
+      hint: 'Scroll, drag or use ← →',
     },
-    groups: [
+    labels: {
+      prev: 'Previous feature',
+      next: 'Next feature',
+      tryIt: 'Try it',
+      new: 'New',
+      chapters: 'Chapters',
+      steps: 'How it works',
+      skip: 'Skip the tour',
+    },
+    chapters: [
       {
-        title: 'Widgets',
-        body: 'Describe what you want. Nexow turns it into a working, inspectable widget.',
+        id: 'build',
+        title: 'Build',
+        body: 'Describe it. Nexow plans it, writes it, runs it and checks it.',
         items: [
-          { icon: 'sparkles', title: 'Plain-language codegen', body: 'Describe a widget and Nexow generates its full source with Claude — moodboards, planners, games, feeds, charts, tables and custom tools.' },
-          { icon: 'wand', title: 'Refine by conversation', body: 'Change anything by asking. “Make it warmer”, “add a streak calendar”, “turn this into a game” — Nexow edits the widget in place.' },
-          { icon: 'history', title: 'Versioned & inspectable', body: 'Every generation is versioned with logs. Roll back, compare, and read the exact source running in each widget.' },
-          { icon: 'shield', title: 'Sandboxed runtime', body: 'Widgets execute in isolated iframes with a strict boundary — generated code can render and fetch, but can’t touch your workspace or other widgets.' },
-          { icon: 'library', title: 'Reusable library', body: 'Save any widget to your library and drop it into any dashboard in one click — versions and logs stay with it.' },
+          {
+            id: 'codegen',
+            icon: 'sparkles',
+            still: 'features/codegen',
+            title: 'Describe it, get a live widget',
+            body: 'One sentence, a screenshot, a file or a Claude artifact becomes a running widget. The plan and the code stream in, and Nexow checks the result before you use it.',
+            steps: [
+              { title: 'Describe it', body: '“A neon synthwave weather station for Tokyo…”, one sentence, sent from an empty screen.', at: [36, 72], t: 2.4 },
+              { title: 'Watch it build', body: 'It probes the live forecast API, plans the files and writes them while you watch.', at: [32, 55], t: 6.6 },
+              { title: 'Use it live', body: 'Tokyo’s real forecast drives the sky, the rain and tomorrow’s glowing temperature line.', at: [58, 37], t: 14.4 },
+            ],
+          },
+          {
+            id: 'verified-builds',
+            icon: 'check',
+            still: 'features/verified-builds',
+            isNew: true,
+            title: 'Verified builds',
+            body: 'The builder calls the real endpoint while it writes, a verifier re-probes anything it skipped, and a crash in the first 45 seconds buys one automatic fix.',
+            steps: [
+              { title: 'Probe the URL', body: 'Before it trusts an API’s shape, the builder fetches it: here, Open-Meteo answers 200.', at: [32, 55], t: 0 },
+              { title: 'Verify the result', body: 'A verifier re-checks the finished build and reports what it found.', at: [24, 58], t: 1.8 },
+              { title: 'Repair itself', body: 'A crash right after launch buys one automatic fix: Nexow traces it and patches only what broke.', at: [33, 23], t: 3.8 },
+            ],
+          },
+          {
+            id: 'versions',
+            icon: 'history',
+            title: 'Versions with provenance',
+            body: 'Builds survive disconnects and retries, every version records where it came from, and lint and runtime issues land in the chat instead of a console.',
+            steps: [
+              { title: 'Every version, kept', body: 'Roll back or compare any generation, with the chat that made it.', at: [28, 35] },
+              { title: 'Know where it came from', body: 'Each version records the prompt and the version it grew from.', at: [65, 55] },
+              { title: 'Issues in the chat', body: 'Lint and runtime errors arrive as messages you can act on.', at: [45, 80] },
+            ],
+          },
+          {
+            id: 'starters',
+            icon: 'library',
+            still: 'widgets/world-clock',
+            isNew: true,
+            title: 'Starter widgets',
+            body: 'A new account opens on an Examples workspace: ten finished widgets, each with the real chat that built it and its version history.',
+            steps: [
+              { title: 'Open the Examples', body: 'Ten working widgets are waiting on your first screen.', at: [50, 47] },
+              { title: 'See how it was built', body: 'Each one carries the conversation and the versions behind it.', at: [50, 85] },
+              { title: 'Make it yours', body: 'Remix any of them by asking for a change.', at: [50, 12] },
+            ],
+          },
+          {
+            id: 'sandbox',
+            icon: 'shield',
+            title: 'Sandboxed runtime',
+            body: 'Widgets run in isolated frames. Generated code can render and fetch, but it can’t touch your workspace, your keys or other widgets.',
+            steps: [
+              { title: 'Isolated by default', body: 'Every widget gets its own sandboxed frame.', at: [30, 35] },
+              { title: 'Scoped data', body: 'Connector access is limited to what each widget needs.', at: [70, 65] },
+            ],
+          },
         ],
       },
       {
-        title: 'Workspace',
-        body: 'A free-form canvas with chrome that stays configurable.',
+        id: 'canvas',
+        title: 'Canvas',
+        body: 'One free-form canvas for everything you run, shared live with your team.',
         items: [
-          { icon: 'layers', title: 'Canvas, workspaces & screens', body: 'Arrange widgets on a themed free-form canvas, group them into workspaces and screens, and switch between setups instantly.' },
-          { icon: 'link', title: 'Groups & Links', body: 'Bundle widgets into groups with mosaic or tab layouts, and wire widgets together with Links — one-way or two-way pipes that stream one widget’s data into another.' },
-          { icon: 'sliders', title: 'Toolbar', body: 'A configurable tray under the header: add widget, auto-layout, screenshot, undo/redo, lock, color mode, credits and cloud sync — show or hide each action.' },
-          { icon: 'grid', title: 'Dock', body: 'A draggable glass pill for Copilot, panel shortcuts, notifications and messages. Customize which items appear, resize it, and let it auto-hide into a puck when idle.' },
-          { icon: 'bolt', title: 'Interactive by default', body: 'Widgets keep state, react to events, subscribe to data and update live — your workspace stays a working tool, not a static mockup.' },
+          {
+            id: 'canvas',
+            icon: 'layers',
+            still: 'dashboards/quant-desk',
+            title: 'Canvas, screens and workspaces',
+            body: 'Drag, resize and group widgets on a themed canvas, organise them into screens and workspaces, and reach all of it with ⌘K.',
+            steps: [
+              { title: 'Arrange freely', body: 'Drag and resize; groups snap into mosaic or tab layouts.', at: [68, 30] },
+              { title: 'Switch screens', body: 'Screens and workspaces keep separate setups one click apart.', at: [12, 3] },
+              { title: '⌘K for everything', body: 'Search widgets, screens, panels and actions from the keyboard.', at: [50, 55] },
+            ],
+          },
+          {
+            id: 'links',
+            icon: 'link',
+            still: 'dashboards/perp-desk',
+            isNew: true,
+            title: 'Links between widgets',
+            body: 'Everything a widget can be wired to sits behind one search box: other widgets, connections, bots and agents. Describe the wiring in plain words, then fire a test event through it.',
+            steps: [
+              { title: 'Search what to wire', body: 'Widgets, connections, bots and agents in one list.', at: [30, 22] },
+              { title: 'Describe the wiring', body: '“Send the selected coin to the spread chart.”', at: [76, 62] },
+              { title: 'Test the pipe', body: 'Fire a real event and see which end is broken.', at: [76, 88] },
+            ],
+          },
+          {
+            id: 'whiteboard',
+            icon: 'pen',
+            still: 'dashboards/creative-studio',
+            title: 'Whiteboard',
+            body: 'Stickies, flowcharts and connectors drawn right next to your live widgets.',
+            steps: [
+              { title: 'Sketch beside your data', body: 'Draw on the canvas without leaving your widgets.', at: [25, 50] },
+              { title: 'Shapes and connectors', body: 'Flowcharts and stickies snap together.', at: [38, 30] },
+            ],
+          },
+          {
+            id: 'live-screens',
+            icon: 'users',
+            still: 'dashboards/live-planet',
+            isNew: true,
+            title: 'Live screens',
+            body: 'Turn a screen into a live session and invite your contacts. Everyone sees the same widgets, each other’s cursors, and every move, resize and prompt as it lands. Nobody needs a plan to join.',
+            steps: [
+              { title: 'Go live', body: 'Turn any screen into a shared session.', at: [25, 3] },
+              { title: 'Invite contacts', body: 'They join from your invite, on any plan.', at: [94, 3] },
+              { title: 'Build together', body: 'Cursors, moves and prompts appear for everyone at once.', at: [56, 40] },
+            ],
+          },
+          {
+            id: 'recorder',
+            icon: 'play',
+            still: 'dashboards/newsroom',
+            isNew: true,
+            title: 'Recorder with a camera bubble',
+            body: 'Record up to ten minutes of your canvas from the toolbar, with your webcam composited in as a draggable bubble. Then save it, share it or publish it.',
+            steps: [
+              { title: 'Hit record', body: 'Start from the toolbar; a floating bar keeps the controls close.', at: [86, 3] },
+              { title: 'Add your face', body: 'Drag the camera bubble anywhere on the canvas.', at: [80, 80] },
+              { title: 'Save, share or publish', body: 'Decide what happens to the clip when you stop.', at: [50, 50] },
+            ],
+          },
+          {
+            id: 'dock',
+            icon: 'grid',
+            still: 'dashboards/personal-finance',
+            title: 'Dock, toolbar and presets',
+            body: 'The dock folds into a puck when idle, toolbar presets arrange the canvas in one click, and small tips teach the deep features as you go.',
+            steps: [
+              { title: 'Toolbar presets', body: 'Arrange the whole canvas in one click.', at: [90, 2] },
+              { title: 'A dock that steps aside', body: 'Copilot, panels and messages, folding into a puck when idle.', at: [1, 40] },
+            ],
+          },
         ],
       },
       {
-        title: 'Connectors',
-        body: 'Live data from markets, databases, wallets and social apps.',
+        id: 'agents',
+        title: 'Agents',
+        body: 'Copilot, Kwami, bots and agents that keep working after you close the tab.',
         items: [
-          { icon: 'plug', title: '90 live connectors', body: 'Databases, markets, wallets and web services — Postgres, ClickHouse, Qdrant, OANDA, Binance, Coinbase, MetaMask, Ledger, Polygon, Kalshi and more.' },
-          { icon: 'globe', title: 'Social media integrations', body: 'Connect X, YouTube, Discord, Telegram, Reddit, Bluesky, Mastodon, Lemmy, Dev.to and Hacker News so widgets can read and react to the feeds you already use.' },
-          { icon: 'signal', title: 'Browser-direct where possible', body: 'Where CORS allows, authenticated calls run straight from your browser and bypass our proxy entirely.' },
-          { icon: 'database', title: 'Local state too', body: 'Many widgets need no external data at all: games, planners, moodboards and private trackers can live in the browser until you choose to sync.' },
+          {
+            id: 'copilot',
+            icon: 'chat',
+            still: 'mobile/copilot',
+            title: 'Copilot crew',
+            body: 'Up to eight agents in parallel. They search the web, read your data, build widgets and keep going in the background, with a tab for each conversation.',
+            steps: [
+              { title: 'Ask anything', body: '“What moved markets today?” starts a run.', at: [50, 44] },
+              { title: 'Parallel tabs', body: 'Each conversation keeps its own tab and keeps running.', at: [27, 12] },
+              { title: 'It asks first', body: 'Anything that counts, like sending a message, waits for your OK.', at: [50, 67] },
+            ],
+          },
+          {
+            id: 'kwami',
+            icon: 'activity',
+            still: 'mobile/kwami',
+            isNew: true,
+            title: 'Kwami, by voice',
+            body: 'Say “Hey Kwami” to run the app hands-free, ask what moved in your markets, or send a message once you confirm.',
+            steps: [
+              { title: 'Say “Hey Kwami”', body: 'Kwami listens and answers out loud.', at: [50, 50] },
+              { title: 'Ask about your data', body: 'It reads your widgets and connections.', at: [50, 25] },
+              { title: 'Hands-free control', body: 'Open screens and send messages after you confirm.', at: [50, 91] },
+            ],
+          },
+          {
+            id: 'agents',
+            icon: 'cpu',
+            title: 'Agents you can deploy',
+            body: 'Build an agent from model, memory, skills, tools, knowledge and triggers. Deploy it to the cloud with tool grants and follow every run in a live timeline.',
+            steps: [
+              { title: 'Assemble the harness', body: 'Pick a model, memory, skills and tools.', at: [25, 30] },
+              { title: 'Deploy with grants', body: 'It runs in the cloud with only the tools you allow.', at: [70, 45] },
+              { title: 'Watch every run', body: 'A live timeline shows each step and its result.', at: [50, 80] },
+            ],
+          },
+          {
+            id: 'bots',
+            icon: 'bot',
+            still: 'widgets/hyperliquid-perps',
+            title: 'Bots',
+            body: 'Cloud automations that watch your data for conditions like RSI or volume spikes, then signal your widgets, POST to a webhook or append to a database, even with the tab closed.',
+            steps: [
+              { title: 'Pick a condition', body: 'Price, RSI, volume spikes, trades or wallet moves.', at: [55, 15] },
+              { title: 'Choose the action', body: 'Signal a widget, call a webhook or write a row.', at: [75, 40] },
+              { title: 'Runs without you', body: 'Bots keep watching in the cloud after you leave.', at: [50, 75] },
+            ],
+          },
+          {
+            id: 'app-widgets',
+            icon: 'server',
+            still: 'widgets/api-playground',
+            isNew: true,
+            title: 'Widgets with a backend',
+            body: 'Scheduled jobs, alerts, a database, an HTTP API, payments and agent teams. Install any widget as its own app.',
+            steps: [
+              { title: 'Add a backend', body: 'Jobs, tables and an API live with the widget.', at: [80, 34] },
+              { title: 'Publish an API', body: 'Call your widget’s endpoint from anywhere.', at: [30, 37] },
+              { title: 'Install it as an app', body: 'It gets its own icon and window.', at: [62, 20] },
+            ],
+          },
+          {
+            id: 'cloud',
+            icon: 'monitor',
+            isNew: true,
+            title: 'Cloud machines on the canvas',
+            body: 'Every website is a real cloud browser. Start a Windows, Ubuntu or Kali PC, or an Android phone with its own number, right next to your widgets.',
+            steps: [
+              { title: 'Open a cloud browser', body: 'Any site runs in a real remote browser widget.', at: [30, 35] },
+              { title: 'Start a PC or a phone', body: 'Windows, Ubuntu, Kali or Android, streamed live.', at: [70, 62] },
+            ],
+          },
         ],
       },
       {
-        title: 'Automate',
-        body: 'Bots, agents and Copilot that keep working when your tab is closed.',
+        id: 'data',
+        title: 'Data',
+        body: 'Brokers, exchanges, wallets, databases, open data and socials, live.',
         items: [
-          { icon: 'bot', title: 'Bots', body: 'Cloud automations that watch your data and fire signals to your widgets. Describe an alert in plain words or wire it visually — streak reminders, digests, social updates, thresholds or market moves.' },
-          { icon: 'cpu', title: 'Agents', body: 'AI agents with a real harness — model, memory, skills, tools, knowledge and triggers. Build yours visually, deploy to the cloud with tool grants, and review a live run history.' },
-          { icon: 'chat', title: 'Copilot', body: 'An AI assistant for your whole workspace. Chat in parallel tabs, let it build widgets in the background, arrange your canvas, and ask what to change next.' },
+          {
+            id: 'connections',
+            icon: 'plug',
+            still: 'widgets/kucoin-screener',
+            title: 'Connection catalog',
+            body: 'Five categories, filterable by asset class and provider kind: brokers and exchanges that place real orders, market data and databases, wallets, browser automation, and open data and socials.',
+            steps: [
+              { title: 'Find a venue', body: 'Filter by asset class or provider kind.', at: [30, 30] },
+              { title: 'Connect once', body: 'Keys stay in your encrypted vault.', at: [60, 10] },
+              { title: 'Stream it live', body: 'Every widget on the canvas can read it.', at: [66, 65] },
+            ],
+          },
+          {
+            id: 'wallets',
+            icon: 'wallet',
+            still: 'dashboards/crypto-market',
+            title: 'Wallets on the canvas',
+            body: 'Connect browser and hardware wallets, track them across chains, let bots watch them, and feed your own addresses into AI-built widgets.',
+            steps: [
+              { title: 'Connect a wallet', body: 'Browser or hardware, across chains.', at: [64, 63] },
+              { title: 'Watch balances', body: 'Bots alert you to new activity and balance moves.', at: [12, 63] },
+              { title: 'Build on your addresses', body: 'Ask for a widget fed by your own holdings.', at: [30, 25] },
+            ],
+          },
+          {
+            id: 'data-feeds',
+            icon: 'signal',
+            still: 'widgets/prediction-markets',
+            isNew: true,
+            title: 'Publish a data feed',
+            body: 'Publish exactly the reads a widget makes as a cached, read-only endpoint under your profile. Others can use it without your key, and it is never an open proxy.',
+            steps: [
+              { title: 'Pick the reads', body: 'Only the calls the widget makes get published.', at: [30, 20] },
+              { title: 'Share without keys', body: 'Your credentials never leave your vault.', at: [86, 55] },
+              { title: 'Cached and read-only', body: 'Others get the data, not your account.', at: [50, 80] },
+            ],
+          },
+          {
+            id: 'socials',
+            icon: 'globe',
+            still: 'widgets/hackernews-reader',
+            title: 'Socials and open data',
+            body: 'X, YouTube, Discord, Telegram, Reddit, Bluesky, Hacker News and open data sources, so widgets can read and react to the feeds you already follow.',
+            steps: [
+              { title: 'Pick a feed', body: 'Front page, newest or saved.', at: [12, 7] },
+              { title: 'Read it in place', body: 'Open stories without leaving the canvas.', at: [50, 25] },
+            ],
+          },
         ],
       },
       {
+        id: 'network',
         title: 'Network',
-        body: 'Community, marketplace and realtime chat with friends and contacts.',
+        body: 'Share what you build, talk to people and get credit for it.',
         items: [
-          { icon: 'users', title: 'Community', body: 'Follow makers, like and comment in a social feed for builders, explore boards, and share widgets others can add straight to their library — with public maker profiles.' },
-          { icon: 'mail', title: 'Realtime chats', body: 'Message friends and contacts live from Account or the dock — 1:1 and group DMs with presence, reactions, followers/following and a contacts inbox.' },
-          { icon: 'store', title: 'Marketplace', body: 'Publish and install widgets, themes, screens, bots and agents — free or priced in USDC on Solana, with no escrow, no platform cut, and lineage that credits every remake.' },
-          { icon: 'trophy', title: 'Reputation & medals', body: 'Earn reputation points for building and sharing, unlock tiered achievements and rare medals — and every badge tier pays free credits into your balance.' },
+          {
+            id: 'explore',
+            icon: 'search',
+            title: 'Explore',
+            body: 'A community feed you can dig through. Tiles open into endless sub-feeds, every widget post declares its data sources, and a scope toggle keeps it personal.',
+            steps: [
+              { title: 'Open a sub-feed', body: 'Tiles expand in place instead of navigating away.', at: [30, 40] },
+              { title: 'See the sources', body: 'Every widget post lists the data it reads.', at: [70, 62] },
+              { title: 'Set the scope', body: 'Switch between everyone and the people you follow.', at: [80, 12] },
+            ],
+          },
+          {
+            id: 'profile',
+            icon: 'award',
+            title: 'Your profile and boards',
+            body: 'Edit your profile inline, curate public boards, catch replies in an answer inbox and climb a ladder of tiered achievements.',
+            steps: [
+              { title: 'Edit inline', body: 'Change your profile right where people see it.', at: [30, 22] },
+              { title: 'Curate boards', body: 'Pin the widgets and screens you want to show.', at: [62, 55] },
+              { title: 'Answer inbox', body: 'Replies to your posts collect in one place.', at: [80, 82] },
+            ],
+          },
+          {
+            id: 'chats',
+            icon: 'mail',
+            still: 'mobile/messages',
+            title: 'Realtime chats',
+            body: 'One-to-one and group messages with presence and reactions, from the dock, your account or your phone.',
+            steps: [
+              { title: 'Groups and DMs', body: 'Plan a trip or pass around a deck.', at: [50, 38] },
+              { title: 'Never miss one', body: 'Unread counts follow you to every device.', at: [90, 24] },
+            ],
+          },
+          {
+            id: 'marketplace',
+            icon: 'store',
+            still: 'mobile/store',
+            title: 'Marketplace',
+            body: 'Publish and install widgets, themes, screens, workspaces and bots, free or priced in USDC on Solana. Bots publish with your credentials stripped out, and lineage credits every remake.',
+            steps: [
+              { title: 'Browse the store', body: 'Filter by category and rating.', at: [50, 24] },
+              { title: 'Install in one tap', body: 'It lands on your canvas ready to run.', at: [87, 30] },
+              { title: 'Sell what you build', body: 'Set a price in USDC; remakes credit the original.', at: [40, 47] },
+            ],
+          },
+          {
+            id: 'reputation',
+            icon: 'trophy',
+            title: 'Reputation and badges',
+            body: 'Every post, widget, bot and publish feeds one score. Badges come in three rarities across five levels, and every badge tier pays free credits into your balance.',
+            steps: [
+              { title: 'Earn by building', body: 'Posts, widgets, bots and publishes all count.', at: [30, 30] },
+              { title: 'Unlock badges', body: 'Three rarities, five levels.', at: [66, 50] },
+              { title: 'Get paid in credits', body: 'Each badge tier adds free credits.', at: [50, 80] },
+            ],
+          },
+          {
+            id: 'dao',
+            icon: 'vote',
+            title: 'NXW and the DAO',
+            body: 'NXW is Nexow’s utility and governance token on Solana: spend it on credits and services, vote with it on the roadmap and the treasury. Referrals bring friends along.',
+            steps: [
+              { title: 'Vote on proposals', body: 'Holders steer where Nexow goes next.', at: [38, 32] },
+              { title: 'Refer friends', body: 'Share your code from the Community panel.', at: [68, 70] },
+            ],
+          },
         ],
       },
       {
-        title: 'Account & appearance',
-        body: 'Your identity, themes, settings and sync across devices.',
+        id: 'everywhere',
+        title: 'Everywhere',
+        body: 'The same workspace on every screen, under your control.',
         items: [
-          { icon: 'vault', title: 'Account', body: 'Sign in for credits, reputation, usage charts, plans, notices, token packs, App Lock, security controls and multi-account switching — or stay fully local with your own key.' },
-          { icon: 'moon', title: 'Themes', body: 'Build appearance themes for colors, fonts, radius, density, glass and patterns. Publish them to the marketplace or install themes from other makers.' },
-          { icon: 'sliders', title: 'Settings', body: 'General preferences, customizable keyboard shortcuts, security options, backup/restore and install/PWA controls — all in the Settings panel.' },
-          { icon: 'sync', title: 'Cloud sync', body: 'Sync workspaces, widgets, dock and toolbar prefs, themes and settings across every device — with an encrypted credential vault.' },
-          { icon: 'lock', title: 'Workspace boundaries', body: 'Generated widgets run sandboxed, with connector access limited to the services and data each widget needs.' },
+          {
+            id: 'apps',
+            icon: 'rocket',
+            still: 'mobile/widgets',
+            title: 'Web, desktop and mobile',
+            body: 'The full studio in any browser, a native desktop app for macOS, Windows and Linux, and iOS and Android apps with widgets on the home and lock screen.',
+            steps: [
+              { title: 'Widgets on your phone', body: 'Pin them to the home and lock screen.', at: [62, 48] },
+              { title: 'Share to a board', body: 'Send anything from any app straight to the canvas.', at: [96, 12] },
+            ],
+          },
+          {
+            id: 'mcp',
+            icon: 'code',
+            title: 'Nexow over MCP',
+            body: 'Bring Nexow into Claude Code, Cursor or Codex over MCP.',
+            steps: [
+              { title: 'Add the server', body: 'Point your editor’s MCP settings at Nexow.', at: [30, 35] },
+              { title: 'Work from your editor', body: 'Your coding agent can reach your Nexow workspace.', at: [68, 62] },
+            ],
+          },
+          {
+            id: 'sync',
+            icon: 'sync',
+            title: 'Sync and privacy stash',
+            body: 'Widget chats follow you across devices live, screens and workspaces have libraries of their own, and privacy mode stashes your cloud state instead of losing it.',
+            steps: [
+              { title: 'Live across devices', body: 'Pick up a widget chat on another screen mid-sentence.', at: [30, 30] },
+              { title: 'Libraries for everything', body: 'Save screens and workspaces, not just widgets.', at: [66, 52] },
+              { title: 'Stash, don’t lose', body: 'Privacy mode parks your cloud state until you return.', at: [50, 80] },
+            ],
+          },
+          {
+            id: 'themes',
+            icon: 'moon',
+            still: 'dashboards/weather-sky',
+            title: 'Themes, settings and App Lock',
+            body: 'Build themes for colours, fonts, radius, density, glass and patterns, customise shortcuts, back up and restore, and lock the app.',
+            steps: [
+              { title: 'Make a theme', body: 'Colours, fonts, glass and canvas patterns.', at: [50, 30] },
+              { title: 'Lock it down', body: 'App Lock and security controls in Settings.', at: [95, 2] },
+            ],
+          },
         ],
       },
     ],
@@ -1055,7 +1431,7 @@ export const en: SiteContent = {
       },
       {
         q: 'When do credit and token rewards land?',
-        a: 'Badge credit rewards are live today — every tier and medal pays prepaid credits into your balance once the app verifies the unlock. NXW payouts and level-up bonuses ship with the Nexow DAO. NXW dry-mints on Solana on August 14, 2026 — 10M utility (mint/burn for goods & services) plus 10M open mint at 1 USDC each.',
+        a: 'Badge credit rewards are live today — every tier and medal pays prepaid credits into your balance once the app verifies the unlock. NXW payouts and level-up bonuses ship with the Nexow DAO. NXW is on Solana devnet now (minted August 14, 2026); the mainnet date is to be announced. Supply: 10M utility (minted when earned, burned when spent on goods & services) plus 10M open mint at 1 USDC each.',
       },
     ],
   },
@@ -1063,16 +1439,16 @@ export const en: SiteContent = {
     eyebrow: 'Reputation & rewards',
     title: 'Building on Nexow earns you something',
     subtitle:
-      'Every post, widget, bot and publish feeds one score. The score unlocks badges, every badge tier pays free credits into your balance, and when the DAO opens the same ladder pays NXW governance tokens.',
+      'Every post, widget, bot and publish feeds one score. The score unlocks badges, every badge tier pays free credits into your balance, and when the DAO opens the same ladder pays NXW, Nexow’s utility and governance token.',
     live: 'Live in the app',
     planned: 'Planned',
     plannedNote:
-      'Points, badges, levels and free credit rewards are live in the app today. NXW payouts and level-up bonuses ship with the Nexow DAO — NXW dry-mints August 14, 2026.',
+      'Points, badges, levels and free credit rewards are live in the app today. NXW payouts and level-up bonuses ship with the Nexow DAO — NXW is on Solana devnet now; the mainnet date is to be announced.',
     teaser: {
       badges: 'Medals for what you build and ship',
       levels: 'Ranks unlocked by reputation points',
       credits: 'Free AI credits paid when you unlock a badge',
-      tokens: 'NXW — governance, treasury, credits & more',
+      tokens: 'NXW — utility and governance token',
     },
     points: {
       title: 'Points are just your work, counted',
@@ -1233,10 +1609,10 @@ export const en: SiteContent = {
     ledger: {
       title: 'The reward ladder',
       body:
-        'Each badge unlock pays spendable AI credits today. NXW — the Solana utility token for governance, treasury, credits, and random rewards — ships with the DAO. Same credit schedule for everyone, on every plan.',
+        'Each badge unlock pays spendable AI credits today. NXW — Nexow’s utility and governance token on Solana, for credits, goods and services, ballots and the treasury — ships with the DAO. Same credit schedule for everyone, on every plan.',
       tokenName: 'NXW',
       tokenNote:
-        'Ladder NXW comes from the 10M utility pool — minted and burned when it is spent on goods and services.',
+        'Ladder NXW comes from the 10M utility pool — minted when earned, burned when spent on goods and services.',
       colUnlock: 'Unlock',
       colCount: 'Available',
       colPoints: 'Points',
@@ -1262,25 +1638,25 @@ export const en: SiteContent = {
       months: '= {n} months of Elite-grade generation, earned',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'One token. Five jobs. Twenty million max.',
+        title: 'One token. Two roles. Twenty million max.',
         body:
           'NXW is how the DAO actually runs — not a sticker on a roadmap slide. Vote, fund, earn, spend, get surprised. Rules are immutable. The token is transferable. It trades.',
         traits: ['Immutable', 'Transferable', 'Traded'],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet mint',
             value: 'Aug 14, 2026',
-            note: 'NXW goes live on Solana. Mark the day.',
+            note: 'Minted on Solana devnet for testing. Mainnet date to be announced.',
           },
           {
             label: 'Utility pool',
             value: '10M NXW',
-            note: 'Minted and burned when exchanged for goods & services.',
+            note: 'Minted when earned, burned when spent on goods & services.',
           },
           {
             label: 'Open mint',
             value: '10M · 1 USDC',
-            note: 'Anyone can mint in the DAO on dry-mint day — one USDC each.',
+            note: 'Anyone can mint in the DAO at mainnet launch — one USDC each.',
           },
           {
             label: 'Hard cap',
@@ -1316,7 +1692,7 @@ export const en: SiteContent = {
     dao: {
       title: 'Not a side quest',
       body:
-        'NXW is the Solana utility token that decides the roadmap, moves the treasury, buys credits, and drops random rewards. Earn it by building. Use it like you mean it.',
+        'NXW is Nexow’s utility and governance token on Solana: it buys credits, goods and services, decides the roadmap, and moves the treasury. Earn it by building. Use it like you mean it.',
       cards: [
         { icon: 'vote', title: 'Governance', body: 'Propose and vote. Anyone holding NXW can put an idea on the ballot.' },
         { icon: 'vault', title: 'Treasury', body: 'A shared treasury funds bounties and grants the community votes in.' },
@@ -1576,12 +1952,6 @@ export const en: SiteContent = {
     ctaBody: 'Email support or send a contact form — we read every message.',
     cta: 'Contact us',
   },
-  surfacesStrip: {
-    eyebrow: 'One account, three apps',
-    title: 'Take your canvas anywhere',
-    subtitle: 'The same widgets and data, in the browser, in a native window and on your phone.',
-    cta: 'Take the tour',
-  },
   surfacePages: {
     web: {
       summary: 'Prompt-to-widget builds, wires, 90+ connectors, Copilot and Kwami, bots, a marketplace and live collaboration.',
@@ -1597,7 +1967,7 @@ export const en: SiteContent = {
           'The Nexow web app turns a sentence into a live widget, places it on a free-form canvas, wires it to real data and keeps it running. Everything below is a real recording of the app.',
         video: {
           slug: 'web-hero',
-          alt: 'Recording of the Nexow web app building a widget from a prompt and placing it on the canvas',
+          alt: 'The Nexow web app in the Aurora theme: a weather and sky workspace with forecast, air quality, aurora, golden hour and moon widgets',
         },
       },
       cta: { label: 'Open the web app', note: 'Runs in any modern browser — no install.' },
@@ -1632,7 +2002,7 @@ export const en: SiteContent = {
           ],
           video: {
             slug: 'web-canvas',
-            alt: 'Widgets being dragged, resized and grouped on the free-form canvas',
+            alt: 'A crypto workspace on the canvas in the Synthwave theme: a heatmap of the top 50 coins, Fear & Greed, stablecoin supply and a Solana token desk',
             caption: 'Drag, group, zoom — the canvas goes where you do.',
           },
         },
@@ -1666,7 +2036,7 @@ export const en: SiteContent = {
           ],
           video: {
             slug: 'web-connectors',
-            alt: 'The connector catalogue and a widget filling with live data',
+            alt: 'The connector catalogue: brokers, exchanges and market data providers, each with the data it brings',
             caption: 'Connect a venue and the widget goes live.',
           },
         },
@@ -1683,7 +2053,7 @@ export const en: SiteContent = {
           ],
           video: {
             slug: 'web-copilot',
-            alt: 'Copilot and the Kwami voice companion operating the app',
+            alt: 'Kwami, the voice companion, with its live avatar and voice settings, in the Abyss theme',
             caption: 'Say it, and the app does it.',
           },
         },
@@ -1810,7 +2180,7 @@ export const en: SiteContent = {
           ],
           video: {
             slug: 'desktop-native',
-            alt: 'Launching the Nexow desktop app and landing straight on the canvas',
+            alt: 'The Nexow desktop app showing a personal finance canvas in light mode',
             caption: 'Launch, and you are back on your canvas.',
           },
         },
@@ -1827,7 +2197,7 @@ export const en: SiteContent = {
           ],
           video: {
             slug: 'desktop-permissions',
-            alt: 'Recording the screen and talking to Kwami from the desktop app',
+            alt: 'Talking to Kwami, the voice companion, from the desktop app',
             caption: 'Voice and capture work without extra setup.',
           },
         },
@@ -1886,7 +2256,7 @@ export const en: SiteContent = {
           'The Nexow mobile app shares one account with the web. Build a widget by talking to your phone, browse the community, and pin live data to your home screen.',
         video: {
           slug: 'mobile-hero-phone',
-          alt: 'The Nexow mobile app: the community feed, the builder and a home-screen widget',
+          alt: 'The Nexow mobile app: widgets arranged on a screen, like apps',
         },
       },
       cta: { label: 'Get the mobile app', note: 'iOS and Android. One account across web and phone.' },
@@ -1972,7 +2342,7 @@ export const en: SiteContent = {
           ],
           video: {
             slug: 'mobile-messages-phone',
-            alt: 'A group chat and a shared calendar in the mobile app',
+            alt: 'Groups and chats in the mobile app’s messages inbox',
             caption: 'Plan and chat without leaving the app.',
           },
         },
@@ -2176,7 +2546,7 @@ export const en: SiteContent = {
       steps: ['Describe the desk you want.','Nexow wires live market data and lays out the widgets.','Open it, tweak it with a follow-up prompt, and let bots watch it.'],
       video: {
         slug: 'for-traders',
-        alt: 'Building a crypto desk from one prompt',
+        alt: 'A crypto desk: order-book depth, Hyperliquid perps and the BTC spread across five exchanges',
         caption: 'A trading desk, built while you watch.',
       },
     },
@@ -2204,7 +2574,7 @@ export const en: SiteContent = {
       steps: ['Say what you want to track, in plain language.','Nexow connects your tools and builds the dashboard.','Share a live screen with your team or investors.'],
       video: {
         slug: 'for-founders',
-        alt: 'Building a founder dashboard from one prompt',
+        alt: 'A founder dashboard: lead pipeline, MRR and churn, a launch checklist, a content calendar and a scratchpad',
         caption: 'One screen for the numbers that matter.',
       },
     },
@@ -2232,7 +2602,7 @@ export const en: SiteContent = {
       steps: ['Describe the widget, wire or bot you need.','Nexow writes it, tests it and shows every step.','Publish it to the marketplace or remake someone else’s.'],
       video: {
         slug: 'for-builders',
-        alt: 'Building a widget from one prompt',
+        alt: 'A creative workspace in the Sakura theme: a sketch pad, a drum machine and a colour palette generator',
         caption: 'From idea to a shipped widget.',
       },
     },
