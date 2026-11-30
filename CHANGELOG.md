@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.8.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.8.0...v1.8.1-dev.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **features:** send "Skip the tour" to the connectors page ([338ac49](https://github.com/nexow-ai/nexow-web/commit/338ac49c14fcc5acfa152ab5483bedbc41de52f4))
+
+
+### Features
+
+* **seo:** rebuild the share image around the product ([b8c6d34](https://github.com/nexow-ai/nexow-web/commit/b8c6d34d53c19e2bc582bfc42c23fef9afc034ec))
+
 # [1.8.0](https://github.com/nexow-ai/nexow-web/compare/v1.7.0...v1.8.0) (2026-11-30)
 
 
