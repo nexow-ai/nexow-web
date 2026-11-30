@@ -2,6 +2,31 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.8.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.8.1-dev.1...v1.8.1-dev.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **home:** strip the audio track from the Kwami clip ([6ecd185](https://github.com/nexow-ai/nexow-web/commit/6ecd1859e4bff0f0212386956834c174212c8680))
+
+
+### Features
+
+* **home:** redesign the agent cards around their clips ([bf2d8b6](https://github.com/nexow-ai/nexow-web/commit/bf2d8b6c3fa241d5af5151b6d5f00a317c86590d))
+* **i18n:** bring the Plans page up to date in every locale ([c5fc97f](https://github.com/nexow-ai/nexow-web/commit/c5fc97f0bf1d76ffffe2cb0a272a58b560c6b205))
+
+## [1.8.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.8.0...v1.8.1-dev.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **features:** send "Skip the tour" to the connectors page ([338ac49](https://github.com/nexow-ai/nexow-web/commit/338ac49c14fcc5acfa152ab5483bedbc41de52f4))
+
+
+### Features
+
+* **seo:** rebuild the share image around the product ([b8c6d34](https://github.com/nexow-ai/nexow-web/commit/b8c6d34d53c19e2bc582bfc42c23fef9afc034ec))
+
 # [1.8.0](https://github.com/nexow-ai/nexow-web/compare/v1.7.0...v1.8.0) (2026-11-30)
 
 

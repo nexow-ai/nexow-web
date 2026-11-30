@@ -625,10 +625,10 @@ export const fr: SiteContent = {
       badge: 'Plans',
       title: 'Gratuit pour démarrer. De la place pour grandir.',
       subtitle:
-        'Essayez le canvas sans réfléchir aux plans. Free inclut les crédits de départ, la sync et l’espace principal. Les plans payants ajoutent de la capacité ensuite.',
+        'Quatre plans, un seul canvas. Free est un vrai espace de travail avec crédits, sync, backends de widgets et réputation communautaire. Lite, Elite et Partner ajoutent de la capacité, une apparence premium et une ligne directe avec nous.',
     },
     comingSoon:
-      'Le paiement Lite et Elite arrive bientôt, et les crédits de la plateforme se lancent avec lui. Tout le monde est sur Free aujourd’hui — créez un compte pour être parmi les premiers à l’ouverture.',
+      'Lite et Elite sont disponibles : passez à un plan supérieur depuis Plans dans l’app et payez en toute sécurité avec Stripe. Débloquer des badges rapporte des crédits gratuits sur tous les plans.',
     highlights: {
       title: 'Ce qui évolue avec votre plan',
       items: [
@@ -639,8 +639,8 @@ export const fr: SiteContent = {
         },
         {
           icon: 'bot',
-          title: 'Bots et agents',
-          body: 'Les bots surveillent les marchés et déclenchent des actions. Les agents exécutent des workflows en plusieurs étapes. Les plans supérieurs augmentent les limites concurrentes.',
+          title: 'Plus d’automatisation',
+          body: 'Les backends de widgets passent de 10 (3 avec IA) sur Free à 300 (100 avec IA) sur Elite — puis Connector Builder, pour les API que nous ne proposons pas encore, arrivera sur Elite.',
         },
         {
           icon: 'sparkles',
@@ -667,7 +667,7 @@ export const fr: SiteContent = {
         priceMonthly: '0 €',
         priceYearly: '0 €',
         cadence: 'pour toujours',
-        stats: ['100K crédits à l’inscription', '10 bots', '3 agents'],
+        stats: ['100K crédits à l’inscription', '10 backends · 3 avec IA', '3 agents'],
         cta: 'Démarrer gratuitement',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -675,7 +675,7 @@ export const fr: SiteContent = {
           'Écrans, espaces de travail et widgets illimités',
           'Connexions navigateur illimitées',
           'Synchronisation illimitée entre appareils',
-          '10 bots et 3 agents',
+          '10 backends de widgets, dont 3 avec IA',
           'Copilot global',
           'App Lock et sécurité de compte avancée',
           'Accès communauté, réputation et marketplace',
@@ -688,13 +688,13 @@ export const fr: SiteContent = {
         priceYearly: '8,33 €',
         billedYearly: '99,90 € par an',
         cadence: '/mois',
-        stats: ['670K crédits/mois', '30 bots', '10 agents'],
+        stats: ['670K crédits/mois', '30 backends · 10 avec IA', '10 agents'],
         note: 'Tout ce qui est dans Free, plus :',
         cta: 'Devenir Lite',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '670 000 crédits chaque mois',
-          'Jusqu’à 30 bots et 10 agents',
+          'Jusqu’à 30 backends de widgets, dont 10 avec IA',
           'Deuxième couleur d’accent (dégradés)',
           'Huit motifs de canvas, surfaces de widget et verres de panneau en plus',
           'Écrans de démarrage animés et votre avatar comme marque d’en-tête',
@@ -709,14 +709,14 @@ export const fr: SiteContent = {
         billedYearly: '699,90 € par an',
         cadence: '/mois',
         badge: 'Meilleur rapport',
-        stats: ['4.7M crédits/mois', '300 bots', '100 agents'],
+        stats: ['4.7M crédits/mois', '300 backends · 100 avec IA', '100 agents'],
         note: 'Tout ce qui est dans Lite, plus :',
         cta: 'Devenir Elite',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '4 675 000 crédits chaque mois',
-          'Jusqu’à 300 bots et 100 agents',
+          'Jusqu’à 300 backends de widgets, dont 100 avec IA',
           'Deux motifs de canvas et écrans de démarrage en plus, avec réglage aurora',
           'Support prioritaire pour les configurations complexes',
           'Un Copilot par écran (bientôt)',
@@ -770,8 +770,8 @@ export const fr: SiteContent = {
         models: 'Modèles Haiku, Sonnet, Opus et Fable',
         copilot: 'Conversations Copilot',
         codegen: 'Créer et modifier des widgets au prompt',
-        bots: 'Bots',
-        agents: 'Agents',
+        bots: 'Backends de widgets',
+        agents: 'Backends avec IA',
         connectors: 'Catalogue de connecteurs',
         builder: 'Connector Builder (vos propres API)',
         signals: 'Widgets premium et signaux de stratégie',
@@ -819,15 +819,15 @@ export const fr: SiteContent = {
     faq: [
       {
         q: "Nexow est-il vraiment gratuit ?",
-        a: "Oui. Free est un espace complet — écrans, widgets et connecteurs illimités, bibliothèque réutilisable, sync cloud, 10 bots, 3 agents, communauté et réputation, plus 100 000 crédits IA réservés à l’inscription. Les plans payants ajoutent des crédits mensuels, des quotas plus élevés et une apparence premium — le cœur n’est pas verrouillé.",
+        a: 'Oui. Free est un espace complet — écrans, widgets et connecteurs illimités, bibliothèque réutilisable, sync cloud, 10 backends de widgets (3 avec IA), communauté et réputation, plus 100 000 crédits IA réservés à l’inscription. Les plans payants ajoutent des recharges mensuelles de crédits, des quotas plus élevés et une apparence premium — le cœur n’est pas verrouillé.',
       },
       {
         q: "Que sont les crédits ?",
         a: "Les crédits mesurent l’usage de l’IA : générer des widgets, les modifier par conversation, créer des liens et utiliser Copilot. Un crédit égale un token de sortie Sonnet au coût fournisseur, donc le prix ne dépend pas du modèle choisi — Haiku étire un crédit à environ 2 tokens ; Opus le consomme en environ 0,4. Free réserve 100 000 à l’inscription ; Lite donne 670 000 par mois ; Elite 4 675 000 — et vous pouvez acheter des packs à tout moment.",
       },
       {
-        q: "Quand les plans payants arrivent-ils ?",
-        a: "Lite et Elite sont définis et visibles dans l’app, mais le paiement arrive bientôt. Tout le monde est sur Free aujourd’hui — créez un compte pour être parmi les premiers à l’ouverture de la facturation.",
+        q: 'Comment passer à un plan supérieur ?',
+        a: 'Ouvrez Plans dans l’app et choisissez Lite ou Elite. Le paiement passe par Stripe, et vous pouvez commencer sur Free puis évoluer dès que vous avez besoin de plus.',
       },
       {
         q: "Puis-je payer à l’année ?",

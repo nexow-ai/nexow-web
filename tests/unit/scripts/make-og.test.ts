@@ -7,8 +7,12 @@ import { SITE } from '../../../src/i18n/config';
 const mock = createSharpMock();
 vi.mock('sharp', () => ({ default: mock.sharp }));
 
-const PUBLIC = path.resolve(import.meta.dirname, '../../..', 'public');
+const ROOT = path.resolve(import.meta.dirname, '../../..');
+const PUBLIC = path.join(ROOT, 'public');
 const p = (file: string) => path.join(PUBLIC, file);
+const SHOT = path.join(ROOT, 'src/assets/dashboards/crypto-market.jpeg');
+/** The final card: the only chain that writes a file. */
+const cardCall = () => mock.calls.find((c) => c.ops.includes('toFile'))!;
 
 let exitSpy: ReturnType<typeof vi.spyOn>;
 let logSpy: ReturnType<typeof vi.spyOn>;
@@ -47,28 +51,51 @@ afterEach(() => {
 });
 
 describe('make-og', () => {
-  it('composites the wordmark onto a 1200×630 card and writes og.png', async () => {
+  it('composites the wordmark and a real dashboard onto a 1200×630 card and writes og.png', async () => {
     await run();
 
     expect(mock.sharp).toHaveBeenCalledWith(p('logo-white.png'));
+    expect(mock.sharp).toHaveBeenCalledWith(SHOT);
     expect(mock.written).toEqual([p('og.png')]);
-
-    const composite = mock.calls.find((c) => c.ops.includes('composite'))!;
-    expect(composite.ops).toEqual(['composite', 'png', 'toFile']);
+    expect(cardCall().ops).toEqual(['composite', 'png', 'toFile']);
   });
 
-  it('scales the wordmark to 300px and centres it horizontally', async () => {
+  it('sets the wordmark top-left, vertically centred on y=100', async () => {
     await run();
 
     const logo = mock.calls.find((c) => c.input === p('logo-white.png'))!;
-    expect(logo.args.resize).toEqual([{ width: 300 }]);
+    expect(logo.args.resize).toEqual([{ width: mod.LOGO.width }]);
 
-    const composite = mock.calls.find((c) => c.ops.includes('composite'))!;
-    const [layers] = composite.args.composite as [{ left: number; top: number }[]];
-    expect(layers).toHaveLength(1);
-    expect(layers[0].left).toBe(600 - 150);
-    // Vertically centred on y=150 using the measured logo height (187).
-    expect(layers[0].top).toBe(Math.round(150 - 187 / 2));
+    const [layers] = cardCall().args.composite as [{ left: number; top: number }[]];
+    expect(layers).toHaveLength(2);
+    expect(layers[0].left).toBe(mod.LOGO.x);
+    // Uses the measured logo height (187 from the mock).
+    expect(layers[0].top).toBe(Math.round(100 - 187 / 2));
+  });
+
+  it('fits the dashboard under the window title bar, with rounded lower corners', async () => {
+    await run();
+    const { x, y, w, bar, shotH } = mod.WINDOW;
+
+    const shot = mock.calls.find((c) => c.input === SHOT)!;
+    expect(shot.args.resize).toEqual([{ width: w, height: shotH, fit: 'cover', position: 'top' }]);
+    const [mask] = shot.args.composite as [{ input: Buffer; blend: string }[]];
+    expect(mask[0].blend).toBe('dest-in');
+    expect(mask[0].input.toString('utf8')).toContain(`width="${w}" height="${shotH}"`);
+
+    const [layers] = cardCall().args.composite as [{ left: number; top: number }[]];
+    expect(layers[1]).toMatchObject({ left: x, top: y + bar });
+    // The window stays inside the card.
+    expect(x + w).toBeLessThanOrEqual(1200);
+  });
+
+  it('leads with the product promise, not the old trading-only tagline', async () => {
+    await run();
+    const svg = cardSvg();
+    expect(svg).toContain('Describe it.');
+    expect(svg).toContain('Nexow builds it.');
+    expect(svg).not.toContain('Trade it');
+    expect(svg).not.toContain('MARKET DASHBOARDS');
   });
 
   it('sizes the card to the Open Graph aspect the head advertises', async () => {
