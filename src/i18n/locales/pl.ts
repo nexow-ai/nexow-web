@@ -624,10 +624,10 @@ export const pl = {
       badge: 'Plany',
       title: 'Zacznij prosto. Skaluj, gdy trzeba.',
       subtitle:
-        'Cztery plany, jeden canvas. Free to prawdziwa przestrzeń robocza z kredytami, synchronizacją, botami i reputacją w społeczności. Lite, Elite i Partner dodają pojemność, premium wygląd i bezpośredni kontakt z nami.',
+        'Cztery plany, jeden canvas. Free to prawdziwa przestrzeń robocza z kredytami, synchronizacją, backendami widżetów aplikacyjnych i reputacją w społeczności. Lite, Elite i Partner dodają pojemność, premium wygląd i bezpośredni kontakt z nami.',
     },
     comingSoon:
-      'Płatności za Lite i Elite ruszą wkrótce. Dziś wszyscy są na planie Free — załóż konto, by być pierwszym, gdy uruchomimy rozliczenia. Odblokowane odznaki już teraz dają darmowe kredyty w każdym planie.',
+      'Lite i Elite już działają: przejdź na wyższy plan w sekcji Plany w aplikacji i zapłać bezpiecznie przez Stripe. Odblokowane odznaki dają darmowe kredyty w każdym planie.',
     highlights: {
       title: 'Co się zmienia, gdy rośniesz',
       items: [
@@ -639,7 +639,7 @@ export const pl = {
         {
           icon: 'bot',
           title: 'Więcej automatyzacji',
-          body: 'Limity botów i agentów rosną z 10 / 3 w Free do 300 / 100 w Elite — a później w Elite pojawi się Connector Builder dla API, których jeszcze nie obsługujemy.',
+          body: 'Limit backendów widżetów aplikacyjnych rośnie z 10 (3 z AI) w Free do 300 (100 z AI) w Elite — a później w Elite pojawi się Connector Builder dla API, których jeszcze nie obsługujemy.',
         },
         {
           icon: 'sparkles',
@@ -666,7 +666,7 @@ export const pl = {
         priceMonthly: '$0',
         priceYearly: '$0',
         cadence: 'na zawsze',
-        stats: ['100 000 kredytów przy rejestracji', '10 botów · 3 agentów', 'Nielimitowane widżety'],
+        stats: ['100 000 kredytów przy rejestracji', '10 backendów · 3 z AI', 'Nielimitowane widżety'],
         cta: 'Zacznij za darmo',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -674,7 +674,7 @@ export const pl = {
           'Nielimitowane ekrany, przestrzenie robocze i widżety',
           'Nielimitowane połączenia z przeglądarki',
           'Nielimitowana synchronizacja urządzeń',
-          '10 botów i 3 agentów',
+          '10 backendów widżetów aplikacyjnych, w tym 3 z AI',
           'Globalny Copilot',
           'App Lock i zaawansowane zabezpieczenia konta',
           'Dostęp do społeczności, reputacji i marketplace',
@@ -687,13 +687,13 @@ export const pl = {
         priceYearly: '$8.33',
         billedYearly: '$99.90 płatne rocznie',
         cadence: '/mies.',
-        stats: ['670 000 kredytów/mies.', '30 botów · 10 agentów', 'Premium UI'],
+        stats: ['670 000 kredytów/mies.', '30 backendów · 10 z AI', 'Premium UI'],
         note: 'Wszystko z Free, plus:',
         cta: 'Wybierz Lite',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '670 000 kredytów co miesiąc',
-          'Do 30 botów i 10 agentów',
+          'Do 30 backendów widżetów aplikacyjnych, 10 z AI',
           'Drugi kolor akcentu (gradienty)',
           'Osiem dodatkowych wzorów canvasu, powierzchni widżetów i szkła paneli',
           'Animowane ekrany startowe i Twój awatar jako logo w nagłówku',
@@ -708,14 +708,14 @@ export const pl = {
         billedYearly: '$699.90 płatne rocznie',
         cadence: '/mies.',
         badge: 'Najlepszy zwrot',
-        stats: ['4 675 000 kredytów/mies.', '300 botów · 100 agentów', 'Priorytetowe wsparcie'],
+        stats: ['4 675 000 kredytów/mies.', '300 backendów · 100 z AI', 'Priorytetowe wsparcie'],
         note: 'Wszystko z Lite, plus:',
         cta: 'Wybierz Elite',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '4 675 000 kredytów co miesiąc',
-          'Do 300 botów i 100 agentów',
+          'Do 300 backendów widżetów aplikacyjnych, 100 z AI',
           'Dwa dodatkowe wzory canvasu i ekrany startowe oraz strojenie aurory',
           'Priorytetowe wsparcie przy złożonych konfiguracjach',
           'Copilot dla każdego ekranu (wkrótce)',
@@ -746,15 +746,15 @@ export const pl = {
     faq: [
       {
         q: 'Czy Nexow jest naprawdę darmowy?',
-        a: 'Tak. Free to pełna przestrzeń robocza — nielimitowane ekrany, widżety i konektory, biblioteka wielokrotnego użytku, synchronizacja w chmurze, 10 botów, 3 agentów, społeczność i reputacja, plus 100 000 kredytów AI zarezerwowanych przy rejestracji. Płatne plany dodają comiesięczne odnawianie kredytów, wyższe limity i premium wygląd — rdzeń nie jest zablokowany.',
+        a: 'Tak. Free to pełna przestrzeń robocza — nielimitowane ekrany, widżety i konektory, biblioteka wielokrotnego użytku, synchronizacja w chmurze, 10 backendów widżetów aplikacyjnych (3 z AI), społeczność i reputacja, plus 100 000 kredytów AI zarezerwowanych przy rejestracji. Płatne plany dodają comiesięczne odnawianie kredytów, wyższe limity i premium wygląd — rdzeń nie jest zablokowany.',
       },
       {
         q: 'Czym są kredyty?',
         a: 'Kredyty mierzą użycie AI: generowanie widżetów, edytowanie ich w rozmowie, tworzenie linków i korzystanie z Copilota. Jeden kredyt to koszt jednego tokena wyjściowego Sonnet u dostawcy, więc cena nie zależy od wybranego modelu — Haiku rozciąga kredyt do ok. 2 tokenów, a Opus zużywa go na ok. 0,4. Free rezerwuje 100 000 przy rejestracji, Lite daje 670 000 miesięcznie, Elite 4 675 000 — a pakiety możesz dokupić w każdej chwili. Odznaki dają też darmowe kredyty w każdym planie.',
       },
       {
-        q: 'Kiedy startują płatne plany?',
-        a: 'Lite i Elite są już zdefiniowane i widoczne w aplikacji, ale płatności ruszą wkrótce. Dziś wszyscy są na planie Free — załóż konto, by być pierwszym, gdy uruchomimy rozliczenia.',
+        q: 'Jak przejść na wyższy plan?',
+        a: 'Otwórz Plany w aplikacji i wybierz Lite lub Elite. Płatności obsługuje Stripe — możesz zacząć od Free i przejść wyżej, gdy tylko będziesz potrzebować więcej.',
       },
       {
         q: 'Czy mogę płacić rocznie?',
@@ -800,8 +800,8 @@ export const pl = {
         models: 'Modele Haiku, Sonnet, Opus i Fable',
         copilot: 'Rozmowy z Copilotem',
         codegen: 'Tworzenie i edycja widżetów promptem',
-        bots: 'Boty',
-        agents: 'Agenci',
+        bots: 'Backendy widżetów aplikacyjnych',
+        agents: 'Backendy z AI',
         connectors: 'Katalog konektorów',
         builder: 'Connector Builder (własne API)',
         signals: 'Widżety premium i sygnały strategii',

@@ -625,10 +625,10 @@ export const ms = {
       badge: 'Pelan',
       title: 'Percuma untuk mula. Ruang untuk berkembang.',
       subtitle:
-        'Bina percuma — jalankan tempatan dengan kunci anda sendiri, atau mendaftar untuk menempah 100,000 kredit AI. Tingkat naik apabila anda memerlukan lebih banyak kapasiti, automasi dan potongan.',
+        'Empat pelan, satu kanvas. Free ialah ruang kerja sebenar dengan kredit, sync, backend widget apl dan reputasi komuniti. Lite, Elite dan Partner menambah kapasiti, rupa premium dan talian terus kepada kami.',
     },
     comingSoon:
-      'Pembayaran Penyokong & Penaja akan datang segera, dan kredit platform dilancarkan bersama. Semua orang berada pada Percuma hari ini — buat akaun untuk menjadi yang pertama apabila pembilangan terbuka.',
+      'Lite dan Elite kini tersedia: naik taraf dari Pelan dalam apl dan bayar dengan selamat melalui Stripe. Membuka lencana memberi kredit percuma pada setiap pelan.',
     highlights: {
       title: 'Apa yang berskala dengan pelan anda',
       items: [
@@ -639,8 +639,8 @@ export const ms = {
         },
         {
           icon: 'bot',
-          title: 'Bot & ejen',
-          body: 'Bot memantau pasaran dan pencetus tindakan. Ejen menjalankan alur kerja multi-langkah. Pelan yang lebih tinggi menaikkan had serentak.',
+          title: 'Lebih banyak automasi',
+          body: 'Backend widget apl meningkat daripada 10 (3 dengan AI) pada Free kepada 300 (100 dengan AI) pada Elite — dan selepas itu Connector Builder, untuk API yang belum kami sokong, tiba pada Elite.',
         },
         {
           icon: 'sparkles',
@@ -667,7 +667,7 @@ export const ms = {
         priceMonthly: '$0',
         priceYearly: '$0',
         cadence: 'selamanya',
-        stats: ['100K kredit semasa daftar', '10 bot', '3 ejen'],
+        stats: ['100K kredit semasa daftar', '10 backend · 3 dengan AI', '3 ejen'],
         cta: 'Mulai percuma',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -675,7 +675,7 @@ export const ms = {
           'Skrin, ruang kerja dan widget tanpa had',
           'Sambungan pelayar tanpa had',
           'Penyegerakan peranti tanpa had',
-          '10 bot dan 3 ejen',
+          '10 backend widget apl, 3 daripadanya dengan AI',
           'Copilot global',
           'App Lock dan keselamatan akaun lanjutan',
           'Akses komuniti, reputasi dan pasaran',
@@ -688,13 +688,13 @@ export const ms = {
         priceYearly: '$8.33',
         billedYearly: '$99.90 dibilkan tahunan',
         cadence: '/bln',
-        stats: ['670K kredit/bln', '30 bot', '10 ejen'],
+        stats: ['670K kredit/bln', '30 backend · 10 dengan AI', '10 ejen'],
         note: 'Semua dalam Percuma, tambah:',
         cta: 'Menjadi Penyokong',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '670,000 kredit setiap bulan',
-          'Sehingga 30 bot dan 10 ejen',
+          'Sehingga 30 backend widget apl, 10 dengan AI',
           'Warna aksen kedua (kecerunan)',
           'Lapan lagi corak kanvas, permukaan widget dan kaca panel',
           'Pemuat but beranimasi dan avatar anda sebagai jenama pengepala',
@@ -709,14 +709,14 @@ export const ms = {
         billedYearly: '$699.90 dibilkan tahunan',
         cadence: '/bln',
         badge: 'Pulangan terbaik',
-        stats: ['4.7M kredit/bln', '300 bot', '100 ejen'],
+        stats: ['4.7M kredit/bln', '300 backend · 100 dengan AI', '100 ejen'],
         note: 'Semua dalam Penyokong, tambah:',
         cta: 'Menjadi Penaja',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '4,675,000 kredit setiap bulan',
-          'Sehingga 300 bot dan 100 ejen',
+          'Sehingga 300 backend widget apl, 100 dengan AI',
           'Dua lagi corak kanvas dan pemuat but, serta penalaan aurora',
           'Sokongan keutamaan untuk persediaan kompleks',
           'Satu Copilot bagi setiap skrin (akan datang)',
@@ -747,15 +747,15 @@ export const ms = {
     faq: [
       {
         q: "Adakah Nexow benar-benar percuma?",
-        a: "Ya. Free ialah ruang kerja penuh — skrin, widget dan penyambung tanpa had, perpustakaan boleh guna semula, sync awan, 10 bot, 3 ejen, komuniti dan reputasi, ditambah 100,000 kredit AI yang ditempah semasa daftar. Pelan berbayar menambah muat semula kredit bulanan, kuota lebih tinggi dan rupa premium — teras tidak digate.",
+        a: 'Ya. Free ialah ruang kerja penuh — skrin, widget dan penyambung tanpa had, perpustakaan boleh guna semula, sync awan, 10 backend widget apl (3 dengan AI), komuniti dan reputasi, ditambah 100,000 kredit AI yang ditempah semasa daftar. Pelan berbayar menambah muat semula kredit bulanan, kuota lebih tinggi dan rupa premium — teras tidak dikunci.',
       },
       {
         q: "Apakah kredit?",
         a: "Kredit mengukur penggunaan AI: menjana widget, mengedit melalui perbualan, mencipta pautan dan menggunakan Copilot. Satu kredit bersamaan satu token output Sonnet kos pembekal, jadi harga tidak bergantung pada model yang dipilih — Haiku meregangkan kredit kepada kira-kira 2 token; Opus menggunakannya dalam kira-kira 0.4. Free menempah 100,000 semasa daftar; Lite memberi 670,000 sebulan; Elite 4,675,000 — dan anda boleh beli pek bila-bila masa.",
       },
       {
-        q: "Bila pelan berbayar dilancarkan?",
-        a: "Lite dan Elite ditakrifkan dan dipaparkan dalam apl, tetapi pembayaran berbayar akan datang tidak lama lagi. Semua orang pada Free hari ini — buat akaun untuk berada di hadapan apabila bil dibuka.",
+        q: 'Bagaimana saya naik taraf?',
+        a: 'Buka Pelan dalam apl dan pilih Lite atau Elite. Pembayaran diproses melalui Stripe, dan anda boleh bermula pada Free lalu naik taraf bila-bila masa anda perlukan lebih.',
       },
       {
         q: "Bolehkah saya bayar tahunan?",
@@ -801,8 +801,8 @@ export const ms = {
         models: 'Model Haiku, Sonnet, Opus & Fable',
         copilot: 'Perbualan Copilot',
         codegen: 'Bina & edit widget melalui gesaan',
-        bots: 'Bot',
-        agents: 'Ejen',
+        bots: 'Backend widget apl',
+        agents: 'Backend dengan AI',
         connectors: 'Katalog penyambung',
         builder: 'Connector Builder (API anda sendiri)',
         signals: 'Widget premium & isyarat strategi',
