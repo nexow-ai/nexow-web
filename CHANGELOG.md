@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.6](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.5...v1.7.1-dev.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* **home:** trim the gray strip off the quant desk still ([4a6e0ee](https://github.com/nexow-ai/nexow-web/commit/4a6e0ee664186fc4c49caa1c3966daec483cccc0))
+
 ## [1.7.1-dev.5](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.4...v1.7.1-dev.5) (2026-11-30)
 
 
