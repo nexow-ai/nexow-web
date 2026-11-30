@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.1...v1.7.1-dev.2) (2026-11-30)
+
+
+### Features
+
+* **features:** rebuild /features as a 3D feature tour ([15f5cf1](https://github.com/nexow-ai/nexow-web/commit/15f5cf1e177dcba87d3c14128ae7a1720d1653e5))
+* **pages:** show real screenshots until surface and use-case clips land ([d45dd20](https://github.com/nexow-ai/nexow-web/commit/d45dd205c71556dd79ed74b88713820ba6fafa44))
+
 ## [1.7.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.7.0...v1.7.1-dev.1) (2026-11-30)
 
 
