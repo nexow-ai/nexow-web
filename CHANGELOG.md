@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.7.0...v1.7.1-dev.1) (2026-11-30)
+
+
+### Features
+
+* **home:** play recorded clips in the canvas tabs ([d2b577a](https://github.com/nexow-ai/nexow-web/commit/d2b577a1d32c611d192deb3d3e7ba64e788e3452))
+* **home:** show six more real workspaces in the hero and canvas tabs ([1ddd8f2](https://github.com/nexow-ai/nexow-web/commit/1ddd8f2242ace01fef8e61b4b56a442e86b8937e))
+
 # [1.7.0](https://github.com/nexow-ai/nexow-web/compare/v1.6.0...v1.7.0) (2026-11-30)
 
 
