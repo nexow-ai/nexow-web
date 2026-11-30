@@ -175,7 +175,7 @@ export const en: SiteContent = {
       note: 'Free account · 100K AI credits to start · No card needed',
       platforms: ['Web', 'macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP'],
       stageAlt:
-        'Nexow on the web: a live canvas with a world map of air traffic beside a BTC candlestick chart',
+        'Nexow on the web: a live crypto heatmap, a Fear & Greed gauge, stablecoin supply and a Solana token desk',
     },
     build: {
       eyebrow: 'Build',
@@ -197,28 +197,46 @@ export const en: SiteContent = {
         'Drag, resize, group and wire widgets together. Sketch on the whiteboard beside them. Invite your team and watch their cursors move.',
       tabs: [
         {
+          id: 'live-planet',
+          label: 'Live planet',
+          caption: 'Every earthquake in the last 24 hours, the ISS overhead right now and a rain radar you can scrub through.',
+          alt: 'A live planet screen: an earthquake explorer on a world map, an ISS tracker and an animated rain radar',
+        },
+        {
+          id: 'weather-sky',
+          label: 'Weather & sky',
+          caption: 'Forecast, air quality, the aurora oval, golden hour and the moon, all live.',
+          alt: 'A weather and sky screen: forecast, air quality, aurora oval, golden hour and moon phase widgets',
+        },
+        {
+          id: 'crypto-market',
+          label: 'Crypto market',
+          caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
+          alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perp desk',
+          caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
+          alt: 'A perpetuals desk: order-book depth with a live tape, Hyperliquid perps with funding and open interest, and a cross-exchange spread chart',
+        },
+        {
+          id: 'personal-finance',
+          label: 'Personal finance',
+          caption: 'Net worth, subscriptions, a loan calculator and a currency converter with alerts.',
+          alt: 'A personal finance screen: net worth trend, monthly subscriptions, a loan calculator and a USD to EUR converter',
+        },
+        {
+          id: 'creative-studio',
+          label: 'Creative studio',
+          caption: 'A sketch pad, a 16-step drum machine and a colour palette generator.',
+          alt: 'A creative screen: a sketch pad with a rainbow drawing, a drum pad sequencer and a colour palette generator',
+        },
+        {
           id: 'quant-desk',
           label: 'Quant desk',
           caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
           alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
-        },
-        {
-          id: 'world-map',
-          label: 'Live world map',
-          caption: 'Global air traffic on a satellite map, beside a live BTC candlestick chart.',
-          alt: 'A world map of live air traffic next to a BTC candlestick chart with volume',
-        },
-        {
-          id: 'order-flow',
-          label: 'Order flow',
-          caption: 'A footprint chart with bid and ask volume, CVD and open interest, next to a portfolio risk monitor.',
-          alt: 'A BTC perpetual footprint chart with delta, CVD and open interest beside a portfolio correlation and risk monitor',
-        },
-        {
-          id: 'volatility',
-          label: 'Volatility & macro',
-          caption: 'An options volatility read in plain words, this week’s macro calendar and currency strength.',
-          alt: 'An implied-volatility dashboard with plain-language readings, an economic calendar and a currency strength chart',
         },
         {
           id: 'newsroom',

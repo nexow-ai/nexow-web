@@ -11,8 +11,8 @@ import { useContent } from '../../i18n/content';
 import { en } from '../../i18n/locales/en';
 import { localizePath } from '../../i18n/utils';
 import { CONNECTOR_LIVE_COUNT } from '../../data/connectors';
-import newsroom from '../../assets/dashboards/newsroom.jpeg';
-import orderFlow from '../../assets/dashboards/order-flow.jpeg';
+import livePlanet from '../../assets/dashboards/live-planet.jpeg';
+import perpDesk from '../../assets/dashboards/perp-desk.jpeg';
 import Layout from '../../layouts/Layout.astro';
 import AppVideo from '../AppVideo.astro';
 import Button from '../Button.astro';
@@ -41,8 +41,9 @@ const half = Math.ceil(covers.length / 2);
 const wall = [covers.slice(0, half), covers.slice(half)];
 
 const SURFACE = {
-  web: { href: '/web', frame: 'browser', still: newsroom },
-  desktop: { href: '/desktop', frame: 'desktop', still: orderFlow },
+  // The cards reuse the canvas tabs' clips of the same screens.
+  web: { href: '/web', frame: 'browser', still: livePlanet, clip: 'canvas-live-planet' },
+  desktop: { href: '/desktop', frame: 'desktop', still: perpDesk, clip: 'canvas-perp-desk' },
   mobile: { href: '/mobile' },
 } as const;
 
@@ -206,7 +207,7 @@ const sections = [
                 <div class="relative h-72 overflow-hidden bg-gradient-to-br from-brand-500/10 via-transparent to-accent-500/10">
                   {'still' in meta ? (
                     <div class="absolute left-8 top-8 w-[175%]">
-                      <AppVideo slug={`home-${s.id}`} alt={s.alt} frame={meta.frame} title="nexow" still={meta.still} />
+                      <AppVideo slug={meta.clip} alt={s.alt} frame={meta.frame} title="nexow" still={meta.still} />
                     </div>
                   ) : (
                     <div class="absolute inset-x-0 top-8">
