@@ -190,35 +190,43 @@ const sections = [
         <SectionHeading eyebrow={l.agents.eyebrow} title={l.agents.title} subtitle={l.agents.subtitle} class="mx-auto mb-12" />
         <div class="reveal-stagger grid gap-5 md:grid-cols-2">
           {
-            l.agents.tiles.map((tile) => (
-              <article
-                class="group reveal flex flex-col overflow-hidden rounded-3xl bg-ink-50 ring-1 ring-ink-900/10 dark:bg-white/[0.04] dark:ring-white/10"
-                data-hover-play
-              >
-                <div class="p-6 sm:p-8">
-                  <span class="inline-grid size-10 place-items-center rounded-xl bg-brand-500/10 text-brand-600 ring-1 ring-brand-500/25 dark:text-brand-300">
-                    <Icon name={tile.icon} class="size-5" />
-                  </span>
-                  <h3 class="mt-4 text-xl font-semibold text-ink-950 dark:text-white">{tile.title}</h3>
-                  <p class="mt-2 text-ink-600 dark:text-ink-300">{tile.body}</p>
-                </div>
-                {(recorded(`home-${tile.id}`) || TILE_STILL[tile.id]) && (
-                  <div class="relative mt-auto">
-                    <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={TILE_STILL[tile.id]} />
-                    {recorded(`home-${tile.id}`) && (
-                      <span
-                        class="pointer-events-none absolute inset-0 hidden place-items-center transition-opacity duration-300 group-hover:opacity-0 group-focus-within:opacity-0 [@media(hover:hover)]:grid"
-                        aria-hidden="true"
-                      >
-                        <span class="grid size-12 place-items-center rounded-full bg-white/90 text-ink-950 shadow-lg ring-1 ring-black/10">
-                          <Icon name="play" class="size-5 translate-x-px" />
+            l.agents.tiles.map((tile) => {
+              const clip = recorded(`home-${tile.id}`);
+              const still = TILE_STILL[tile.id];
+              return (
+                <article
+                  class="group reveal relative flex flex-col overflow-hidden rounded-3xl bg-ink-50 ring-1 ring-ink-900/10 transition duration-300 ease-out hover:-translate-y-1 hover:shadow-2xl hover:shadow-ink-950/15 hover:ring-brand-500/40 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-500 dark:bg-white/[0.04] dark:ring-white/10 dark:hover:shadow-black/60"
+                  data-hover-play
+                  tabindex={clip ? 0 : undefined}
+                >
+                  {(clip || still) && (
+                    <div class="relative aspect-[2/1] overflow-hidden bg-ink-950">
+                      <div class="size-full transition-transform duration-700 ease-out group-hover:scale-[1.03] [&_.app-video]:size-full [&_.app-video>div]:size-full [&_[data-app-video-toggle]]:!hidden [&_img]:size-full [&_img]:object-cover [&_img]:object-top [&_video]:size-full [&_video]:object-cover [&_video]:object-top">
+                        <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={still} />
+                      </div>
+                      <span class="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink-950/45 to-transparent" aria-hidden="true"></span>
+                      {clip && (
+                        <span
+                          class="pointer-events-none absolute bottom-4 left-4 grid size-11 place-items-center rounded-full bg-white/90 text-ink-950 shadow-lg ring-1 ring-black/10 backdrop-blur transition duration-300 group-data-[playing]:scale-90 group-data-[playing]:opacity-0"
+                          aria-hidden="true"
+                        >
+                          <Icon name="play" class="size-4 translate-x-px" />
                         </span>
+                      )}
+                    </div>
+                  )}
+                  <div class="flex flex-1 flex-col p-6 sm:p-8">
+                    <div class="flex items-center gap-3">
+                      <span class="inline-grid size-10 shrink-0 place-items-center rounded-xl bg-brand-500/10 text-brand-600 ring-1 ring-brand-500/25 dark:text-brand-300">
+                        <Icon name={tile.icon} class="size-5" />
                       </span>
-                    )}
+                      <h3 class="text-xl font-semibold text-ink-950 dark:text-white">{tile.title}</h3>
+                    </div>
+                    <p class="mt-3 text-ink-600 dark:text-ink-300">{tile.body}</p>
                   </div>
-                )}
-              </article>
-            ))
+                </article>
+              );
+            })
           }
         </div>
       </div>
@@ -293,25 +301,35 @@ const sections = [
 </Layout>
 
 <script>
-  // Agent cards play their clip while hovered (or focused) and rewind when left. AppVideo skips
-  // its in-view autoplay inside [data-hover-play] on devices that can hover; touch keeps it.
+  // Agent cards: always muted, no pause control. Where the device can hover, a card plays its clip
+  // while hovered or focused and rewinds when left (AppVideo skips in-view autoplay there). On
+  // touch, nothing autoplays (a paused flag keeps AppVideo off it); a tap starts or stops the clip.
   function initHoverPlay() {
-    if (!matchMedia('(hover: hover)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const canHover = matchMedia('(hover: hover)').matches;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     document.querySelectorAll<HTMLElement>('[data-hover-play]:not([data-hover-ready])').forEach((card) => {
       card.dataset.hoverReady = '1';
       const v = card.querySelector('video');
       if (!v) return;
-      const play = () => {
-        if (v.dataset.paused !== '1') void v.play().catch(() => {});
-      };
+      v.muted = true;
+      v.defaultMuted = true;
+      v.addEventListener('play', () => card.toggleAttribute('data-playing', true));
+      v.addEventListener('pause', () => card.toggleAttribute('data-playing', false));
+      if (reduce) return;
+      const play = () => void v.play().catch(() => {});
       const stop = () => {
         v.pause();
         v.currentTime = 0;
       };
-      card.addEventListener('pointerenter', play);
-      card.addEventListener('pointerleave', stop);
-      card.addEventListener('focusin', play);
-      card.addEventListener('focusout', stop);
+      if (canHover) {
+        card.addEventListener('pointerenter', play);
+        card.addEventListener('pointerleave', stop);
+        card.addEventListener('focusin', play);
+        card.addEventListener('focusout', stop);
+      } else {
+        v.dataset.paused = '1';
+        card.addEventListener('click', () => (v.paused ? play() : stop()));
+      }
     });
   }
   document.addEventListener('astro:page-load', initHoverPlay);
