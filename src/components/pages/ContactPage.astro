@@ -11,8 +11,6 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = useContent(lang).contactPage!;
-const typeParam = Astro.url.searchParams.get('type') ?? '';
-const initialType = t.form.types.some((x) => x.value === typeParam) ? typeParam : 'support';
 
 const sections = [
   { id: 'contact-form', label: t.form.submit },
@@ -81,7 +79,7 @@ const sections = [
           >
             {
               t.form.types.map((opt) => (
-                <option value={opt.value} selected={opt.value === initialType}>
+                <option value={opt.value} selected={opt.value === 'support'}>
                   {opt.label}
                 </option>
               ))
@@ -157,6 +155,11 @@ const sections = [
     const submit = form.querySelector<HTMLButtonElement>('#contact-submit');
     const endpoint = form.dataset.endpoint ?? '';
     if (!status || !submit) return;
+
+    // The page is prerendered, so `?type=` (e.g. the partner plan CTA) can only be read here.
+    const select = form.querySelector<HTMLSelectElement>('#contact-type');
+    const wanted = new URLSearchParams(location.search).get('type');
+    if (select && wanted && [...select.options].some((o) => o.value === wanted)) select.value = wanted;
 
     const labels = {
       invalid: form.dataset.invalid ?? 'Please fill in a valid email and a short message.',

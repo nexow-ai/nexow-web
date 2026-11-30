@@ -53,6 +53,14 @@ describe('AppVideo', () => {
       expect(html).toMatch(/<video[^>]*\swidth="540"[^>]*\sheight="1170"/);
     });
 
+    it('offers a sound toggle only for clips recorded with audio, still starting muted', async () => {
+      const silent = await render(AppVideo, '/', { props: { slug: SLUG, alt: 'Silent' } });
+      expect(silent).not.toContain('data-app-video-sound');
+      const html = await render(AppVideo, '/', { props: { slug: SLUG, alt: 'Talk', sound: true } });
+      expect(html).toContain('data-app-video-sound');
+      expect(html).toMatch(/<video[^>]*\smuted/);
+    });
+
     it('preloads metadata only for the eager hero clip', async () => {
       const html = await render(AppVideo, '/', { props: { slug: SLUG, alt: 'Hero', eager: true } });
       expect(html).toContain('preload="metadata"');

@@ -1,12 +1,13 @@
 ---
 /**
- * Real canvas screenshots behind tabs. A tab shows only when `src/assets/dashboards/<id>.*` exists,
- * so a capture lands on the page by dropping the file in. Panels share one grid cell and
- * cross-fade, so switching never shifts the layout. Auto-advances while on screen until the
+ * Real canvas screens behind tabs. A tab shows only when `src/assets/dashboards/<id>.*` exists,
+ * so a capture lands on the page by dropping the file in; once `public/video/canvas-<id>` is
+ * encoded, the tab plays that clip instead (only the active tab's clip loads and plays). Panels
+ * share one grid cell and cross-fade, so switching never shifts the layout. Auto-advances while on screen until the
  * reader picks a tab; never under reduced motion.
  */
 import type { ImageMetadata } from 'astro';
-import { Image } from 'astro:assets';
+import AppVideo from '../AppVideo.astro';
 
 interface Props {
   tabs: { id: string; label: string; caption: string; alt: string }[];
@@ -56,8 +57,9 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
             aria-labelledby={`canvas-tab-${t.id}`}
             class="canvas-tabs__panel [grid-area:1/1]"
             data-active={i === 0 ? '' : undefined}
+            inert={i !== 0}
           >
-            <Image src={still(t.id)!} alt={t.alt} width={1600} loading="lazy" class="block h-auto w-full" />
+            <AppVideo slug={`canvas-${t.id}`} alt={t.alt} still={still(t.id)} frame="none" />
           </figure>
         ))
       }
@@ -66,7 +68,7 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
   <div class="mt-4 grid text-center text-sm text-ink-500 dark:text-ink-400">
     {
       tabs.map((t, i) => (
-        <p class="canvas-tabs__panel [grid-area:1/1]" data-active={i === 0 ? '' : undefined} aria-hidden="true">
+        <p class="canvas-tabs__panel [grid-area:1/1]" data-active={i === 0 ? '' : undefined} inert={i !== 0} aria-hidden="true">
           {t.caption}
         </p>
       ))
@@ -100,14 +102,24 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
       let at = 0;
       let timer = 0;
       let picked = false;
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
       const show = (i: number, focus = false) => {
         at = (i + n) % n;
         tabs.forEach((t, j) => {
           t.setAttribute('aria-selected', String(j === at));
           t.tabIndex = j === at ? 0 : -1;
         });
-        // Panels come in two runs of n (screens, then captions).
-        panels.forEach((p, j) => p.toggleAttribute('data-active', j % n === at));
+        // Panels come in two runs of n (screens, then captions). Hidden ones go inert, which also
+        // keeps AppVideo from autoplaying them; only the shown clip plays, unless paused by hand.
+        panels.forEach((p, j) => {
+          const on = j % n === at;
+          p.toggleAttribute('data-active', on);
+          p.toggleAttribute('inert', !on);
+          const v = p.querySelector('video');
+          if (!v) return;
+          if (!on) v.pause();
+          else if (v.dataset.paused !== '1' && !reduce) void v.play().catch(() => {});
+        });
         if (focus) tabs[at].focus();
       };
       const stop = () => {
@@ -120,7 +132,7 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
         const d = k === 'ArrowRight' ? 1 : k === 'ArrowLeft' ? -1 : 0;
         if (d) (stop(), show(at + d, true), e.preventDefault());
       });
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (reduce) return;
       new IntersectionObserver(([e]) => {
         window.clearInterval(timer);
         if (e.isIntersecting && !picked) timer = window.setInterval(() => show(at + 1), 6000);

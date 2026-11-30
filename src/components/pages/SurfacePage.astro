@@ -3,6 +3,8 @@
  * One product tour per surface (web, desktop, mobile): a hero recording, then a chapter per
  * feature, each pairing copy with a real recording. Copy lives in `surfacePages` (en.ts).
  */
+import type { ImageMetadata } from 'astro';
+import { existsSync } from 'node:fs';
 import { SITE, type Lang } from '../../i18n/config';
 import { useContent } from '../../i18n/content';
 import { en } from '../../i18n/locales/en';
@@ -31,6 +33,17 @@ const PRIMARY_HREF = {
   mobile: SITE.appUrl,
 }[surface];
 const frame = FRAME[surface];
+
+// Until a clip is recorded, a real screenshot stands in: src/assets/stills/<slug>.*, or one of the
+// dashboards it aliases. A slot with neither shows no media rather than a placeholder.
+const shots = Object.fromEntries(
+  Object.entries(
+    import.meta.glob<{ default: ImageMetadata }>(['../../assets/stills/*', '../../assets/dashboards/*'], { eager: true }),
+  ).map(([path, m]) => [path.split('/').pop()!.replace(/\.\w+$/, ''), m.default]),
+);
+const ALIAS: Record<string, string> = { 'desktop-hero': 'live-planet', 'desktop-permissions': 'web-copilot' };
+const still = (slug: string) => shots[slug] ?? shots[ALIAS[slug]];
+const hasMedia = (slug: string) => !!still(slug) || existsSync(`public/video/${slug}.mp4`);
 const phone = frame === 'phone';
 
 const OTHERS = (['web', 'desktop', 'mobile'] as const).map((key) => ({
@@ -89,7 +102,7 @@ const sections = [
 
   <section class="container-page pb-6">
     <div class:list={['mx-auto flex flex-col items-center gap-6', phone ? 'max-w-sm' : 'max-w-5xl']}>
-      <AppVideo slug={t.hero.video.slug} alt={t.hero.video.alt} frame={frame} title="nexow" eager class="w-full" />
+      <AppVideo slug={t.hero.video.slug} alt={t.hero.video.alt} frame={frame} title="nexow" still={still(t.hero.video.slug)} eager class="w-full" />
       <div class="flex flex-col items-center gap-3 sm:flex-row">
         <Button href={PRIMARY_HREF} size="lg" external iconRight="arrow">{t.cta.label}</Button>
         <p class="font-mono text-xs text-ink-500 dark:text-ink-400">{t.cta.note}</p>
@@ -103,8 +116,8 @@ const sections = [
         <div class="container-page">
           <div
             class:list={[
-              'mx-auto grid max-w-6xl items-center gap-10 lg:gap-16',
-              phone ? 'lg:grid-cols-[1fr_20rem]' : 'lg:grid-cols-2',
+              'mx-auto grid items-center gap-10 lg:gap-16',
+              !hasMedia(c.video.slug) ? 'max-w-3xl' : ['max-w-6xl', phone ? 'lg:grid-cols-[1fr_20rem]' : 'lg:grid-cols-2'],
             ]}
           >
             <div class:list={['reveal', i % 2 === 1 && 'lg:order-2']}>
@@ -132,11 +145,13 @@ const sections = [
                 ))}
               </ul>
             </div>
-            <div class:list={['reveal', i % 2 === 1 && 'lg:order-1']}>
-              <AppVideo slug={c.video.slug} alt={c.video.alt} frame={frame} title="nexow" class="w-full">
-                {c.video.caption}
-              </AppVideo>
-            </div>
+            {hasMedia(c.video.slug) && (
+              <div class:list={['reveal', i % 2 === 1 && 'lg:order-1']}>
+                <AppVideo slug={c.video.slug} alt={c.video.alt} frame={frame} title="nexow" still={still(c.video.slug)} class="w-full">
+                  {c.video.caption}
+                </AppVideo>
+              </div>
+            )}
           </div>
         </div>
       </section>

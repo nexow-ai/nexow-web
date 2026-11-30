@@ -1,4 +1,5 @@
 ---
+import type { ImageMetadata } from 'astro';
 import { type Lang } from '../../i18n/config';
 import { useContent, type UseCaseLandingContent } from '../../i18n/content';
 import { getPageBadgeIcon } from '../../i18n/page-badge-icons';
@@ -24,13 +25,23 @@ const secondaryHref =
   slug === 'traders'
     ? localizePath('/connectors', lang)
     : slug === 'founders'
-      ? `${localizePath('/', lang)}#app-showcase`
+      ? `${localizePath('/', lang)}#canvas`
       : localizePath('/community', lang);
 
 const sections = [
   { id: 'prompt', label: t.hero.badge },
   { id: 'cta', label: t.ctaPrimary },
 ];
+
+// Until a clip is recorded, a real screenshot stands in: src/assets/stills/<slug>.*, or one of the
+// dashboards it aliases. A slot with neither shows no media rather than a placeholder.
+const shots = Object.fromEntries(
+  Object.entries(
+    import.meta.glob<{ default: ImageMetadata }>(['../../assets/stills/*', '../../assets/dashboards/*'], { eager: true }),
+  ).map(([path, m]) => [path.split('/').pop()!.replace(/\.\w+$/, ''), m.default]),
+);
+const ALIAS: Record<string, string> = { 'for-traders': 'perp-desk' };
+const still = (slug: string) => shots[slug] ?? shots[ALIAS[slug]];
 ---
 
 <Layout lang={lang} route={route} title={t.meta.title} description={t.meta.description} sections={sections}>
@@ -45,7 +56,7 @@ const sections = [
     t.video && (
       <section class="container-page pb-10">
         <div class="mx-auto max-w-4xl">
-          <AppVideo slug={t.video.slug} alt={t.video.alt} frame="browser" title="nexow" eager>
+          <AppVideo slug={t.video.slug} alt={t.video.alt} frame="browser" title="nexow" still={still(t.video.slug)} eager>
             {t.video.caption}
           </AppVideo>
         </div>
