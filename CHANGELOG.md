@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.7](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.6...v1.7.1-dev.7) (2026-11-30)
+
+
+### Features
+
+* **home:** play the Kwami dashboard clip with sound in its agent tile ([d61343a](https://github.com/nexow-ai/nexow-web/commit/d61343a93974f26c0d14444916cb39236360facb))
+* **video:** let hover-to-play cards drive their own playback ([bb0561f](https://github.com/nexow-ai/nexow-web/commit/bb0561fed83d7a7b6fe0acd9a2bcc2c1834c1381))
+* **video:** offer sound on clips recorded with audio ([a548286](https://github.com/nexow-ai/nexow-web/commit/a548286ccb2ea75fd52fe5cd0d162e41e2b402ce))
+
 ## [1.7.1-dev.6](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.5...v1.7.1-dev.6) (2026-11-30)
 
 
