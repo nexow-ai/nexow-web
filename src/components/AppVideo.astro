@@ -2,8 +2,12 @@
 /**
  * A real product recording: muted, looping, lazy. Clips live in public/video/<slug>.{webm,mp4}
  * with a public/video/<slug>.webp poster (see scripts/encode-videos.mjs). It plays only while
- * on screen, and shows the poster alone under prefers-reduced-motion.
+ * on screen, and shows the poster alone under prefers-reduced-motion. Until a clip is recorded,
+ * `still` (a real screenshot) stands in for it; without one, an honest placeholder does.
  */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+
 interface Props {
   slug: string;
   alt: string;
@@ -12,6 +16,8 @@ interface Props {
   height?: number;
   title?: string;
   eager?: boolean;
+  /** Screenshot shown in the same frame while `public/video/<slug>` is not recorded yet. */
+  still?: ImageMetadata;
   class?: string;
 }
 const {
@@ -22,6 +28,7 @@ const {
   height = frame === 'phone' ? 1170 : 1000,
   title,
   eager = false,
+  still,
   class: className = '',
 } = Astro.props;
 
@@ -51,7 +58,18 @@ const shell = {
         </div>
       )
     }
-    {!recorded && (
+    {!recorded && still && (
+      <Image
+        src={still}
+        alt={alt}
+        width={width}
+        height={height}
+        loading={eager ? 'eager' : 'lazy'}
+        class="block h-auto w-full object-cover object-top"
+        style={`aspect-ratio:${width}/${height}`}
+      />
+    )}
+    {!recorded && !still && (
       <div
         class="flex items-center justify-center bg-gradient-to-br from-brand-500/15 via-transparent to-sky-400/15 font-mono text-xs text-ink-500 dark:text-ink-400"
         style={`aspect-ratio:${width}/${height}`}
