@@ -197,6 +197,12 @@ export const en: SiteContent = {
         'Drag, resize, group and wire widgets together. Sketch on the whiteboard beside them. Invite your team and watch their cursors move.',
       tabs: [
         {
+          id: 'world-events',
+          label: 'World events',
+          caption: 'Every attack, battle, quake and tsunami since 2000 on a 3D globe, with Street View and the Wikipedia story one click away.',
+          alt: 'A 3D globe of world events since 2000: a search for Israel, a zoom into its events, then the Passover massacre card, its Street View and its Wikipedia summary',
+        },
+        {
           id: 'live-planet',
           label: 'Live planet',
           caption: 'Every earthquake in the last 24 hours, the ISS overhead right now and a rain radar you can scrub through.',
