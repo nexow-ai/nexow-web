@@ -2,6 +2,24 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+# [1.7.0](https://github.com/nexow-ai/nexow-web/compare/v1.6.0...v1.7.0) (2026-11-30)
+
+
+### Bug Fixes
+
+* **home:** bring the English FAQ up to date with the product ([d4efe0d](https://github.com/nexow-ai/nexow-web/commit/d4efe0d6e578786b3552689ea27034e4ada46ca4))
+* **plans:** describe automation quotas as app-widget backends ([021fe70](https://github.com/nexow-ai/nexow-web/commit/021fe7083e35e2e865155b37722995ea5f4b188d))
+* **plans:** drop the billing waitlist now that checkout is live ([1d2b174](https://github.com/nexow-ai/nexow-web/commit/1d2b1745dfa22f2655fe9f217e31ab6299756202))
+
+
+### Features
+
+* **home:** replace the home page with a product-first landing ([473f38e](https://github.com/nexow-ai/nexow-web/commit/473f38e701ee90d46f47c7c4d7927a7222fef09d))
+* **home:** show real dashboard screens in the hero, tabs and app cards ([be0f5a0](https://github.com/nexow-ai/nexow-web/commit/be0f5a030e3670b4d2c963fd08e531b253a11284))
+* **record:** capture the home clips and canvas stills ([fbc6ad7](https://github.com/nexow-ai/nexow-web/commit/fbc6ad7372000724fa2da162a793bb5c5e14d6c0))
+* **video:** show a real screenshot until a clip is recorded ([1d49b37](https://github.com/nexow-ai/nexow-web/commit/1d49b37cc0b42031691d69be69678c4d3768793f))
+* **video:** size the frame from its still screenshot ([2ca0444](https://github.com/nexow-ai/nexow-web/commit/2ca0444d6ef5c3c93f46c77e3ca6c1949ee2f149))
+
 ## [1.6.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.6.1-dev.1...v1.6.1-dev.2) (2026-11-30)
 
 
