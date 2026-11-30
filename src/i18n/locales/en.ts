@@ -541,33 +541,34 @@ export const en: SiteContent = {
       ],
     },
     dao: {
-      eyebrow: 'Governance',
-      badge: 'Coming soon',
-      title: 'Own the roadmap with the Nexow DAO.',
+      eyebrow: 'DAO',
+      badge: 'On devnet',
+      title: 'Use Nexow with it. Steer Nexow with it.',
       subtitle:
-        'NXW is the Solana utility token for governance, treasury, buying credits, and random rewards. Dry mint August 14, 2026 — 20M hard cap.',
+        'NXW is Nexow’s utility and governance token on Solana. Spend it on AI credits, goods and services; hold it to propose and vote on the roadmap and the treasury.',
       body:
-        'The DAO tab is already in the community panel as a teaser — real ballots, treasury and creator rewards land next. Until then, reputation and medals are live so early makers start ahead.',
+        'NXW was minted on Solana devnet on August 14, 2026, and the DAO is being tested there now. Mainnet has no date yet; ballots, the treasury and NXW rewards switch on with it. 20M hard cap. Earn it by building: reputation and medals are already live, so early makers start ahead.',
+      cta: 'Open the DAO tab',
       pillars: [
         {
+          icon: 'store',
+          title: 'Goods & services',
+          body: 'Pay for goods and services across Nexow. Utility NXW is minted when you earn it and burned when you spend it.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'AI credits',
+          body: 'Swap NXW for the same credits that generate and refine your widgets.',
+        },
+        {
           icon: 'vote',
-          title: 'Governance',
-          body: 'Propose features and vote in public. NXW is how the roadmap gets decided — not a slide deck in private.',
+          title: 'Propose & vote',
+          body: 'Hold NXW to put features, connectors and rules on the ballot, then vote in public.',
         },
         {
           icon: 'vault',
           title: 'Treasury',
-          body: 'Steer a shared treasury: bounties, grants, and whatever the ballots fund next.',
-        },
-        {
-          icon: 'store',
-          title: 'Goods & services',
-          body: 'Utility NXW is minted and burned when you spend it on goods and services across Nexow.',
-        },
-        {
-          icon: 'sparkles',
-          title: 'Credits & drops',
-          body: 'Spend NXW on AI credits, or catch random rewards when the DAO feels generous.',
+          body: 'Ballots decide what the shared treasury funds: bounties, grants and creator pools.',
         },
       ],
       previewTitle: 'First ballots',
@@ -579,10 +580,11 @@ export const en: SiteContent = {
         { title: 'Revenue share for marketplace creators', tag: 'Rewards', pct: 87, votes: 512 },
         { title: 'Open-source the widget runtime', tag: 'Roadmap', pct: 64, votes: 289 },
         { title: 'Lower the NXW proposal threshold to 1,000', tag: 'Governance', pct: 58, votes: 203 },
-        { title: 'Cut Solana marketplace fees to 2.5%', tag: 'Fees', pct: 81, votes: 456 },
+        { title: 'Fund a creator grant pool from the treasury', tag: 'Treasury', pct: 81, votes: 456 },
         { title: 'Elect community research board moderators', tag: 'Moderation', pct: 69, votes: 318 },
       ],
-      footer: 'Shaped in the open with the community — details land in the DAO tab first.',
+      footer:
+        'Shaped in the open — details land in the DAO tab first. NXW is a utility token: it is not a share in Nexow and pays no dividends.',
     },
     cta: {
       title: 'Claim your @handle and ship something.',

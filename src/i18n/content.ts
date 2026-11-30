@@ -188,6 +188,11 @@ export interface CommunityPageContent {
     title: string;
     subtitle: string;
     body: string;
+    /**
+     * Label for the button that opens the DAO tab in the app.
+     * Optional so partial locales fall back to English via `useContent` merge.
+     */
+    cta?: string;
     pillars: Feature[];
     previewTitle: string;
     previewBadge: string;
