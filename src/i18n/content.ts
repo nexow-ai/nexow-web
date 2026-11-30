@@ -52,7 +52,7 @@ export interface LandingCopy {
     eyebrow: string;
     title: string;
     subtitle: string;
-    /** `id` names the still in `src/assets/app/<id>.png`; a tab without one is skipped. */
+    /** `id` names the still in `src/assets/dashboards/<id>.*`; a tab without one is skipped. */
     tabs: { id: string; label: string; caption: string; alt: string }[];
     chips: string[];
   };

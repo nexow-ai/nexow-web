@@ -11,8 +11,8 @@ import { useContent } from '../../i18n/content';
 import { en } from '../../i18n/locales/en';
 import { localizePath } from '../../i18n/utils';
 import { CONNECTOR_LIVE_COUNT } from '../../data/connectors';
-import projectBoard from '../../assets/app/project-board.png';
-import founderDesk from '../../assets/app/founder-desk.png';
+import newsroom from '../../assets/dashboards/newsroom.jpeg';
+import orderFlow from '../../assets/dashboards/order-flow.jpeg';
 import Layout from '../../layouts/Layout.astro';
 import AppVideo from '../AppVideo.astro';
 import Button from '../Button.astro';
@@ -41,8 +41,8 @@ const half = Math.ceil(covers.length / 2);
 const wall = [covers.slice(0, half), covers.slice(half)];
 
 const SURFACE = {
-  web: { href: '/web', frame: 'browser', still: projectBoard },
-  desktop: { href: '/desktop', frame: 'desktop', still: founderDesk },
+  web: { href: '/web', frame: 'browser', still: newsroom },
+  desktop: { href: '/desktop', frame: 'desktop', still: orderFlow },
   mobile: { href: '/mobile' },
 } as const;
 

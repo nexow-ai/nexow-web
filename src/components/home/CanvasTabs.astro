@@ -1,6 +1,6 @@
 ---
 /**
- * Real canvas screenshots behind tabs. A tab shows only when `src/assets/app/<id>.png` exists,
+ * Real canvas screenshots behind tabs. A tab shows only when `src/assets/dashboards/<id>.*` exists,
  * so a capture lands on the page by dropping the file in. Panels share one grid cell and
  * cross-fade, so switching never shifts the layout. Auto-advances while on screen until the
  * reader picks a tab; never under reduced motion.
@@ -12,8 +12,12 @@ interface Props {
   tabs: { id: string; label: string; caption: string; alt: string }[];
   label: string;
 }
-const stills = import.meta.glob<{ default: ImageMetadata }>('../../assets/app/*.png', { eager: true });
-const still = (id: string) => stills[`../../assets/app/${id}.png`]?.default;
+const stills = Object.fromEntries(
+  Object.entries(
+    import.meta.glob<{ default: ImageMetadata }>('../../assets/dashboards/*.{png,jpg,jpeg}', { eager: true }),
+  ).map(([path, m]) => [path.split('/').pop()!.replace(/\.\w+$/, ''), m.default]),
+);
+const still = (id: string) => stills[id];
 const tabs = Astro.props.tabs.filter((t) => still(t.id));
 ---
 
@@ -43,7 +47,7 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
       <span class="size-2.5 rounded-full bg-emerald-400/80"></span>
       <span class="ml-3 font-mono text-xs text-ink-500 dark:text-ink-400">x.nexow.ai</span>
     </div>
-    <div class="grid">
+    <div class="grid bg-[#0b0d12]">
       {
         tabs.map((t, i) => (
           <figure

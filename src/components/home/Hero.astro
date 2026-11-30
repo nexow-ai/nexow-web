@@ -7,7 +7,7 @@ import { SITE, type Lang } from '../../i18n/config';
 import { useContent } from '../../i18n/content';
 import { en } from '../../i18n/locales/en';
 import { promptAppUrl, appUrl } from '../../lib/appDeepLinks';
-import tradingDesk from '../../assets/app/trading-desk.png';
+import worldMap from '../../assets/dashboards/world-map.jpeg';
 import AppVideo from '../AppVideo.astro';
 import Button from '../Button.astro';
 import Icon from '../Icon.astro';
@@ -94,7 +94,7 @@ const shared = c.home.hero;
   <div class="container-page relative mt-16 sm:mt-20">
     <div class="enter relative mx-auto max-w-6xl pr-10 sm:pr-24 lg:pr-36" style="--enter-delay:0.7s">
       <div data-motion="tilt">
-        <AppVideo slug="home-stage" alt={t.stageAlt} frame="desktop" title="x.nexow.ai" still={tradingDesk} eager />
+        <AppVideo slug="home-stage" alt={t.stageAlt} frame="desktop" title="x.nexow.ai" still={worldMap} eager />
       </div>
       <div class="absolute -bottom-10 right-0 w-28 sm:w-44 lg:w-56" data-motion="lead">
         <PhoneReel alts={l.everywhere.phoneScreens} eager />

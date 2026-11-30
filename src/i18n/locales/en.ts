@@ -175,7 +175,7 @@ export const en: SiteContent = {
       note: 'Free account · 100K AI credits to start · No card needed',
       platforms: ['Web', 'macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP'],
       stageAlt:
-        'Nexow on the web: a live canvas with a candlestick chart, a crypto watchlist, an order book and prediction markets',
+        'Nexow on the web: a live canvas with a world map of air traffic beside a BTC candlestick chart',
     },
     build: {
       eyebrow: 'Build',
@@ -197,22 +197,34 @@ export const en: SiteContent = {
         'Drag, resize, group and wire widgets together. Sketch on the whiteboard beside them. Invite your team and watch their cursors move.',
       tabs: [
         {
-          id: 'trading-desk',
-          label: 'Trading desk',
-          caption: 'Candles, a watchlist, order-book depth, a heatmap and prediction markets, side by side.',
-          alt: 'A trading desk canvas: BTC candlestick chart, crypto watchlist, order-book depth, market heatmap and prediction markets',
+          id: 'quant-desk',
+          label: 'Quant desk',
+          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
+          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
         },
         {
-          id: 'project-board',
-          label: 'Project board',
-          caption: 'Kanban, a timeline, KPIs, risks and the team’s workload for this sprint.',
-          alt: 'A project board canvas: kanban, Gantt timeline, KPI scorecard, risk register, team workload and sprint burndown',
+          id: 'world-map',
+          label: 'Live world map',
+          caption: 'Global air traffic on a satellite map, beside a live BTC candlestick chart.',
+          alt: 'A world map of live air traffic next to a BTC candlestick chart with volume',
         },
         {
-          id: 'founder-desk',
-          label: 'Founder HQ',
-          caption: 'Pipeline, MRR and churn, a launch checklist, a content calendar and a scratchpad.',
-          alt: 'A founder canvas: lead pipeline, MRR and churn dashboard, launch checklist, content calendar and scratchpad',
+          id: 'order-flow',
+          label: 'Order flow',
+          caption: 'A footprint chart with bid and ask volume, CVD and open interest, next to a portfolio risk monitor.',
+          alt: 'A BTC perpetual footprint chart with delta, CVD and open interest beside a portfolio correlation and risk monitor',
+        },
+        {
+          id: 'volatility',
+          label: 'Volatility & macro',
+          caption: 'An options volatility read in plain words, this week’s macro calendar and currency strength.',
+          alt: 'An implied-volatility dashboard with plain-language readings, an economic calendar and a currency strength chart',
+        },
+        {
+          id: 'newsroom',
+          label: 'Newsroom',
+          caption: 'Live TV streams, a financial news feed, the macro calendar and a trading journal.',
+          alt: 'A newsroom screen: an economic calendar, live TV news streams, a financial news feed and a trading journal',
         },
         {
           id: 'whiteboard',
