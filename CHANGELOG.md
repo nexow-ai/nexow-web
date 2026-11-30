@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.3](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.2...v1.7.1-dev.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* **features:** give the 3D tour card more room on phones ([a47787c](https://github.com/nexow-ai/nexow-web/commit/a47787c2cf3900a0608fd3c8ca1de346f81718ba))
+
 ## [1.7.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.1...v1.7.1-dev.2) (2026-11-30)
 
 
