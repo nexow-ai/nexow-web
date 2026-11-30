@@ -1,24 +1,29 @@
 ---
+/**
+ * The product home page: what Nexow builds, where it runs, shown with real recordings and
+ * screenshots. Copy lives in `landing` (en.ts, English-first); shared launch words, the FAQ and
+ * the CTA stay in the translated `home` block.
+ */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import { SITE, type Lang } from '../../i18n/config';
 import { useContent } from '../../i18n/content';
+import { en } from '../../i18n/locales/en';
+import { localizePath } from '../../i18n/utils';
 import { CONNECTOR_LIVE_COUNT } from '../../data/connectors';
+import projectBoard from '../../assets/app/project-board.png';
+import founderDesk from '../../assets/app/founder-desk.png';
 import Layout from '../../layouts/Layout.astro';
-import Hero from '../sections/Hero.astro';
-import World from '../world/World.astro';
-import PlaygroundSpan from '../acts/PlaygroundSpan.astro';
-import ActConnectors from '../acts/ActConnectors.astro';
-import ActBots from '../acts/ActBots.astro';
-import ActAgents from '../acts/ActAgents.astro';
-import ActDao from '../acts/ActDao.astro';
-import ActUseCases from '../acts/ActUseCases.astro';
-import Features from '../sections/Features.astro';
-import SurfacesStrip from '../sections/SurfacesStrip.astro';
-import Privacy from '../sections/Privacy.astro';
-import Plans from '../sections/Plans.astro';
-import RewardsTeaser from '../sections/RewardsTeaser.astro';
+import AppVideo from '../AppVideo.astro';
+import Button from '../Button.astro';
+import ConnectorMarquee from '../ConnectorMarquee.astro';
+import Icon from '../Icon.astro';
+import SectionHeading from '../SectionHeading.astro';
+import Hero from '../home/Hero.astro';
+import CanvasTabs from '../home/CanvasTabs.astro';
+import PhoneReel from '../home/PhoneReel.astro';
 import Faq from '../sections/Faq.astro';
 import CtaBand from '../sections/CtaBand.astro';
-import Footer from '../Footer.astro';
 
 interface Props {
   lang: Lang;
@@ -26,14 +31,27 @@ interface Props {
 const { lang } = Astro.props;
 const c = useContent(lang);
 const t = c.home;
+const l = c.landing ?? en.landing!;
 
-// Structured data for SEO + GEO (LLM answer engines).
+// The widget wall: real starter-widget renders, two rows drifting in opposite directions.
+const covers = Object.values(
+  import.meta.glob<{ default: ImageMetadata }>('../../assets/widgets/*.jpg', { eager: true }),
+).map((m) => m.default);
+const half = Math.ceil(covers.length / 2);
+const wall = [covers.slice(0, half), covers.slice(half)];
+
+const SURFACE = {
+  web: { href: '/web', frame: 'browser', still: projectBoard },
+  desktop: { href: '/desktop', frame: 'desktop', still: founderDesk },
+  mobile: { href: '/mobile' },
+} as const;
+
 const softwareSchema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
   name: SITE.name,
   applicationCategory: 'DeveloperApplication',
-  operatingSystem: 'Web',
+  operatingSystem: 'Web, macOS, Windows, Linux, iOS, Android',
   url: SITE.url,
   description: t.meta.description,
   offers: {
@@ -44,12 +62,11 @@ const softwareSchema = {
     offerCount: c.plansPage.tiers.length,
   },
   featureList: [
-    ...(t.features.groups?.flatMap((g) => g.items.map((f) => f.title)) ??
-      t.features.items.map((f) => f.title)),
-    `${CONNECTOR_LIVE_COUNT} ${t.connectors.countLabel}`,
+    ...l.agents.tiles.map((x) => x.title),
+    ...l.canvas.chips,
+    `${CONNECTOR_LIVE_COUNT} ${l.connect.countLabel}`,
   ],
 };
-
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -59,7 +76,6 @@ const faqSchema = {
     acceptedAnswer: { '@type': 'Answer', text: item.a },
   })),
 };
-
 const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -68,29 +84,14 @@ const websiteSchema = {
   inLanguage: lang,
 };
 
-/**
- * Right-rail stops: one per story act, then the later rooms, then the footer.
- * Labels are chrome ("Hero", "DAO"), not the scene headlines — those already
- * sit in the copy. Below 1620px the rail parks the words and shows them on
- * hover, so a longer list does not print over the hero mock.
- */
-const rail = t.rail;
 const sections = [
-  { id: 'hero', label: rail?.hero ?? 'Hero' },
-  { id: 'widget', label: rail?.widget ?? 'Widget' },
-  { id: 'app-showcase', label: rail?.canvas ?? 'Canvas' },
-  { id: 'connectors', label: rail?.connectors ?? 'Connectors' },
-  { id: 'automate', label: rail?.bots ?? 'Bots' },
-  { id: 'bots-agents', label: rail?.agents ?? 'Agents' },
-  { id: 'dao', label: rail?.dao ?? 'DAO' },
-  { id: 'use-cases', label: rail?.useCases ?? 'Use cases' },
-  { id: 'surfaces', label: rail?.surfaces ?? 'Apps' },
-  { id: 'features', label: rail?.features ?? 'Features' },
-  { id: 'privacy', label: rail?.privacy ?? 'Privacy' },
-  { id: 'plans', label: rail?.plans ?? 'Plans' },
-  { id: 'rewards', label: rail?.rewards ?? 'Rewards' },
-  { id: 'faq', label: rail?.faq ?? 'FAQ' },
-  { id: 'footer', label: rail?.footer ?? 'Footer' },
+  { id: 'hero', label: l.hero.rail },
+  { id: 'build', label: l.build.eyebrow },
+  { id: 'canvas', label: l.canvas.eyebrow },
+  { id: 'agents', label: l.agents.eyebrow },
+  { id: 'everywhere', label: l.everywhere.eyebrow },
+  { id: 'connect', label: l.connect.eyebrow },
+  { id: 'faq', label: t.faq.eyebrow },
 ];
 ---
 
@@ -101,38 +102,161 @@ const sections = [
   description={t.meta.description}
   schema={[websiteSchema, softwareSchema, faqSchema]}
   sections={sections}
-  world
 >
-  {/*
-    One continuous interior in four bands. The story (hero and the seven
-    acts) sits on the page tone; the product (features, privacy, plans) on
-    the opposite tone; the close (rewards, FAQ, CTA) back on the page tone;
-    and the footer opposite again. On the dark theme that is black, white,
-    black, white; on the light theme white, black, white, black. A
-    `.tone-invert` wrapper is the whole mechanism: the world paints the
-    ground under its wash, every `dark:` utility inside flips, and
-    `ChromeTone` re-tones the fixed chrome as each band passes under it.
-    Order is load-bearing: `World` maps scene *i* to colour family *i*.
-  */}
-  <World>
-    <Hero lang={lang} />
-    <PlaygroundSpan lang={lang} />
-    <ActConnectors lang={lang} />
-    <ActBots lang={lang} />
-    <ActAgents lang={lang} />
-    <ActDao lang={lang} />
-    <ActUseCases lang={lang} />
-    <div class="tone-invert">
-      <SurfacesStrip lang={lang} />
-      <Features lang={lang} />
-      <Privacy lang={lang} />
-      <Plans lang={lang} />
+  <Hero lang={lang} />
+
+  <section id="build" class="relative overflow-x-clip py-24 sm:py-32">
+    <div class="container-page grid items-center gap-12 lg:grid-cols-[2fr_3fr]">
+      <div>
+        <SectionHeading eyebrow={l.build.eyebrow} title={l.build.title} subtitle={l.build.subtitle} align="left" />
+        <ol class="reveal-stagger mt-8 space-y-5">
+          {
+            l.build.steps.map((s, i) => (
+              <li class="reveal flex gap-4">
+                <span class="grid size-8 shrink-0 place-items-center rounded-full bg-brand-500/10 font-mono text-sm text-brand-700 ring-1 ring-brand-500/25 dark:text-brand-300">
+                  {i + 1}
+                </span>
+                <div>
+                  <h3 class="font-semibold text-ink-950 dark:text-white">{s.title}</h3>
+                  <p class="mt-1 text-ink-600 dark:text-ink-300">{s.body}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+      <div class="reveal" data-motion="rise">
+        <AppVideo slug="home-build" alt={l.build.videoAlt} frame="browser" title="x.nexow.ai" />
+      </div>
     </div>
-    <RewardsTeaser lang={lang} />
-    <Faq lang={lang} group="home-faq" appear />
-    <CtaBand lang={lang} appear />
-    <div data-world-scene class="world-close tone-invert">
-      <Footer followTheme />
+
+    <p class="container-page mt-20 text-center font-mono text-xs uppercase tracking-widest text-ink-500 dark:text-ink-400">{l.build.wallLabel}</p>
+    <div class="mt-6 flex flex-col gap-4" aria-hidden="true">
+      {
+        wall.map((row, i) => (
+          <div class="group flex overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_8%,black_92%,transparent)]">
+            <div class:list={['flex w-max shrink-0 gap-4 pr-4 group-hover:[animation-play-state:paused]', i === 0 ? 'animate-marquee' : 'animate-marquee-reverse']}>
+              {[...row, ...row].map((src) => (
+                <Image
+                  src={src}
+                  alt=""
+                  aria-hidden="true"
+                  width={195}
+                  densities={[2]}
+                  loading="lazy"
+                  class="size-40 shrink-0 rounded-2xl object-cover shadow-lg shadow-ink-950/10 ring-1 ring-ink-900/10 sm:size-48 dark:shadow-black/40 dark:ring-white/10"
+                />
+              ))}
+            </div>
+          </div>
+        ))
+      }
     </div>
-  </World>
+  </section>
+
+  <section id="canvas" class="py-24 sm:py-32">
+    <div class="container-page">
+      <SectionHeading eyebrow={l.canvas.eyebrow} title={l.canvas.title} subtitle={l.canvas.subtitle} class="mx-auto mb-10" />
+      <div class="reveal mx-auto max-w-6xl">
+        <CanvasTabs tabs={l.canvas.tabs} label={l.canvas.eyebrow} />
+      </div>
+      <ul class="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2">
+        {
+          l.canvas.chips.map((chip) => (
+            <li class="rounded-full bg-ink-900/5 px-3 py-1.5 text-sm text-ink-700 dark:bg-white/5 dark:text-ink-200">{chip}</li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <div class="tone-invert">
+    <section id="agents" class="bg-white py-24 text-ink-900 sm:py-32 dark:bg-ink-950 dark:text-ink-200">
+      <div class="container-page">
+        <SectionHeading eyebrow={l.agents.eyebrow} title={l.agents.title} subtitle={l.agents.subtitle} class="mx-auto mb-12" />
+        <div class="reveal-stagger grid gap-5 md:grid-cols-2">
+          {
+            l.agents.tiles.map((tile) => (
+              <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-ink-50 ring-1 ring-ink-900/10 dark:bg-white/[0.04] dark:ring-white/10">
+                <div class="p-6 sm:p-8">
+                  <span class="inline-grid size-10 place-items-center rounded-xl bg-brand-500/10 text-brand-600 ring-1 ring-brand-500/25 dark:text-brand-300">
+                    <Icon name={tile.icon} class="size-5" />
+                  </span>
+                  <h3 class="mt-4 text-xl font-semibold text-ink-950 dark:text-white">{tile.title}</h3>
+                  <p class="mt-2 text-ink-600 dark:text-ink-300">{tile.body}</p>
+                </div>
+                <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" class="mt-auto" />
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="everywhere" class="py-24 sm:py-32">
+    <div class="container-page">
+      <SectionHeading eyebrow={l.everywhere.eyebrow} title={l.everywhere.title} subtitle={l.everywhere.subtitle} class="mx-auto mb-12" />
+      <div class="reveal-stagger grid gap-5 lg:grid-cols-3">
+        {
+          l.everywhere.surfaces.map((s) => {
+            const meta = SURFACE[s.id];
+            return (
+              <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-ink-900/10 dark:bg-white/[0.04] dark:ring-white/10">
+                <div class="relative h-72 overflow-hidden bg-gradient-to-br from-brand-500/10 via-transparent to-accent-500/10">
+                  {'still' in meta ? (
+                    <div class="absolute left-8 top-8 w-[175%]">
+                      <AppVideo slug={`home-${s.id}`} alt={s.alt} frame={meta.frame} title="nexow" still={meta.still} />
+                    </div>
+                  ) : (
+                    <div class="absolute inset-x-0 top-8">
+                      <PhoneReel alts={l.everywhere.phoneScreens} class="!max-w-[11rem]" />
+                    </div>
+                  )}
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-8">
+                  <h3 class="text-xl font-semibold text-ink-950 dark:text-white">{s.title}</h3>
+                  <p class="mt-2 text-ink-600 dark:text-ink-300">{s.body}</p>
+                  <ul class="mt-4 space-y-2 text-sm text-ink-700 dark:text-ink-200">
+                    {s.points.map((p) => (
+                      <li class="flex gap-2">
+                        <Icon name="check" class="mt-0.5 size-4 shrink-0 text-brand-500" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                  <a href={localizePath(meta.href, lang)} class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:underline dark:text-brand-300">
+                    {s.cta}
+                    <Icon name="arrow" class="size-4" />
+                  </a>
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+      <p class="reveal mt-8 flex items-center justify-center gap-2 text-center text-sm text-ink-600 dark:text-ink-300">
+        <Icon name="plug" class="size-4 text-brand-500" />
+        {l.everywhere.mcp}
+      </p>
+    </div>
+  </section>
+
+  <section id="connect" class="overflow-x-clip py-24 sm:py-32">
+    <div class="container-page">
+      <SectionHeading eyebrow={l.connect.eyebrow} title={l.connect.title} subtitle={l.connect.subtitle} class="mx-auto mb-10" />
+      <p class="reveal mb-10 text-center">
+        <span class="font-display text-6xl font-semibold text-ink-950 dark:text-white">{CONNECTOR_LIVE_COUNT}</span>
+        <span class="ml-2 text-ink-600 dark:text-ink-300">{l.connect.countLabel}</span>
+      </p>
+    </div>
+    <ConnectorMarquee tone="light" />
+    <div class="container-page mt-10 flex flex-wrap justify-center gap-3">
+      <Button href={localizePath('/connectors', lang)} variant="primary" iconRight="plug">{l.connect.connectorsCta}</Button>
+      <Button href={localizePath('/community', lang)} variant="secondary" iconRight="users">{l.connect.communityCta}</Button>
+    </div>
+  </section>
+
+  <Faq lang={lang} group="home-faq" />
+  <CtaBand lang={lang} secondary={l.ctaSecondary} secondaryHref={localizePath('/plans', lang)} />
 </Layout>

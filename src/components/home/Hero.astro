@@ -1,0 +1,122 @@
+---
+/**
+ * The opening screen: one promise, one prompt, and the product itself on a device stage —
+ * a desktop window playing the canvas with the native phone app overlapping it.
+ */
+import { SITE, type Lang } from '../../i18n/config';
+import { useContent } from '../../i18n/content';
+import { en } from '../../i18n/locales/en';
+import { promptAppUrl, appUrl } from '../../lib/appDeepLinks';
+import tradingDesk from '../../assets/app/trading-desk.png';
+import AppVideo from '../AppVideo.astro';
+import Button from '../Button.astro';
+import Icon from '../Icon.astro';
+import PhoneReel from './PhoneReel.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const c = useContent(lang);
+const l = c.landing ?? en.landing!;
+const t = l.hero;
+const shared = c.home.hero;
+---
+
+<section id="hero" class="relative overflow-x-clip pb-20 pt-32 sm:pt-40" aria-labelledby="hero-title">
+  <div class="aurora-mesh pointer-events-none absolute inset-x-0 top-0 h-[44rem] opacity-60 [mask-image:linear-gradient(to_bottom,black,transparent)]" aria-hidden="true"></div>
+
+  <div class="container-page relative text-center">
+    <a
+      href="#agents"
+      class="enter inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-1.5 text-xs font-medium text-ink-700 ring-1 ring-ink-900/10 backdrop-blur hover:text-ink-950 dark:bg-white/5 dark:text-ink-200 dark:ring-white/15 dark:hover:text-white"
+    >
+      <span class="size-1.5 rounded-full bg-brand-500"></span>
+      {t.badge}
+      <Icon name="arrow" class="size-3.5" />
+    </a>
+
+    <h1
+      id="hero-title"
+      class="mx-auto mt-6 max-w-4xl whitespace-pre-line font-display text-5xl font-semibold leading-[1.02] tracking-tight text-ink-950 sm:text-7xl dark:text-white"
+      data-text-appear
+      data-text-appear-delay="0.1s"
+    >
+      {t.title}
+    </h1>
+    <p class="enter mx-auto mt-6 max-w-2xl text-lg text-ink-600 dark:text-ink-300" style="--enter-delay:0.25s">{t.subtitle}</p>
+
+    <!-- Live prompt → app: deep-links with ?signup&prompt= (see appDeepLinks.promptAppUrl). -->
+    <form
+      id="forge"
+      class="enter mx-auto mt-8 max-w-2xl"
+      style="--enter-delay:0.4s"
+      data-app-base={SITE.appUrl}
+      action={promptAppUrl(shared.promptExample)}
+      method="get"
+      target="_blank"
+    >
+      <label class="sr-only" for="hero-prompt">{t.promptLabel}</label>
+      <div class="flex items-center gap-2 rounded-2xl bg-white p-2 pl-4 shadow-xl shadow-ink-950/10 ring-1 ring-ink-900/10 focus-within:ring-2 focus-within:ring-brand-500 dark:bg-ink-900 dark:shadow-black/40 dark:ring-white/15">
+        <Icon name="sparkles" class="size-5 shrink-0 text-brand-500" />
+        <input
+          id="hero-prompt"
+          name="prompt"
+          type="text"
+          maxlength="500"
+          autocomplete="off"
+          placeholder={t.promptPlaceholder}
+          value={shared.promptExample}
+          class="min-w-0 flex-1 bg-transparent py-2 text-base text-ink-900 outline-none placeholder:text-ink-400 dark:text-white"
+        />
+        <button type="submit" class="inline-flex shrink-0 items-center gap-2 rounded-xl bg-ink-950 px-4 py-2.5 text-sm font-semibold text-white hover:bg-ink-800 dark:bg-white dark:text-ink-950 dark:hover:bg-ink-100">
+          {t.send}
+          <Icon name="rocket" class="size-4" />
+        </button>
+      </div>
+    </form>
+
+    <div class="enter mt-5 flex flex-wrap items-center justify-center gap-3" style="--enter-delay:0.5s">
+      <Button href={appUrl()} variant="secondary" external iconRight="external">{shared.ctaPrimary}</Button>
+      <Button href="#everywhere" variant="ghost" iconRight="arrow" class="dark:text-ink-200 dark:hover:bg-white/10 dark:hover:text-white">{t.secondary}</Button>
+    </div>
+    <p class="enter mt-4 text-sm text-ink-500 dark:text-ink-400" style="--enter-delay:0.55s">{t.note}</p>
+
+    <ul class="enter mx-auto mt-6 flex max-w-2xl flex-wrap justify-center gap-2" style="--enter-delay:0.6s">
+      {
+        t.platforms.map((p) => (
+          <li class="rounded-full px-3 py-1 font-mono text-xs text-ink-600 ring-1 ring-ink-900/10 dark:text-ink-300 dark:ring-white/15">{p}</li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <div class="container-page relative mt-16 sm:mt-20">
+    <div class="enter relative mx-auto max-w-6xl pr-10 sm:pr-24 lg:pr-36" style="--enter-delay:0.7s">
+      <div data-motion="tilt">
+        <AppVideo slug="home-stage" alt={t.stageAlt} frame="desktop" title="x.nexow.ai" still={tradingDesk} eager />
+      </div>
+      <div class="absolute -bottom-10 right-0 w-28 sm:w-44 lg:w-56" data-motion="lead">
+        <PhoneReel alts={l.everywhere.phoneScreens} eager />
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function initForge() {
+    const form = document.getElementById('forge') as HTMLFormElement | null;
+    if (!form || form.dataset.bound === '1') return;
+    form.dataset.bound = '1';
+    const base = (form.dataset.appBase || 'https://x.nexow.ai').replace(/\/$/, '');
+    const input = form.querySelector<HTMLInputElement>('#hero-prompt');
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      // `/?signup&prompt=…`, the bare `signup` flag that appDeepLinks.promptAppUrl writes.
+      const prompt = input?.value.trim();
+      const url = `${base}/?signup${prompt ? `&prompt=${encodeURIComponent(prompt)}` : ''}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  }
+  document.addEventListener('astro:page-load', initForge);
+</script>

@@ -130,24 +130,16 @@ describe.each(SAMPLE_LANGS)('home page in %s', (lang) => {
     }
   });
 
-  it('alternates tone in four bands: story, product, close, footer', async () => {
+  it('runs build, canvas, agents, apps, connect and FAQ in order, agents on the inverted band', async () => {
     const html = await render(pageFor('/', lang) as never, localizePath('/', lang));
-    /* Two invert wrappers, and only two: the product band (features, privacy,
-       plans) and the footer's close. The story and the close between them
-       stay on the page tone, so the page reads black / white / black / white
-       on the dark theme and the mirror on the light one. */
-    const bands = [...html.matchAll(/<div\b[^>]*\bclass="([^"]*\btone-invert\b[^"]*)"/g)].map(
-      (m) => m[1],
+    const order = ['hero', 'build', 'canvas', 'agents', 'everywhere', 'connect', 'faq'].map((id) =>
+      html.indexOf(`id="${id}"`),
     );
-    expect(bands).toHaveLength(2);
-    expect(bands[1]).toContain('world-close');
-    const product = html.search(/<div\b[^>]*\bclass="tone-invert"/);
-    expect(product).toBeGreaterThan(0);
-    expect(product).toBeGreaterThan(html.indexOf('id="use-cases"'));
-    expect(html.indexOf('id="features"')).toBeGreaterThan(product);
-    expect(html.indexOf('id="plans"')).toBeGreaterThan(product);
-    expect(html.indexOf('id="rewards"')).toBeGreaterThan(html.indexOf('id="plans"'));
-    expect(html.indexOf('id="rewards"')).toBeLessThan(html.indexOf('world-close tone-invert'));
+    expect(order.every((at) => at > 0)).toBe(true);
+    expect([...order].sort((a, b) => a - b)).toEqual(order);
+    const band = html.search(/<div\b[^>]*\bclass="tone-invert"/);
+    expect(band).toBeGreaterThan(order[2]);
+    expect(band).toBeLessThan(order[3]);
   });
 });
 

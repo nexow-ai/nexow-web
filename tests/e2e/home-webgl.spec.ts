@@ -1,12 +1,13 @@
 import { expect, test } from '@playwright/test';
 
 /**
- * The home page has no WebGL. The fixed, full-page world field and the hero
- * object that briefly replaced it are both gone; the hero stands on the
- * world's wash alone. This keeps either from coming back unnoticed.
+ * The home page has no WebGL. The fixed, full-page 3D world field and the hero
+ * object that briefly replaced it are both gone; the hero shows the product
+ * itself. This keeps either from coming back unnoticed.
  *
  * (TextAppear's short-lived 2D canvases, which draw the headings' dots as
- * they form, are not WebGL and are not what this guards.)
+ * they form, and the site-wide 2D DotField backdrop are not WebGL and are not
+ * what this guards.)
  */
 test('creates no WebGL context and no canvas in the hero or over the page', async ({ page }) => {
   await page.addInitScript(() => {
@@ -24,7 +25,7 @@ test('creates no WebGL context and no canvas in the hero or over the page', asyn
   await expect(page.locator('#hero canvas')).toHaveCount(0);
   const fixed = await page.evaluate(
     () =>
-      [...document.querySelectorAll('canvas')].filter((c) => {
+      [...document.querySelectorAll('canvas:not([data-dot-field])')].filter((c) => {
         for (let el: Element | null = c; el; el = el.parentElement) {
           if (getComputedStyle(el).position === 'fixed') return true;
         }

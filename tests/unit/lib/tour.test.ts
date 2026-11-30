@@ -82,12 +82,12 @@ describe('measureSectionHolds', () => {
 
   it('parks each hold so the title sits under the header, not mid-screen', () => {
     const tops = new Map([
-      ['plans', 4000],
-      ['rewards', 5200],
+      ['agents', 4000],
+      ['everywhere', 5200],
       ['faq', 6400],
     ]);
     const marks = measureSectionHolds(tops);
-    expect(marks.map((m) => m.id)).toEqual(['plans', 'rewards', 'faq']);
+    expect(marks.map((m) => m.id)).toEqual(['agents', 'everywhere', 'faq']);
     expect(marks[0].y).toBe(4000 - TOUR_HOLD_INSET);
     expect(marks[1].y).toBe(5200 - TOUR_HOLD_INSET);
     expect(marks[2].y).toBe(6400 - TOUR_HOLD_INSET);
@@ -101,17 +101,17 @@ describe('measureSectionHolds', () => {
   });
 
   it('takes the caller inset', () => {
-    const marks = measureSectionHolds(new Map([['plans', 4000]]), 64);
+    const marks = measureSectionHolds(new Map([['agents', 4000]]), 64);
     expect(marks[0].y).toBe(3936);
   });
 
   it('never starts a hold above the top of the page', () => {
-    const marks = measureSectionHolds(new Map([['plans', 8]]));
+    const marks = measureSectionHolds(new Map([['agents', 8]]));
     expect(marks[0].y).toBe(0);
   });
 
   it('ignores a non-finite inset and clamps a negative one', () => {
-    const tops = new Map([['plans', 4000]]);
+    const tops = new Map([['agents', 4000]]);
     expect(measureSectionHolds(tops, Number.NaN)[0].y).toBe(4000 - TOUR_HOLD_INSET);
     expect(measureSectionHolds(tops, -20)[0].y).toBe(4000);
   });
@@ -155,8 +155,8 @@ describe('crossesHold', () => {
 
 describe('holdSecondsAhead', () => {
   const marks = [
-    { id: 'plans', y: 1000, seconds: 2.5 },
-    { id: 'rewards', y: 2000, seconds: 2.5 },
+    { id: 'agents', y: 1000, seconds: 2.5 },
+    { id: 'everywhere', y: 2000, seconds: 2.5 },
     { id: 'faq', y: 3000, seconds: 2.5 },
   ];
 
@@ -169,7 +169,7 @@ describe('holdSecondsAhead', () => {
   });
 
   it('drops holds already taken or already passed', () => {
-    expect(holdSecondsAhead(1500, marks, new Set(['plans']), 0, 1, TOUR_END_HOLD)).toBeCloseTo(
+    expect(holdSecondsAhead(1500, marks, new Set(['agents']), 0, 1, TOUR_END_HOLD)).toBeCloseTo(
       2.5 + 2.5 + TOUR_END_HOLD,
       6,
     );
@@ -177,14 +177,14 @@ describe('holdSecondsAhead', () => {
   });
 
   it('adds an active freeze on top of what is still ahead', () => {
-    expect(holdSecondsAhead(1000, marks, new Set(['plans']), 1.2, 1, TOUR_END_HOLD)).toBeCloseTo(
+    expect(holdSecondsAhead(1000, marks, new Set(['agents']), 1.2, 1, TOUR_END_HOLD)).toBeCloseTo(
       1.2 + 2.5 + 2.5 + TOUR_END_HOLD,
       6,
     );
   });
 
   it('can clear the footer linger once it has finished', () => {
-    expect(holdSecondsAhead(9000, marks, new Set(['plans', 'rewards', 'faq']), 0, 1, 0)).toBe(0);
+    expect(holdSecondsAhead(9000, marks, new Set(['agents', 'everywhere', 'faq']), 0, 1, 0)).toBe(0);
   });
 
   it('treats a non-positive rate as x1 and ignores negative leftovers', () => {
