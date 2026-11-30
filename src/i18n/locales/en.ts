@@ -1142,7 +1142,7 @@ export const en: SiteContent = {
             id: 'dao',
             icon: 'vote',
             title: 'NXW and the DAO',
-            body: 'NXW is the Solana utility token for governance, the treasury, credits and random rewards, with referrals that bring friends along.',
+            body: 'NXW is Nexow’s utility and governance token on Solana: spend it on credits and services, vote with it on the roadmap and the treasury. Referrals bring friends along.',
             steps: [
               { title: 'Vote on proposals', body: 'Holders steer where Nexow goes next.', at: [38, 32] },
               { title: 'Refer friends', body: 'Share your code from the Community panel.', at: [68, 70] },
@@ -1431,7 +1431,7 @@ export const en: SiteContent = {
       },
       {
         q: 'When do credit and token rewards land?',
-        a: 'Badge credit rewards are live today — every tier and medal pays prepaid credits into your balance once the app verifies the unlock. NXW payouts and level-up bonuses ship with the Nexow DAO. NXW dry-mints on Solana on August 14, 2026 — 10M utility (mint/burn for goods & services) plus 10M open mint at 1 USDC each.',
+        a: 'Badge credit rewards are live today — every tier and medal pays prepaid credits into your balance once the app verifies the unlock. NXW payouts and level-up bonuses ship with the Nexow DAO. NXW is on Solana devnet now (minted August 14, 2026); the mainnet date is to be announced. Supply: 10M utility (minted when earned, burned when spent on goods & services) plus 10M open mint at 1 USDC each.',
       },
     ],
   },
@@ -1439,16 +1439,16 @@ export const en: SiteContent = {
     eyebrow: 'Reputation & rewards',
     title: 'Building on Nexow earns you something',
     subtitle:
-      'Every post, widget, bot and publish feeds one score. The score unlocks badges, every badge tier pays free credits into your balance, and when the DAO opens the same ladder pays NXW governance tokens.',
+      'Every post, widget, bot and publish feeds one score. The score unlocks badges, every badge tier pays free credits into your balance, and when the DAO opens the same ladder pays NXW, Nexow’s utility and governance token.',
     live: 'Live in the app',
     planned: 'Planned',
     plannedNote:
-      'Points, badges, levels and free credit rewards are live in the app today. NXW payouts and level-up bonuses ship with the Nexow DAO — NXW dry-mints August 14, 2026.',
+      'Points, badges, levels and free credit rewards are live in the app today. NXW payouts and level-up bonuses ship with the Nexow DAO — NXW is on Solana devnet now; the mainnet date is to be announced.',
     teaser: {
       badges: 'Medals for what you build and ship',
       levels: 'Ranks unlocked by reputation points',
       credits: 'Free AI credits paid when you unlock a badge',
-      tokens: 'NXW — governance, treasury, credits & more',
+      tokens: 'NXW — utility and governance token',
     },
     points: {
       title: 'Points are just your work, counted',
@@ -1609,10 +1609,10 @@ export const en: SiteContent = {
     ledger: {
       title: 'The reward ladder',
       body:
-        'Each badge unlock pays spendable AI credits today. NXW — the Solana utility token for governance, treasury, credits, and random rewards — ships with the DAO. Same credit schedule for everyone, on every plan.',
+        'Each badge unlock pays spendable AI credits today. NXW — Nexow’s utility and governance token on Solana, for credits, goods and services, ballots and the treasury — ships with the DAO. Same credit schedule for everyone, on every plan.',
       tokenName: 'NXW',
       tokenNote:
-        'Ladder NXW comes from the 10M utility pool — minted and burned when it is spent on goods and services.',
+        'Ladder NXW comes from the 10M utility pool — minted when earned, burned when spent on goods and services.',
       colUnlock: 'Unlock',
       colCount: 'Available',
       colPoints: 'Points',
@@ -1638,25 +1638,25 @@ export const en: SiteContent = {
       months: '= {n} months of Elite-grade generation, earned',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'One token. Five jobs. Twenty million max.',
+        title: 'One token. Two roles. Twenty million max.',
         body:
           'NXW is how the DAO actually runs — not a sticker on a roadmap slide. Vote, fund, earn, spend, get surprised. Rules are immutable. The token is transferable. It trades.',
         traits: ['Immutable', 'Transferable', 'Traded'],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet mint',
             value: 'Aug 14, 2026',
-            note: 'NXW goes live on Solana. Mark the day.',
+            note: 'Minted on Solana devnet for testing. Mainnet date to be announced.',
           },
           {
             label: 'Utility pool',
             value: '10M NXW',
-            note: 'Minted and burned when exchanged for goods & services.',
+            note: 'Minted when earned, burned when spent on goods & services.',
           },
           {
             label: 'Open mint',
             value: '10M · 1 USDC',
-            note: 'Anyone can mint in the DAO on dry-mint day — one USDC each.',
+            note: 'Anyone can mint in the DAO at mainnet launch — one USDC each.',
           },
           {
             label: 'Hard cap',
@@ -1692,7 +1692,7 @@ export const en: SiteContent = {
     dao: {
       title: 'Not a side quest',
       body:
-        'NXW is the Solana utility token that decides the roadmap, moves the treasury, buys credits, and drops random rewards. Earn it by building. Use it like you mean it.',
+        'NXW is Nexow’s utility and governance token on Solana: it buys credits, goods and services, decides the roadmap, and moves the treasury. Earn it by building. Use it like you mean it.',
       cards: [
         { icon: 'vote', title: 'Governance', body: 'Propose and vote. Anyone holding NXW can put an idea on the ballot.' },
         { icon: 'vault', title: 'Treasury', body: 'A shared treasury funds bounties and grants the community votes in.' },

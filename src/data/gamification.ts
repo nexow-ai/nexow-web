@@ -578,7 +578,7 @@ export const MAX_BADGE_POINTS =
  *
  * Two currencies, one ladder:
  *   • CREDITS  — spendable AI generation, priced at the same $15 / 1M as a pack.
- *   • NXW     — the DAO's Solana governance token, from the community allocation.
+ *   • NXW     — Nexow's Solana utility and governance token, from the utility pool.
  * ------------------------------------------------------------------ */
 
 export interface RewardRow {
