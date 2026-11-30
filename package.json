@@ -61,7 +61,8 @@
     "reading-time": "^1.5.0",
     "satteri": "^0.9.4",
     "sharp": "^0.35.3",
-    "tailwindcss": "^4.3.2"
+    "tailwindcss": "^4.3.2",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
@@ -73,6 +74,7 @@
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/git": "^10.0.1",
     "@types/jsdom": "^28.0.3",
+    "@types/three": "^0.187.0",
     "@vitest/coverage-v8": "^4.1.10",
     "axe-core": "^4.12.1",
     "husky": "^9.1.7",
