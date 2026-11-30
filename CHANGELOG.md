@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.4](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.3...v1.7.1-dev.4) (2026-11-30)
+
+
+### Features
+
+* **features:** take card stills from src/assets/features too ([d44e514](https://github.com/nexow-ai/nexow-web/commit/d44e514708d50e9251649b542bdccc788570c9c7))
+* **home:** lead the canvas tabs with a recorded world-events globe ([04968e0](https://github.com/nexow-ai/nexow-web/commit/04968e0f2d47ba4ce833b7912a391c2f6f9c8b39))
+
 ## [1.7.1-dev.3](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.2...v1.7.1-dev.3) (2026-11-30)
 
 
