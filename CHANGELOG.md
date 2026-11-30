@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.8](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.7...v1.7.1-dev.8) (2026-11-30)
+
+
+### Bug Fixes
+
+* **contact:** preselect the inquiry type from ?type= on the client ([c818a53](https://github.com/nexow-ai/nexow-web/commit/c818a5376d123320e56a96964f0e99f94be22505))
+* **features:** keep the 3D tour stage controls clickable ([2a17450](https://github.com/nexow-ai/nexow-web/commit/2a1745065cf90f59eb6c7d5b419f4bc840cd36e7))
+
 ## [1.7.1-dev.7](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.6...v1.7.1-dev.7) (2026-11-30)
 
 
