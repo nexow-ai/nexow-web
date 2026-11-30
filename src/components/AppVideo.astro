@@ -24,11 +24,11 @@ const {
   slug,
   alt,
   frame = 'browser',
-  width = frame === 'phone' ? 540 : 1600,
-  height = frame === 'phone' ? 1170 : 1000,
+  still,
+  width = still?.width ?? (frame === 'phone' ? 540 : 1600),
+  height = still?.height ?? (frame === 'phone' ? 1170 : 1000),
   title,
   eager = false,
-  still,
   class: className = '',
 } = Astro.props;
 
