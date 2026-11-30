@@ -38,6 +38,9 @@ export default getViteConfig({
         'scripts/encode-videos.mjs',
         'scripts/sync-dev-with-main.mjs',
         'scripts/record/**',
+        // The features tour's WebGL layer needs a real GPU context, which jsdom has not; it is
+        // exercised in a browser by tests/e2e/features-tour.spec.ts.
+        'src/lib/featureTour.ts',
       ],
       thresholds: {
         lines: 100,

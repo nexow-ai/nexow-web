@@ -51,10 +51,10 @@ describe.skipIf(!built)('shipped payload', () => {
   });
 
   it('loads three.js lazily, for the features tour only', () => {
-    /* One chunk: three.js plus the helix. Only the /features page script
+    /* One chunk: three.js plus the helix (~523 KB at r187). Only the /features page script
        imports it, dynamically, so no document may reference it up front. */
     expect(tour, 'the features tour chunk was not emitted').toHaveLength(1);
-    expect(kb(sizeOf(tour)), `the tour chunk is ${kb(sizeOf(tour))} KB`).toBeLessThan(700);
+    expect(kb(sizeOf(tour)), `the tour chunk is ${kb(sizeOf(tour))} KB`).toBeLessThan(580);
     const name = path.basename(tour[0]);
     const eager = walk(DIST)
       .filter((f) => f.endsWith('.html') && fs.readFileSync(f, 'utf8').includes(name))
