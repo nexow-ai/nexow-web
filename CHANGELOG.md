@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.6.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.6.1-dev.1...v1.6.1-dev.2) (2026-11-30)
+
+
+### Features
+
+* **home:** show real dashboard screens in the hero, tabs and app cards ([be0f5a0](https://github.com/nexow-ai/nexow-web/commit/be0f5a030e3670b4d2c963fd08e531b253a11284))
+* **video:** size the frame from its still screenshot ([2ca0444](https://github.com/nexow-ai/nexow-web/commit/2ca0444d6ef5c3c93f46c77e3ca6c1949ee2f149))
+
 ## [1.6.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.6.0...v1.6.1-dev.1) (2026-11-30)
 
 
