@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.9](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.8...v1.7.1-dev.9) (2026-11-30)
+
+
+### Features
+
+* **home:** add the cloud and copilot agent-tile clips ([b76b983](https://github.com/nexow-ai/nexow-web/commit/b76b98343d751c837c410752c8faa3e1e3852102))
+* **home:** play agent-tile clips on hover ([28e887b](https://github.com/nexow-ai/nexow-web/commit/28e887b5ac9f30851c6b9bc78dba7b250f20a14a))
+
 ## [1.7.1-dev.8](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.7...v1.7.1-dev.8) (2026-11-30)
 
 
