@@ -118,7 +118,11 @@ export const en: SiteContent = {
       items: [
         {
           q: 'What is Nexow?',
-          a: 'Nexow is a widget canvas. Describe what you need in plain language and it generates a working widget — moodboards, planners, games, social tools, databases, market dashboards or custom workflows — that you can arrange, edit by conversation, and reuse across workspaces.',
+          a: 'Nexow turns plain language into live widgets, whole dashboards and AI agents on a canvas you control. Describe what you need — a market desk, a habit tracker, a project board, a game — and Nexow writes, runs and checks the code, then lets you refine it by conversation.',
+        },
+        {
+          q: 'Which devices does Nexow run on?',
+          a: 'Any modern browser, a desktop app for macOS (Apple Silicon), Windows and Linux, and native iOS and Android apps with home-screen and lock-screen widgets. The same workspace syncs across all of them, and an MCP connector brings Nexow into Claude Code, Cursor and Codex.',
         },
         {
           q: 'Do I need to know how to code?',
@@ -138,15 +142,15 @@ export const en: SiteContent = {
         },
         {
           q: 'What are connectors?',
-          a: 'Connectors wire widgets to live data — 90 today across databases, wallets, social apps, brokers, exchanges and open data. Where CORS allows, calls can run straight from your browser. Many widgets need no connector at all and keep state local until you choose to sync.',
+          a: 'Connectors wire widgets to live data: brokers, exchanges and prediction markets, databases, wallets, social apps, Gmail and Google Calendar, AI model providers and open data. Where CORS allows, calls run straight from your browser. Many widgets need no connector at all and keep state local until you choose to sync.',
         },
         {
-          q: 'What are bots and agents?',
-          a: 'Bots are cloud watchers: they check a source on a schedule and fire signals or alerts when a condition is true — even with your tab closed. Agents are AI workers with a full harness (model, memory, skills, tools, knowledge, triggers) that reason through a tool loop and act on what they find. Copilot helps you build and arrange the workspace itself.',
+          q: 'What happened to bots and agents?',
+          a: 'They became app widgets: widgets with their own cloud backend. An app widget can run scheduled jobs, fire alerts, host agents and agent teams, publish an HTTP API, keep a database and take payments, even with your tab closed. Copilot works on top: up to eight agents in parallel that search, build widgets and operate the app for you, and ask before anything that counts.',
         },
         {
           q: 'How much does it cost?',
-          a: 'Free includes the full widget canvas, library, cloud sync, 10 bots, 3 agents, community access and 100,000 AI credits at sign-up. Badge unlocks pay more free credits as you build. Lite and Elite add monthly credits, higher automation quotas and premium appearance — checkout is coming soon. See Plans for the full comparison.',
+          a: 'Free includes the full canvas, unlimited widgets, cloud sync, community access, 10 app-widget backends (3 of them with AI) and 100,000 AI credits at sign-up. Badge unlocks pay more free credits as you build. Lite ($9.99/month) and Elite ($69.99/month) add monthly credits, more backends and premium appearance. See Plans for the full comparison.',
         },
       ],
     },
