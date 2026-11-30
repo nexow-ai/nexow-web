@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.11](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.10...v1.7.1-dev.11) (2026-11-30)
+
+
+### Bug Fixes
+
+* **content:** describe NXW as a utility and governance token on devnet ([390c2cd](https://github.com/nexow-ai/nexow-web/commit/390c2cdb553813f384206363d5fd5db1d2212e17))
+
+
+### Features
+
+* **community:** refresh the DAO section and give it its own button label ([24da228](https://github.com/nexow-ai/nexow-web/commit/24da2288348a526db8aabe7c4f2438fedc021466))
+
 ## [1.7.1-dev.10](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.9...v1.7.1-dev.10) (2026-11-30)
 
 
