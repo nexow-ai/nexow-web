@@ -191,7 +191,10 @@ const sections = [
         <div class="reveal-stagger grid gap-5 md:grid-cols-2">
           {
             l.agents.tiles.map((tile) => (
-              <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-ink-50 ring-1 ring-ink-900/10 dark:bg-white/[0.04] dark:ring-white/10">
+              <article
+                class="group reveal flex flex-col overflow-hidden rounded-3xl bg-ink-50 ring-1 ring-ink-900/10 dark:bg-white/[0.04] dark:ring-white/10"
+                data-hover-play
+              >
                 <div class="p-6 sm:p-8">
                   <span class="inline-grid size-10 place-items-center rounded-xl bg-brand-500/10 text-brand-600 ring-1 ring-brand-500/25 dark:text-brand-300">
                     <Icon name={tile.icon} class="size-5" />
@@ -200,7 +203,19 @@ const sections = [
                   <p class="mt-2 text-ink-600 dark:text-ink-300">{tile.body}</p>
                 </div>
                 {(recorded(`home-${tile.id}`) || TILE_STILL[tile.id]) && (
-                  <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={TILE_STILL[tile.id]} sound={tile.id === 'kwami'} class="mt-auto" />
+                  <div class="relative mt-auto">
+                    <AppVideo slug={`home-${tile.id}`} alt={tile.alt} frame="none" still={TILE_STILL[tile.id]} sound={tile.id === 'kwami'} />
+                    {recorded(`home-${tile.id}`) && (
+                      <span
+                        class="pointer-events-none absolute inset-0 hidden place-items-center transition-opacity duration-300 group-hover:opacity-0 group-focus-within:opacity-0 [@media(hover:hover)]:grid"
+                        aria-hidden="true"
+                      >
+                        <span class="grid size-12 place-items-center rounded-full bg-white/90 text-ink-950 shadow-lg ring-1 ring-black/10">
+                          <Icon name="play" class="size-5 translate-x-px" />
+                        </span>
+                      </span>
+                    )}
+                  </div>
                 )}
               </article>
             ))
@@ -276,3 +291,28 @@ const sections = [
   <Faq lang={lang} group="home-faq" />
   <CtaBand lang={lang} secondary={l.ctaSecondary} secondaryHref={localizePath('/plans', lang)} />
 </Layout>
+
+<script>
+  // Agent cards play their clip while hovered (or focused) and rewind when left. AppVideo skips
+  // its in-view autoplay inside [data-hover-play] on devices that can hover; touch keeps it.
+  function initHoverPlay() {
+    if (!matchMedia('(hover: hover)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll<HTMLElement>('[data-hover-play]:not([data-hover-ready])').forEach((card) => {
+      card.dataset.hoverReady = '1';
+      const v = card.querySelector('video');
+      if (!v) return;
+      const play = () => {
+        if (v.dataset.paused !== '1') void v.play().catch(() => {});
+      };
+      const stop = () => {
+        v.pause();
+        v.currentTime = 0;
+      };
+      card.addEventListener('pointerenter', play);
+      card.addEventListener('pointerleave', stop);
+      card.addEventListener('focusin', play);
+      card.addEventListener('focusout', stop);
+    });
+  }
+  document.addEventListener('astro:page-load', initHoverPlay);
+</script>
