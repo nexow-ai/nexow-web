@@ -642,14 +642,14 @@ export const en: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Own it',
-        title: 'A DAO on Solana, and a token that pays every week',
-        body: 'NXW is the Solana token behind Nexow. Hold it and you own a piece of the platform: you vote on the roadmap, you steer the treasury, and every week the DAO pays holders their cut — on-chain, in proportion to what they hold. The DAO opens with the NXW mint.',
+        eyebrow: 'Steer it',
+        title: 'A DAO on Solana, powered by a utility token',
+        body: 'NXW is the utility token behind Nexow. Use it to vote on the roadmap, steer the treasury, and pay for AI credits and services across the platform. It is not a share in Nexow and pays no dividends. The DAO opens with the NXW mint.',
         beats: [
           { label: 'Hold', detail: 'NXW on Solana — 20M hard cap, transferable, in a wallet you control' },
           { label: 'Vote', detail: 'Propose features, connectors and rules, then decide them in public ballots' },
           { label: 'Fund', detail: 'A shared treasury for bounties, grants and whatever the ballots fund next' },
-          { label: 'Earn', detail: 'Weekly dividends: every holder gets their share, paid on-chain every week' },
+          { label: 'Use', detail: 'Spend NXW on AI credits, goods and services across Nexow' },
         ],
       },
       useCases: {
@@ -1032,14 +1032,6 @@ export const en: SiteContent = {
         conditionTrue: 'condition true',
         caption: 'one signal, four destinations, at the same time',
       },
-      dao: {
-        ledger: 'dividends',
-        chain: 'solana · weekly · on-chain',
-        weekAgo: 'week −{n}',
-        thisWeek: 'this week',
-        paid: 'paid',
-        due: 'due',
-      },
       privacy: {
         chrome: 'settings · workspace security',
         scoped: 'scoped',
@@ -1347,7 +1339,7 @@ export const en: SiteContent = {
       badge: 'Coming soon',
       title: 'Own the roadmap with the Nexow DAO.',
       subtitle:
-        'NXW is the Solana token for governance, treasury, dividends, buying credits, and random rewards. Dry mint August 14, 2026 — 20M hard cap.',
+        'NXW is the Solana utility token for governance, treasury, buying credits, and random rewards. Dry mint August 14, 2026 — 20M hard cap.',
       body:
         'The DAO tab is already in the community panel as a teaser — real ballots, treasury and creator rewards land next. Until then, reputation and medals are live so early makers start ahead.',
       pillars: [
@@ -1362,9 +1354,9 @@ export const en: SiteContent = {
           body: 'Steer a shared treasury: bounties, grants, and whatever the ballots fund next.',
         },
         {
-          icon: 'coins',
-          title: 'Dividends',
-          body: 'Holders earn a cut when the DAO distributes — skin in the game, paid on-chain.',
+          icon: 'store',
+          title: 'Goods & services',
+          body: 'Utility NXW is minted and burned when you spend it on goods and services across Nexow.',
         },
         {
           icon: 'sparkles',
@@ -1898,7 +1890,7 @@ export const en: SiteContent = {
       badges: 'Medals for what you build and ship',
       levels: 'Ranks unlocked by reputation points',
       credits: 'Free AI credits paid when you unlock a badge',
-      tokens: 'NXW — governance, treasury, dividends & more',
+      tokens: 'NXW — governance, treasury, credits & more',
     },
     points: {
       title: 'Points are just your work, counted',
@@ -2059,7 +2051,7 @@ export const en: SiteContent = {
     ledger: {
       title: 'The reward ladder',
       body:
-        'Each badge unlock pays spendable AI credits today. NXW — the Solana token for governance, treasury, dividends, credits, and random rewards — ships with the DAO. Same credit schedule for everyone, on every plan.',
+        'Each badge unlock pays spendable AI credits today. NXW — the Solana utility token for governance, treasury, credits, and random rewards — ships with the DAO. Same credit schedule for everyone, on every plan.',
       tokenName: 'NXW',
       tokenNote:
         'Ladder NXW comes from the 10M utility pool — minted and burned when it is spent on goods and services.',
@@ -2127,11 +2119,6 @@ export const en: SiteContent = {
             body: 'Steer the shared pot — bounties, grants, and whatever the community funds next.',
           },
           {
-            icon: 'coins',
-            title: 'Dividends',
-            body: 'When the DAO distributes, holders get a cut. Skin in the game, paid on-chain.',
-          },
-          {
             icon: 'sparkles',
             title: 'Buy credits',
             body: 'Spend NXW for AI fuel — same credits you use to generate and refine widgets.',
@@ -2147,11 +2134,10 @@ export const en: SiteContent = {
     dao: {
       title: 'Not a side quest',
       body:
-        'NXW is the Solana token that decides the roadmap, moves the treasury, pays dividends, buys credits, and drops random rewards. Earn it by building. Use it like you mean it.',
+        'NXW is the Solana utility token that decides the roadmap, moves the treasury, buys credits, and drops random rewards. Earn it by building. Use it like you mean it.',
       cards: [
         { icon: 'vote', title: 'Governance', body: 'Propose and vote. Anyone holding NXW can put an idea on the ballot.' },
         { icon: 'vault', title: 'Treasury', body: 'A shared treasury funds bounties and grants the community votes in.' },
-        { icon: 'coins', title: 'Dividends', body: 'Holders earn a cut when the DAO distributes on-chain.' },
         { icon: 'sparkles', title: 'Buy credits', body: 'Spend NXW for AI generation — fuel for the canvas.' },
         { icon: 'gift', title: 'Random rewards', body: 'Surprise drops and lottery-style payouts from the DAO.' },
       ],

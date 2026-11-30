@@ -944,14 +944,14 @@ export const tr = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Sahip olun',
-        title: 'Solana üzerinde bir DAO ve her hafta ödeme yapan bir token',
-        body: 'NXW, Nexow’un arkasındaki Solana tokenıdır. Onu tutun, platformun bir parçasına sahip olun: yol haritasına oy verirsiniz, hazineyi yönlendirirsiniz ve DAO her hafta sahiplere paylarını öder — on-chain, tuttukları miktarla orantılı olarak. DAO, NXW mint’iyle birlikte açılır.',
+        eyebrow: 'Yön verin',
+        title: 'Solana üzerinde bir DAO ve bir fayda tokenı',
+        body: 'NXW, Nexow’un arkasındaki fayda tokenıdır. Onunla yol haritasına oy verir, hazineyi yönlendirir ve platformdaki yapay zekâ kredileri ile hizmetler için ödeme yaparsınız. Nexow’da bir pay değildir ve temettü ödemez. DAO, NXW mint’iyle birlikte açılır.',
         beats: [
           { label: 'Tut', detail: 'Solana’da NXW — 20M sabit arz, transfer edilebilir, kontrolünüzdeki bir cüzdanda' },
           { label: 'Oy ver', detail: 'Özellik, bağlantı ve kural önerin, sonra bunları açık oylamalarda karara bağlayın' },
           { label: 'Fonla', detail: 'Ödüller, hibeler ve oylamaların sıradaki fonladığı her şey için ortak bir hazine' },
-          { label: 'Kazan', detail: 'Haftalık temettüler: her sahip payını alır, her hafta on-chain ödenir' },
+          { label: 'Kullan', detail: 'NXW’yi Nexow’daki yapay zekâ kredileri, ürünler ve hizmetler için harcayın' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const tr = {
         signal: 'sinyal',
         conditionTrue: 'koşul doğru',
         caption: 'tek sinyal, dört hedef, aynı anda',
-      },
-      dao: {
-        ledger: 'temettüler',
-        chain: 'solana · haftalık · on-chain',
-        weekAgo: 'hafta −{n}',
-        thisWeek: 'bu hafta',
-        paid: 'ödendi',
-        due: 'ödenecek',
       },
       privacy: {
         chrome: 'ayarlar · çalışma alanı güvenliği',
@@ -2334,7 +2326,7 @@ export const tr = {
       badges: 'Ürettikleriniz ve yayınladıklarınız için madalyalar',
       levels: 'İtibar puanlarıyla açılan rütbeler',
       credits: 'Açılışlardan gelen, harcanabilir yapay zekâ üretimi',
-      tokens: 'NXW — yönetişim, hazine, temettü ve dahası',
+      tokens: 'NXW — yönetişim, hazine, kredi ve dahası',
     },
     points: {
       title: 'Puanlar yalnızca sizin emeğinizin sayılmış hâli',
@@ -2498,7 +2490,7 @@ export const tr = {
     },
     ledger: {
       title: 'Ödül merdiveni',
-      body: 'Her açılış iki kez öder: harcanabilir yapay zekâ kredisi ve NXW — yönetişim, hazine, temettü, kredi ve rastgele ödüller için Solana tokenı. Herkes için, her planda aynı takvim.',
+      body: 'Her açılış iki kez öder: harcanabilir yapay zekâ kredisi ve NXW — yönetişim, hazine, kredi ve rastgele ödüller için Solana fayda tokenı. Herkes için, her planda aynı takvim.',
       tokenName: 'NXW',
       tokenNote: 'Merdiven NXW’si 10M’lik fayda havuzundan gelir: mal ve hizmetlere harcandığında basılır ve yakılır.',
       colUnlock: 'Açılış',
@@ -2568,11 +2560,6 @@ export const tr = {
             body: 'Ortak kasayı yönlendirin — ödüller, hibeler ve topluluğun sırada fonlayacağı her şey.',
           },
           {
-            icon: 'coins',
-            title: 'Temettü',
-            body: 'DAO dağıtım yaptığında sahipler pay alır. Gerçekten dahil olmanın karşılığı, zincir üstünde ödenir.',
-          },
-          {
             icon: 'sparkles',
             title: 'Kredi satın al',
             body: 'NXW’yi yapay zekâ yakıtına harcayın — widget üretip iyileştirirken kullandığınız kredilerin aynısı.',
@@ -2587,7 +2574,7 @@ export const tr = {
     },
     dao: {
       title: 'Yan görev değil',
-      body: 'NXW, yol haritasına karar veren, hazineyi hareket ettiren, temettü ödeyen, kredi satın alan ve rastgele ödüller dağıtan Solana tokenıdır. Üreterek kazanın. Ciddiyetle kullanın.',
+      body: 'NXW, yol haritasına karar veren, hazineyi hareket ettiren, kredi satın alan ve rastgele ödüller dağıtan Solana fayda tokenıdır. Üreterek kazanın. Ciddiyetle kullanın.',
       cards: [
         {
           icon: 'vote',
@@ -2598,11 +2585,6 @@ export const tr = {
           icon: 'vault',
           title: 'Hazine',
           body: 'Ortak bir hazine, topluluğun oyladığı ödülleri ve hibeleri fonlar.',
-        },
-        {
-          icon: 'coins',
-          title: 'Temettü',
-          body: 'DAO zincir üstünde dağıtım yaptığında sahipler pay kazanır.',
         },
         {
           icon: 'sparkles',

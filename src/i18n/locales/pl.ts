@@ -943,14 +943,14 @@ export const pl = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Współposiadaj to',
-        title: 'DAO na Solanie i token, który wypłaca co tydzień',
-        body: 'NXW to token na Solanie, na którym opiera się Nexow. Posiadając go, masz udział w platformie: głosujesz nad roadmapą, decydujesz o skarbcu, a DAO co tydzień wypłaca posiadaczom ich część — on-chain, proporcjonalnie do posiadanej ilości. DAO rusza wraz z mintem NXW.',
+        eyebrow: 'Współdecyduj',
+        title: 'DAO na Solanie, napędzane tokenem użytkowym',
+        body: 'NXW to token użytkowy, na którym opiera się Nexow. Służy do głosowania nad roadmapą, decydowania o skarbcu i płacenia za kredyty AI oraz usługi na platformie. Nie jest udziałem w Nexow i nie wypłaca dywidend. DAO rusza wraz z mintem NXW.',
         beats: [
           { label: 'Posiadaj', detail: 'NXW na Solanie — sztywny limit 20 mln, zbywalny, w portfelu, który kontrolujesz' },
           { label: 'Głosuj', detail: 'Proponuj funkcje, konektory i zasady, a potem rozstrzygaj je w jawnych głosowaniach' },
           { label: 'Finansuj', detail: 'Wspólny skarbiec na nagrody, granty i wszystko, co głosowania sfinansują jako następne' },
-          { label: 'Zarabiaj', detail: 'Cotygodniowe dywidendy: każdy posiadacz dostaje swoją część, wypłacaną on-chain co tydzień' },
+          { label: 'Używaj', detail: 'Wydawaj NXW na kredyty AI, towary i usługi w Nexow' },
         ],
       },
       useCases: {
@@ -989,12 +989,6 @@ export const pl = {
         signal: 'sygnał',
         conditionTrue: 'warunek spełniony',
         caption: 'jeden sygnał, cztery cele, w tej samej chwili',
-      },
-      dao: {
-        ledger: 'dywidendy',
-        chain: 'solana · co tydzień · on-chain',
-        weekAgo: 'tydzień −{n}',
-        thisWeek: 'ten tydzień',
       },
       privacy: {
         chrome: 'ustawienia · bezpieczeństwo przestrzeni',
@@ -1314,7 +1308,7 @@ export const pl = {
       eyebrow: 'Zarządzanie',
       badge: 'Wkrótce',
       title: 'Współtwórz roadmapę z Nexow DAO.',
-      subtitle: 'NXW to token na Solanie do głosowań, skarbca, dywidend, zakupu kredytów i losowych nagród. Dry mint 14 sierpnia 2026 — twardy limit 20M.',
+      subtitle: 'NXW to token użytkowy na Solanie do głosowań, skarbca, zakupu kredytów i losowych nagród. Dry mint 14 sierpnia 2026 — twardy limit 20M.',
       body: 'Zakładka DAO jest już w panelu społeczności jako zapowiedź — prawdziwe głosowania, skarbiec i nagrody dla twórców pojawią się wkrótce. Do tego czasu działają reputacja i medale, więc wcześni twórcy startują z przewagą.',
       pillars: [
         {
@@ -1328,9 +1322,9 @@ export const pl = {
           body: 'Współkieruj wspólnym skarbcem: bounty, granty i wszystko, co sfinansują kolejne głosowania.',
         },
         {
-          icon: 'coins',
-          title: 'Dywidendy',
-          body: 'Posiadacze dostają swoją część, gdy DAO dystrybuuje środki — prawdziwe zaangażowanie, wypłacane on-chain.',
+          icon: 'store',
+          title: 'Towary i usługi',
+          body: 'Użytkowy NXW jest mintowany i spalany, gdy wydajesz go na towary i usługi w Nexow.',
         },
         {
           icon: 'sparkles',
@@ -2331,7 +2325,7 @@ export const pl = {
       badges: 'Medale za to, co budujesz i wdrażasz',
       levels: 'Rangi odblokowywane punktami reputacji',
       credits: 'Darmowe kredyty AI za odblokowanie odznaki',
-      tokens: 'NXW — zarządzanie, skarbiec, dywidendy i więcej',
+      tokens: 'NXW — zarządzanie, skarbiec, kredyty i więcej',
     },
     points: {
       title: 'Punkty to po prostu policzona Twoja praca',
@@ -2495,7 +2489,7 @@ export const pl = {
     },
     ledger: {
       title: 'Drabina nagród',
-      body: 'Każde odblokowanie odznaki już dziś wypłaca kredyty AI do wykorzystania. NXW — token Solana do zarządzania, skarbca, dywidend, kredytów i losowych nagród — pojawi się wraz z DAO. Ten sam harmonogram kredytów dla wszystkich, w każdym planie.',
+      body: 'Każde odblokowanie odznaki już dziś wypłaca kredyty AI do wykorzystania. NXW — token użytkowy Solana do zarządzania, skarbca, kredytów i losowych nagród — pojawi się wraz z DAO. Ten sam harmonogram kredytów dla wszystkich, w każdym planie.',
       tokenName: 'NXW',
       tokenNote: 'NXW z drabiny pochodzi z puli użytkowej 10M — jest emitowany i spalany, gdy zostaje wydany na towary i usługi.',
       colUnlock: 'Odblokowanie',
@@ -2565,11 +2559,6 @@ export const pl = {
             body: 'Decyduj o wspólnej puli — nagrodach, grantach i wszystkim, co społeczność sfinansuje jako następne.',
           },
           {
-            icon: 'coins',
-            title: 'Dywidendy',
-            body: 'Gdy DAO dokonuje wypłat, posiadacze dostają swój udział. Realne zaangażowanie, wypłacane on-chain.',
-          },
-          {
             icon: 'sparkles',
             title: 'Kup kredyty',
             body: 'Wydawaj NXW na paliwo AI — te same kredyty, których używasz do generowania i dopracowywania widgetów.',
@@ -2584,7 +2573,7 @@ export const pl = {
     },
     dao: {
       title: 'To nie poboczna misja',
-      body: 'NXW to token Solana, który decyduje o roadmapie, zarządza skarbcem, wypłaca dywidendy, kupuje kredyty i rozdaje losowe nagrody. Zdobywaj go, budując. Używaj go na serio.',
+      body: 'NXW to token użytkowy Solana, który decyduje o roadmapie, zarządza skarbcem, kupuje kredyty i rozdaje losowe nagrody. Zdobywaj go, budując. Używaj go na serio.',
       cards: [
         {
           icon: 'vote',
@@ -2595,11 +2584,6 @@ export const pl = {
           icon: 'vault',
           title: 'Skarbiec',
           body: 'Wspólny skarbiec finansuje nagrody i granty przegłosowane przez społeczność.',
-        },
-        {
-          icon: 'coins',
-          title: 'Dywidendy',
-          body: 'Posiadacze otrzymują udział, gdy DAO dokonuje wypłat on-chain.',
         },
         {
           icon: 'sparkles',

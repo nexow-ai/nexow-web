@@ -944,14 +944,14 @@ export const zh: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: '拥有它',
-        title: 'Solana 上的 DAO，以及每周分红的代币',
-        body: 'NXW 是 Nexow 背后的 Solana 代币。持有它，你就拥有平台的一部分：为路线图投票、主导金库，而且 DAO 每周按持仓比例在链上向持有者发放分成。DAO 随 NXW 铸造上线。',
+        eyebrow: '共同掌舵',
+        title: 'Solana 上的 DAO，由功能型代币驱动',
+        body: 'NXW 是 Nexow 背后的功能型代币：用它为路线图投票、主导金库，并支付平台上的 AI 积分与服务。它不是 Nexow 的股份，也不派发分红。DAO 随 NXW 铸造上线。',
         beats: [
           { label: '持有', detail: 'Solana 上的 NXW——硬顶 2000 万枚，可转让，存放在你掌控的钱包中' },
           { label: '投票', detail: '提议功能、连接器和规则，并通过公开投票决定' },
           { label: '资助', detail: '共享金库，用于赏金、资助以及投票决定的下一个项目' },
-          { label: '收益', detail: '每周分红：每位持有者按份额获得收益，每周链上发放' },
+          { label: '使用', detail: '在 Nexow 上用 NXW 兑换 AI 积分、商品与服务' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const zh: SiteContent = {
         signal: '信号',
         conditionTrue: '条件成立',
         caption: '一个信号，四个去处，同时送达',
-      },
-      dao: {
-        ledger: '分红',
-        chain: 'solana · 每周 · 链上',
-        weekAgo: '周 −{n}',
-        thisWeek: '本周',
-        paid: '已付',
-        due: '待付',
       },
       privacy: {
         chrome: '设置 · 工作区安全',
@@ -2124,11 +2116,6 @@ export const zh: SiteContent = {
             body: '掌舵共同资金池——赏金、资助，以及社区接下来要投的任何项目。',
           },
           {
-            icon: 'coins',
-            title: '分红',
-            body: 'DAO 分配时，持有者能分到一份。利益共担，链上支付。',
-          },
-          {
             icon: 'sparkles',
             title: '购买积分',
             body: '用 NXW 兑换 AI 燃料——就是你生成和打磨组件所用的积分。',
@@ -2154,11 +2141,6 @@ export const zh: SiteContent = {
           icon: 'vault',
           title: '金库',
           body: '共同金库为社区投票通过的赏金与资助提供资金。',
-        },
-        {
-          icon: 'coins',
-          title: '分红',
-          body: 'DAO 在链上分配时，持有者可以分到一份。',
         },
         {
           icon: 'sparkles',

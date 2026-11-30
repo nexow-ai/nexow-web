@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.5.1-dev.5](https://github.com/nexow-ai/nexow-web/compare/v1.5.1-dev.4...v1.5.1-dev.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **dao:** reposition NXW as a utility token that pays no dividends ([d6929a9](https://github.com/nexow-ai/nexow-web/commit/d6929a95b97fa294d679a2851b74300903c65e75))
+
 ## [1.5.1-dev.4](https://github.com/nexow-ai/nexow-web/compare/v1.5.1-dev.3...v1.5.1-dev.4) (2026-11-16)
 
 

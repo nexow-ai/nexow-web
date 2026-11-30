@@ -944,14 +944,14 @@ export const ms = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Miliki',
-        title: 'DAO di Solana, dan token yang membayar setiap minggu',
-        body: 'NXW ialah token Solana di sebalik Nexow. Pegang ia dan anda memiliki sebahagian platform: anda mengundi peta jalan, anda mengemudi perbendaharaan, dan setiap minggu DAO membayar pemegang bahagian mereka — on-chain, mengikut kadar pegangan mereka. DAO dibuka bersama mint NXW.',
+        eyebrow: 'Kemudi',
+        title: 'DAO di Solana, digerakkan oleh token utiliti',
+        body: 'NXW ialah token utiliti di sebalik Nexow. Gunakannya untuk mengundi peta jalan, mengemudi perbendaharaan, dan membayar kredit AI serta perkhidmatan di platform. Ia bukan saham dalam Nexow dan tidak membayar dividen. DAO dibuka bersama mint NXW.',
         beats: [
           { label: 'Pegang', detail: 'NXW di Solana — had keras 20M, boleh dipindah, dalam dompet yang anda kawal' },
           { label: 'Undi', detail: 'Cadangkan ciri, penyambung dan peraturan, kemudian putuskannya dalam undian awam' },
           { label: 'Biayai', detail: 'Perbendaharaan bersama untuk bounty, geran dan apa sahaja yang dibiayai undian seterusnya' },
-          { label: 'Peroleh', detail: 'Dividen mingguan: setiap pemegang mendapat bahagiannya, dibayar on-chain setiap minggu' },
+          { label: 'Guna', detail: 'Belanjakan NXW untuk kredit AI, barangan dan perkhidmatan di Nexow' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const ms = {
         signal: 'isyarat',
         conditionTrue: 'syarat benar',
         caption: 'satu isyarat, empat destinasi, serentak',
-      },
-      dao: {
-        ledger: 'dividen',
-        chain: 'solana · mingguan · on-chain',
-        weekAgo: 'minggu −{n}',
-        thisWeek: 'minggu ini',
-        paid: 'dibayar',
-        due: 'perlu dibayar',
       },
       privacy: {
         chrome: 'tetapan · keselamatan ruang kerja',
@@ -2334,7 +2326,7 @@ export const ms = {
       badges: 'Pingat untuk apa yang anda bina dan hantar',
       levels: 'Pangkat yang dibuka oleh mata reputasi',
       credits: 'Penjanaan AI yang boleh dibelanjakan daripada pembukaan',
-      tokens: 'NXW — tadbir urus, perbendaharaan, dividen & banyak lagi',
+      tokens: 'NXW — tadbir urus, perbendaharaan, kredit & banyak lagi',
     },
     points: {
       title: 'Mata hanyalah kerja anda, dikira',
@@ -2498,7 +2490,7 @@ export const ms = {
     },
     ledger: {
       title: 'Tangga ganjaran',
-      body: 'Setiap pembukaan membayar dua kali: kredit AI yang boleh dibelanjakan, dan NXW — token Solana untuk tadbir urus, perbendaharaan, dividen, kredit dan ganjaran rawak. Jadual yang sama untuk semua, pada setiap pelan.',
+      body: 'Setiap pembukaan membayar dua kali: kredit AI yang boleh dibelanjakan, dan NXW — token utiliti Solana untuk tadbir urus, perbendaharaan, kredit dan ganjaran rawak. Jadual yang sama untuk semua, pada setiap pelan.',
       tokenName: 'NXW',
       tokenNote: 'NXW tangga datang daripada kolam utiliti 10 juta: dicipta dan dibakar apabila dibelanjakan untuk barangan dan perkhidmatan.',
       colUnlock: 'Pembukaan',
@@ -2568,11 +2560,6 @@ export const ms = {
             body: 'Pandu dana bersama — ganjaran, geran, dan apa sahaja yang komuniti biayai seterusnya.',
           },
           {
-            icon: 'coins',
-            title: 'Dividen',
-            body: 'Apabila DAO mengagihkan, pemegang mendapat bahagian. Terlibat sungguh-sungguh, dibayar atas rantaian.',
-          },
-          {
             icon: 'sparkles',
             title: 'Beli kredit',
             body: 'Belanjakan NXW untuk bahan api AI — kredit yang sama anda guna untuk menjana dan memperhalus widget.',
@@ -2587,7 +2574,7 @@ export const ms = {
     },
     dao: {
       title: 'Bukan misi sampingan',
-      body: 'NXW ialah token Solana yang menentukan pelan hala tuju, menggerakkan perbendaharaan, membayar dividen, membeli kredit dan memberi ganjaran rawak. Perolehnya dengan membina. Gunakannya dengan bersungguh-sungguh.',
+      body: 'NXW ialah token utiliti Solana yang menentukan pelan hala tuju, menggerakkan perbendaharaan, membeli kredit dan memberi ganjaran rawak. Perolehnya dengan membina. Gunakannya dengan bersungguh-sungguh.',
       cards: [
         {
           icon: 'vote',
@@ -2598,11 +2585,6 @@ export const ms = {
           icon: 'vault',
           title: 'Perbendaharaan',
           body: 'Perbendaharaan bersama membiayai ganjaran dan geran yang diundi komuniti.',
-        },
-        {
-          icon: 'coins',
-          title: 'Dividen',
-          body: 'Pemegang memperoleh bahagian apabila DAO mengagihkan atas rantaian.',
         },
         {
           icon: 'sparkles',
