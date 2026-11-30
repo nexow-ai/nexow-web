@@ -1353,17 +1353,6 @@ export const es: SiteContent = {
     body: 'La página que buscas no existe — pero tu próximo dashboard sí puede existir.',
     cta: 'Volver al inicio',
   },
-  waitlist: {
-    eyebrow: 'Lista de espera de facturación',
-    title: 'El checkout está a punto de llegar',
-    subtitle: 'La facturación de Lite y Elite llegará pronto. Déjanos tu email y te avisaremos el día que se abra el checkout — sin spam.',
-    placeholder: 'tu@email.com',
-    submit: 'Únete a la lista',
-    submitting: 'Uniéndote…',
-    success: 'Ya estás en la lista. Te escribiremos cuando se abra la facturación.',
-    error: 'Algo salió mal. Inténtalo de nuevo.',
-    invalid: 'Introduce un email válido.',
-  },
   changelogPage: {
     meta: {
       title: 'Novedades — Nexow',

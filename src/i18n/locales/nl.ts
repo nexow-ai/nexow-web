@@ -1353,17 +1353,6 @@ export const nl: SiteContent = {
     body: 'De pagina die je zoekt bestaat niet — maar je volgende dashboard misschien.',
     cta: 'Terug naar home',
   },
-  waitlist: {
-    eyebrow: 'Wachtlijst facturatie',
-    title: 'De checkout komt eraan',
-    subtitle: 'Facturatie voor Lite en Elite komt binnenkort. Laat je e-mail achter en we laten het weten zodra de checkout opengaat — geen spam.',
-    placeholder: 'jij@email.com',
-    submit: 'Zet me op de wachtlijst',
-    submitting: 'Bezig…',
-    success: 'Je staat op de lijst. We mailen je zodra facturatie opengaat.',
-    error: 'Er ging iets mis. Probeer het opnieuw.',
-    invalid: 'Voer een geldig e-mailadres in.',
-  },
   changelogPage: {
     meta: {
       title: 'Wijzigingen — Nexow',

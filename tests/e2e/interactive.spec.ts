@@ -74,7 +74,7 @@ test.describe('reputation simulator', () => {
   });
 });
 
-/** Both signup forms POST to the same newsletter endpoint. */
+/** The signup form POSTs to the newsletter endpoint. */
 const FORMS = [
   {
     name: 'newsletter',
@@ -83,14 +83,6 @@ const FORMS = [
     email: '#newsletter-email',
     submit: '#newsletter-submit',
     status: '#newsletter-status',
-  },
-  {
-    name: 'waitlist',
-    page: '/plans',
-    form: '#waitlist-form',
-    email: '#waitlist-email',
-    submit: '#waitlist-submit',
-    status: '#waitlist-status',
   },
 ] as const;
 

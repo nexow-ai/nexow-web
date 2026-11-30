@@ -754,18 +754,6 @@ export interface SiteContent {
     founders: UseCaseLandingContent;
     builders: UseCaseLandingContent;
   };
-  /** Plans billing waitlist (optional — EN defines; others inherit). */
-  waitlist?: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    placeholder: string;
-    submit: string;
-    submitting: string;
-    success: string;
-    error: string;
-    invalid: string;
-  };
 }
 
 /** Shared shape for /for/* landing pages. */

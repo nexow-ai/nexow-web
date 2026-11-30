@@ -1351,17 +1351,6 @@ export const ko: SiteContent = {
     body: '찾는 페이지가 없습니다 — 하지만 다음 대시보드는 있을 수 있습니다.',
     cta: '홈으로 돌아가기',
   },
-  waitlist: {
-    eyebrow: '결제 대기자 명단',
-    title: '결제가 곧 열립니다',
-    subtitle: 'Lite와 Elite 결제가 곧 시작됩니다. 이메일을 남겨주시면 결제가 열리는 날 알려드립니다 — 스팸은 없습니다.',
-    placeholder: 'you@email.com',
-    submit: '대기자 명단 참여',
-    submitting: '참여 중…',
-    success: '명단에 등록되었습니다. 결제가 열리면 이메일로 알려드립니다.',
-    error: '문제가 발생했습니다. 다시 시도해 주세요.',
-    invalid: '유효한 이메일 주소를 입력하세요.',
-  },
   changelogPage: {
     meta: {
       title: '변경 로그 — Nexow',

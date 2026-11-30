@@ -1353,17 +1353,6 @@ export const ja: SiteContent = {
     body: 'お探しのページは存在しません — でも、あなたの次のダッシュボードは存在するかもしれません。',
     cta: 'ホームに戻る',
   },
-  waitlist: {
-    eyebrow: '課金ウェイトリスト',
-    title: 'チェックアウトはもうすぐです',
-    subtitle: 'Lite と Elite の課金がまもなく開始します。メールアドレスをご登録いただければ、開始当日にお知らせします — スパムはありません。',
-    placeholder: 'you@email.com',
-    submit: 'ウェイトリストに登録',
-    submitting: '登録中…',
-    success: '登録が完了しました。課金開始時にメールでお知らせします。',
-    error: 'エラーが発生しました。もう一度お試しください。',
-    invalid: '有効なメールアドレスを入力してください。',
-  },
   changelogPage: {
     meta: {
       title: '変更履歴 — Nexow',

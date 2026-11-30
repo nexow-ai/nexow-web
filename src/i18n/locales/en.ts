@@ -827,7 +827,7 @@ export const en: SiteContent = {
         'Four plans, one canvas. Free is a real workspace with credits, sync, app-widget backends and community reputation. Lite, Elite and Partner add capacity, premium appearance and a direct line to us.',
     },
     comingSoon:
-      'Lite & Elite checkout is coming soon. Everyone is on Free today — create an account to be first when billing opens. Badge unlocks already pay free credits on every plan.',
+      'Lite and Elite are live: upgrade from Plans in the app and pay securely with Stripe. Badge unlocks pay free credits on every plan.',
     highlights: {
       title: 'What changes when you grow',
       items: [
@@ -1026,8 +1026,8 @@ export const en: SiteContent = {
         a: 'Credits meter AI usage: generating widgets, editing them by conversation, creating links and using Copilot. One credit equals one Sonnet output token of provider cost, so the price never depends on which model you pick — Haiku stretches a credit to about 2 tokens; Opus uses it in about 0.4. Free reserves 100,000 at sign-up; Lite grants 670,000 a month; Elite 4,675,000 — and you can buy packs anytime. Badge unlocks also pay free credits on every plan.',
       },
       {
-        q: 'When do paid plans launch?',
-        a: 'Lite and Elite are defined and shown in the app, but paid checkout is coming soon. Everyone is on Free today — create an account to be first when billing opens.',
+        q: 'How do I upgrade?',
+        a: 'Open Plans in the app and pick Lite or Elite. Checkout runs on Stripe, and you can start on Free and upgrade whenever you need more.',
       },
       {
         q: 'Can I pay yearly?',
@@ -1465,18 +1465,6 @@ export const en: SiteContent = {
     title: 'This page drifted off the canvas',
     body: 'The page you’re looking for doesn’t exist — but your next widget might.',
     cta: 'Back to home',
-  },
-  waitlist: {
-    eyebrow: 'Billing waitlist',
-    title: 'Checkout is almost here',
-    subtitle:
-      'Lite and Elite billing is landing soon. Leave your email and we’ll notify you the day checkout opens — no spam.',
-    placeholder: 'you@email.com',
-    submit: 'Join the waitlist',
-    submitting: 'Joining…',
-    success: 'You’re on the list. We’ll email you when billing opens.',
-    error: 'Something went wrong. Please try again.',
-    invalid: 'Enter a valid email address.',
   },
   contactPage: {
     meta: {

@@ -1052,17 +1052,6 @@ export const pl = {
     body: 'Strona, której szukasz, nie istnieje — ale Twój następny widget może zaistnieć.',
     cta: 'Wróć na stronę główną',
   },
-  waitlist: {
-    eyebrow: 'Lista oczekujących na płatności',
-    title: 'Płatności już niedługo',
-    subtitle: 'Rozliczenia planów Lite i Elite wkrótce wystartują. Zostaw e-mail, a damy Ci znać w dniu uruchomienia płatności — bez spamu.',
-    placeholder: 'ty@email.com',
-    submit: 'Dołącz do listy',
-    submitting: 'Dołączanie…',
-    success: 'Jesteś na liście. Napiszemy, gdy uruchomimy płatności.',
-    error: 'Coś poszło nie tak. Spróbuj ponownie.',
-    invalid: 'Wpisz poprawny adres e-mail.',
-  },
   changelogPage: {
     meta: {
       title: 'Lista zmian — Nexow',

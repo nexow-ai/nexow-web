@@ -1053,17 +1053,6 @@ export const tr = {
     body: 'Aradığınız Sayfa Yok — Ama Sonraki Gösterge Paneliniz Olabilir.',
     cta: 'Başa Dön',
   },
-  waitlist: {
-    eyebrow: 'Faturalandırma bekleme listesi',
-    title: 'Ödeme çok yakında',
-    subtitle: 'Lite ve Elite faturalandırması çok yakında geliyor. E-postanızı bırakın, ödeme açıldığı gün haber verelim — spam yok.',
-    placeholder: 'siz@email.com',
-    submit: 'Bekleme listesine katıl',
-    submitting: 'Katılıyor…',
-    success: 'Listedesiniz. Faturalandırma açıldığında e-posta göndereceğiz.',
-    error: 'Bir şeyler ters gitti. Lütfen tekrar deneyin.',
-    invalid: 'Geçerli bir e-posta adresi girin.',
-  },
   changelogPage: {
     meta: {
       title: 'Sürüm notları — Nexow',

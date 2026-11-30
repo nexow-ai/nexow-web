@@ -1351,17 +1351,6 @@ export const he: SiteContent = {
     body: 'העמוד שאתם מחפשים לא קיים — אך לוח המחוונים הבא שלכם עלול להיות.',
     cta: 'חזרו לעמוד הבית',
   },
-  waitlist: {
-    eyebrow: 'רשימת המתנה לחיוב',
-    title: 'התשלום כמעט כאן',
-    subtitle: 'החיוב של Lite ו-Elite מגיע בקרוב. השאירו אימייל ונעדכן ביום שהתשלום ייפתח — בלי ספאם.',
-    placeholder: 'you@email.com',
-    submit: 'הצטרפו לרשימה',
-    submitting: 'מצטרפים…',
-    success: 'אתם ברשימה. נשלח אימייל כשהחיוב ייפתח.',
-    error: 'משהו השתבש. נסו שוב.',
-    invalid: 'הזינו כתובת אימייל תקינה.',
-  },
   changelogPage: {
     meta: {
       title: 'יומן שינויים — Nexow',

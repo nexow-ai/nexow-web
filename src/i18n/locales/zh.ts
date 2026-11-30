@@ -1349,17 +1349,6 @@ export const zh: SiteContent = {
     body: '你要找的页面并不存在——但你的下一个仪表盘或许存在。',
     cta: '返回首页',
   },
-  waitlist: {
-    eyebrow: '计费候补名单',
-    title: '结账功能即将上线',
-    subtitle: 'Lite 和 Elite 计费即将上线。留下邮箱，结账开放当天我们会通知你——绝不发垃圾邮件。',
-    placeholder: 'you@email.com',
-    submit: '加入候补名单',
-    submitting: '加入中…',
-    success: '你已在名单中。计费开放时我们会发邮件通知你。',
-    error: '出了点问题，请重试。',
-    invalid: '请输入有效的邮箱地址。',
-  },
   changelogPage: {
     meta: {
       title: '更新日志 — Nexow',

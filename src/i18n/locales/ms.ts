@@ -1053,17 +1053,6 @@ export const ms = {
     body: 'Laman yang anda cari tidak wujud — tetapi papan pemuka berikutnya anda mungkin.',
     cta: 'Kembali ke rumah',
   },
-  waitlist: {
-    eyebrow: 'Senarai menunggu pengebilan',
-    title: 'Pembayaran hampir tiba',
-    subtitle: 'Pengebilan Lite dan Elite akan tiba tidak lama lagi. Tinggalkan e-mel anda dan kami akan memberitahu pada hari pembayaran dibuka — tiada spam.',
-    placeholder: 'anda@email.com',
-    submit: 'Sertai senarai menunggu',
-    submitting: 'Menyertai…',
-    success: 'Anda dalam senarai. Kami akan e-mel apabila pengebilan dibuka.',
-    error: 'Sesuatu tidak kena. Sila cuba lagi.',
-    invalid: 'Masukkan alamat e-mel yang sah.',
-  },
   changelogPage: {
     meta: {
       title: 'Log perubahan — Nexow',

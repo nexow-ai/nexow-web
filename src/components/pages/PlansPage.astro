@@ -23,7 +23,6 @@ import RewardLedger from '../sections/RewardLedger.astro';
 import CreditEconomy from '../sections/CreditEconomy.astro';
 import Faq from '../sections/Faq.astro';
 import CtaBand from '../sections/CtaBand.astro';
-import WaitlistBand from '../sections/WaitlistBand.astro';
 import Icon from '../Icon.astro';
 
 interface Props {
@@ -71,7 +70,6 @@ const teasers = [
 
 const sections = [
   { id: 'tiers', label: t.hero.badge },
-  { id: 'waitlist', label: c.waitlist?.eyebrow ?? 'Waitlist' },
   { id: 'compare', label: t.matrix.eyebrow },
   { id: 'rewards', label: c.rewards.eyebrow },
   { id: 'credits', label: c.rewards.credits.eyebrow },
@@ -148,15 +146,13 @@ const sections = [
     </div>
   </section>
 
-  <!-- Coming soon + billing waitlist -->
+  <!-- How to upgrade -->
   <div class="container-page pb-4">
     <p class="reveal mx-auto flex max-w-2xl items-start gap-3 rounded-2xl border border-brand-500/20 bg-brand-50 px-5 py-4 text-sm leading-relaxed text-ink-600 dark:bg-brand-400/12 dark:text-ink-300">
       <Icon name="sparkles" class="mt-0.5 size-4 shrink-0 text-brand-600 dark:text-brand-300" />
       <span>{t.comingSoon}</span>
     </p>
   </div>
-
-  <WaitlistBand lang={lang} />
 
   <PlanMatrix lang={lang} />
 
