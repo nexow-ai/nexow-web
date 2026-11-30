@@ -26,10 +26,10 @@ const c = useContent(lang);
 const t = c.features ?? en.features!;
 const badgeIcon = getPageBadgeIcon('/features');
 
-/** `dashboards/live-planet` → its image, for every still under src/assets/{dashboards,widgets,mobile}. */
+/** `dashboards/live-planet` → its image, for every still under src/assets/{dashboards,widgets,mobile,features}. */
 const stills = Object.fromEntries(
   Object.entries(
-    import.meta.glob<{ default: ImageMetadata }>('../../assets/{dashboards,widgets,mobile}/*.{png,jpg,jpeg}', {
+    import.meta.glob<{ default: ImageMetadata }>('../../assets/{dashboards,widgets,mobile,features}/*.{png,jpg,jpeg}', {
       eager: true,
     }),
   ).map(([path, m]) => [path.split('/').slice(-2).join('/').replace(/\.\w+$/, ''), m.default]),

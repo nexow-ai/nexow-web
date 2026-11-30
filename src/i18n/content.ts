@@ -36,7 +36,7 @@ export interface FeatureItem {
   icon: string;
   title: string;
   body: string;
-  /** Screenshot in `src/assets/<dir>/<name>.*` shown until the clip exists, e.g. `dashboards/live-planet`. */
+  /** Screenshot in `src/assets/<dir>/<name>.*`, e.g. `dashboards/live-planet`: shown until the clip exists, and sets its frame. `features/` holds frames from the clips. */
   still?: string;
   isNew?: boolean;
   steps: FeatureStep[];
