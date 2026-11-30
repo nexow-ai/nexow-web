@@ -625,10 +625,10 @@ export const nl: SiteContent = {
       badge: 'Plannen',
       title: 'Gratis starten. Ruimte voor groei.',
       subtitle:
-        'Bouw gratis — voer lokaal uit met je eigen sleutel, of meld je aan om 100.000 AI-credits te reserveren. Upgrade wanneer je meer capaciteit, automatisering en pooling nodig hebt.',
+        'Vier plannen, één canvas. Free is een echte workspace met credits, sync, app-widget-backends en reputatie in de community. Lite, Elite en Partner voegen capaciteit, een premium uiterlijk en een directe lijn met ons toe.',
     },
     comingSoon:
-      'Lite & Elite checkout komt binnenkort, en platformcredits worden ermee gelanceerd. Iedereen is vandaag Gratis — maak een account aan om eerst te zijn wanneer facturering opent.',
+      'Lite en Elite zijn live: upgrade via Plannen in de app en betaal veilig met Stripe. Ontgrendelde badges leveren gratis credits op, in elk plan.',
     highlights: {
       title: 'Wat schaalt met je plan',
       items: [
@@ -639,8 +639,8 @@ export const nl: SiteContent = {
         },
         {
           icon: 'bot',
-          title: 'Bots & agenten',
-          body: 'Bots bewaken markten en triggeren acties. Agenten voeren workflows in meerdere stappen uit. Hogere plannen verhogen gelijktijdige limieten.',
+          title: 'Meer automatisering',
+          body: 'App-widget-backends groeien van 10 (3 met AI) op Free naar 300 (100 met AI) op Elite — daarna volgt Connector Builder op Elite, voor API’s die we nog niet ondersteunen.',
         },
         {
           icon: 'sparkles',
@@ -667,7 +667,7 @@ export const nl: SiteContent = {
         priceMonthly: '$0',
         priceYearly: '$0',
         cadence: 'altijd',
-        stats: ['100K credits bij aanmelding', '10 bots', '3 agenten'],
+        stats: ['100K credits bij aanmelding', '10 backends · 3 met AI', '3 agenten'],
         cta: 'Gratis aan de slag',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -675,7 +675,7 @@ export const nl: SiteContent = {
           'Onbeperkte schermen, workspaces en widgets',
           'Onbeperkte browserverbindingen',
           'Onbeperkte synchronisatie tussen apparaten',
-          '10 bots en 3 agents',
+          '10 app-widget-backends, waarvan 3 met AI',
           'Globale Copilot',
           'App Lock en geavanceerde accountbeveiliging',
           'Toegang tot community, reputatie en marktplaats',
@@ -688,13 +688,13 @@ export const nl: SiteContent = {
         priceYearly: '$8.33',
         billedYearly: '$99.90 jaarlijks gefactureerd',
         cadence: '/mnd',
-        stats: ['670K credits/mnd', '30 bots', '10 agenten'],
+        stats: ['670K credits/mnd', '30 backends · 10 met AI', '10 agenten'],
         note: 'Alles in Gratis, plus:',
         cta: 'Word Lite',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '670.000 credits per maand',
-          'Tot 30 bots en 10 agents',
+          'Tot 30 app-widget-backends, 10 met AI',
           'Tweede accentkleur (gradiënten)',
           'Acht extra canvaspatronen, widgetoppervlakken en paneelglas',
           'Geanimeerde bootloaders en je avatar als headermerk',
@@ -709,14 +709,14 @@ export const nl: SiteContent = {
         billedYearly: '$699.90 jaarlijks gefactureerd',
         cadence: '/mnd',
         badge: 'Beste rendement',
-        stats: ['4.7M credits/mnd', '300 bots', '100 agenten'],
+        stats: ['4.7M credits/mnd', '300 backends · 100 met AI', '100 agenten'],
         note: 'Alles in Lite, plus:',
         cta: 'Word Elite',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '4.675.000 credits per maand',
-          'Tot 300 bots en 100 agents',
+          'Tot 300 app-widget-backends, 100 met AI',
           'Twee extra canvaspatronen en bootloaders, plus aurora-afstemming',
           'Prioriteitssupport voor complexe opstellingen',
           'Eén Copilot per scherm (binnenkort)',
@@ -770,8 +770,8 @@ export const nl: SiteContent = {
         models: 'Haiku-, Sonnet-, Opus- en Fable-modellen',
         copilot: 'Copilot-gesprekken',
         codegen: 'Widgets bouwen en aanpassen met een prompt',
-        bots: 'Bots',
-        agents: 'Agenten',
+        bots: 'App-widget-backends',
+        agents: 'Backends met AI',
         connectors: 'Connectorcatalogus',
         builder: 'Connector Builder (je eigen API’s)',
         signals: 'Premium widgets en strategiesignalen',
@@ -819,15 +819,15 @@ export const nl: SiteContent = {
     faq: [
       {
         q: "Is Nexow echt gratis?",
-        a: "Ja. Free is een volledige workspace — onbeperkte screens, widgets en connectors, herbruikbare bibliotheek, cloud sync, 10 bots, 3 agents, community en reputatie, plus 100.000 AI-credits gereserveerd bij aanmelding. Betaalde plannen voegen maandelijkse credits, hogere quota en premium uiterlijk toe — de kern is niet geblokkeerd.",
+        a: 'Ja. Free is een volledige workspace — onbeperkte screens, widgets en connectors, herbruikbare bibliotheek, cloud sync, 10 app-widget-backends (3 met AI), community en reputatie, plus 100.000 AI-credits gereserveerd bij aanmelding. Betaalde plannen voegen maandelijks aangevulde credits, hogere quota en premium uiterlijk toe — de kern is niet geblokkeerd.',
       },
       {
         q: "Wat zijn credits?",
         a: "Credits meten AI-gebruik: widgets genereren, via gesprek bewerken, links maken en Copilot gebruiken. Eén credit is één Sonnet-outputtoken aan providerkosten, dus de prijs hangt niet af van welk model je kiest — Haiku rekt een credit uit tot ongeveer 2 tokens; Opus gebruikt hem in ongeveer 0,4. Free reserveert 100.000 bij aanmelding; Lite geeft 670.000 per maand; Elite 4.675.000 — en je kunt altijd packs kopen.",
       },
       {
-        q: "Wanneer starten betaalde plannen?",
-        a: "Lite en Elite zijn gedefinieerd en zichtbaar in de app, maar betaalde checkout komt binnenkort. Iedereen zit vandaag op Free — maak een account om vooraan te staan wanneer facturatie opent.",
+        q: 'Hoe upgrade ik?',
+        a: 'Open Plannen in de app en kies Lite of Elite. Afrekenen gaat via Stripe, en je kunt op Free beginnen en upgraden zodra je meer nodig hebt.',
       },
       {
         q: "Kan ik jaarlijks betalen?",

@@ -2,6 +2,63 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.8.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.8.1-dev.1...v1.8.1-dev.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **home:** strip the audio track from the Kwami clip ([6ecd185](https://github.com/nexow-ai/nexow-web/commit/6ecd1859e4bff0f0212386956834c174212c8680))
+
+
+### Features
+
+* **home:** redesign the agent cards around their clips ([bf2d8b6](https://github.com/nexow-ai/nexow-web/commit/bf2d8b6c3fa241d5af5151b6d5f00a317c86590d))
+* **i18n:** bring the Plans page up to date in every locale ([c5fc97f](https://github.com/nexow-ai/nexow-web/commit/c5fc97f0bf1d76ffffe2cb0a272a58b560c6b205))
+
+## [1.8.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.8.0...v1.8.1-dev.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **features:** send "Skip the tour" to the connectors page ([338ac49](https://github.com/nexow-ai/nexow-web/commit/338ac49c14fcc5acfa152ab5483bedbc41de52f4))
+
+
+### Features
+
+* **seo:** rebuild the share image around the product ([b8c6d34](https://github.com/nexow-ai/nexow-web/commit/b8c6d34d53c19e2bc582bfc42c23fef9afc034ec))
+
+# [1.8.0](https://github.com/nexow-ai/nexow-web/compare/v1.7.0...v1.8.0) (2026-11-30)
+
+
+### Bug Fixes
+
+* **contact:** preselect the inquiry type from ?type= on the client ([c818a53](https://github.com/nexow-ai/nexow-web/commit/c818a5376d123320e56a96964f0e99f94be22505))
+* **content:** describe NXW as a utility and governance token on devnet ([390c2cd](https://github.com/nexow-ai/nexow-web/commit/390c2cdb553813f384206363d5fd5db1d2212e17))
+* **features:** give the 3D tour card more room on phones ([a47787c](https://github.com/nexow-ai/nexow-web/commit/a47787c2cf3900a0608fd3c8ca1de346f81718ba))
+* **features:** keep the 3D tour stage controls clickable ([2a17450](https://github.com/nexow-ai/nexow-web/commit/2a1745065cf90f59eb6c7d5b419f4bc840cd36e7))
+* **home:** drop the sound toggle from the Kwami agent tile ([edebc77](https://github.com/nexow-ai/nexow-web/commit/edebc779e1dd511efda730795e3c6bce13ac17da))
+* **home:** hide media slots that have no clip or still yet ([aebc9b6](https://github.com/nexow-ai/nexow-web/commit/aebc9b6567a5ea1940d29e9415497111b35bbe4c))
+* **home:** trim the gray strip off the quant desk still ([4a6e0ee](https://github.com/nexow-ai/nexow-web/commit/4a6e0ee664186fc4c49caa1c3966daec483cccc0))
+
+
+### Features
+
+* **community:** refresh the DAO section and give it its own button label ([24da228](https://github.com/nexow-ai/nexow-web/commit/24da2288348a526db8aabe7c4f2438fedc021466))
+* **features:** rebuild /features as a 3D feature tour ([15f5cf1](https://github.com/nexow-ai/nexow-web/commit/15f5cf1e177dcba87d3c14128ae7a1720d1653e5))
+* **features:** record the codegen and verified-builds cards ([2255d68](https://github.com/nexow-ai/nexow-web/commit/2255d6897149cfd1e2357314070e3d926d3fc30b))
+* **features:** take card stills from src/assets/features too ([d44e514](https://github.com/nexow-ai/nexow-web/commit/d44e514708d50e9251649b542bdccc788570c9c7))
+* **features:** turn the 3D tour into a cinematic coverflow ([3ca6524](https://github.com/nexow-ai/nexow-web/commit/3ca652440d1992fa1cbeb1007fa9b66b30d6603b))
+* **home:** add the cloud and copilot agent-tile clips ([b76b983](https://github.com/nexow-ai/nexow-web/commit/b76b98343d751c837c410752c8faa3e1e3852102))
+* **home:** add the widgets-with-a-backend agent-tile clip ([ced6df3](https://github.com/nexow-ai/nexow-web/commit/ced6df37b46f1d2f4d1ae7d789090fa7c7f45559))
+* **home:** lead the canvas tabs with a recorded world-events globe ([04968e0](https://github.com/nexow-ai/nexow-web/commit/04968e0f2d47ba4ce833b7912a391c2f6f9c8b39))
+* **home:** play agent-tile clips on hover ([28e887b](https://github.com/nexow-ai/nexow-web/commit/28e887b5ac9f30851c6b9bc78dba7b250f20a14a))
+* **home:** play recorded clips in the canvas tabs ([d2b577a](https://github.com/nexow-ai/nexow-web/commit/d2b577a1d32c611d192deb3d3e7ba64e788e3452))
+* **home:** play the Kwami dashboard clip with sound in its agent tile ([d61343a](https://github.com/nexow-ai/nexow-web/commit/d61343a93974f26c0d14444916cb39236360facb))
+* **home:** show six more real workspaces in the hero and canvas tabs ([1ddd8f2](https://github.com/nexow-ai/nexow-web/commit/1ddd8f2242ace01fef8e61b4b56a442e86b8937e))
+* **pages:** show real screenshots until surface and use-case clips land ([d45dd20](https://github.com/nexow-ai/nexow-web/commit/d45dd205c71556dd79ed74b88713820ba6fafa44))
+* **video:** let hover-to-play cards drive their own playback ([bb0561f](https://github.com/nexow-ai/nexow-web/commit/bb0561fed83d7a7b6fe0acd9a2bcc2c1834c1381))
+* **video:** offer sound on clips recorded with audio ([a548286](https://github.com/nexow-ai/nexow-web/commit/a548286ccb2ea75fd52fe5cd0d162e41e2b402ce))
+
 ## [1.7.1-dev.11](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.10...v1.7.1-dev.11) (2026-11-30)
 
 

@@ -625,10 +625,10 @@ export const pt: SiteContent = {
       badge: 'Planos',
       title: 'Grátis para começar. Espaço para crescer.',
       subtitle:
-        'Construa grátis — corra local com a sua própria chave, ou registe-se para reservar 100 000 créditos de IA. Faça upgrade quando precisar de mais capacidade, automação e requinte.',
+        'Quatro planos, um canvas. O Free é um workspace a sério, com créditos, sync, backends de widgets de app e reputação na comunidade. Lite, Elite e Partner acrescentam capacidade, aspeto premium e uma linha direta connosco.',
     },
     comingSoon:
-      'O checkout do Lite e do Elite chega em breve, e os créditos da plataforma são lançados em conjunto. Hoje toda a gente está no Free — crie uma conta para ser dos primeiros quando a faturação abrir.',
+      'Lite e Elite já estão disponíveis: faça upgrade em Planos na app e pague em segurança com o Stripe. As medalhas desbloqueadas rendem créditos grátis em todos os planos.',
     highlights: {
       title: 'O que cresce com o seu plano',
       items: [
@@ -639,8 +639,8 @@ export const pt: SiteContent = {
         },
         {
           icon: 'bot',
-          title: 'Bots e agentes',
-          body: 'Os bots vigiam os mercados e despoletam ações. Os agentes executam fluxos de trabalho em vários passos. Os planos superiores aumentam os limites concorrentes.',
+          title: 'Mais automação',
+          body: 'Os backends de widgets de app sobem de 10 (3 com IA) no Free para 300 (100 com IA) no Elite — e depois chega ao Elite o Connector Builder, para as APIs que ainda não incluímos.',
         },
         {
           icon: 'sparkles',
@@ -667,7 +667,7 @@ export const pt: SiteContent = {
         priceMonthly: '0 €',
         priceYearly: '0 €',
         cadence: 'para sempre',
-        stats: ['100 mil créditos no registo', '10 bots', '3 agentes'],
+        stats: ['100 mil créditos no registo', '10 backends · 3 com IA', '3 agentes'],
         cta: 'Comece grátis',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -675,7 +675,7 @@ export const pt: SiteContent = {
           'Ecrãs, espaços de trabalho e widgets ilimitados',
           'Ligações de navegador ilimitadas',
           'Sincronização ilimitada entre dispositivos',
-          '10 bots e 3 agentes',
+          '10 backends de widgets de app, 3 deles com IA',
           'Copilot global',
           'App Lock e segurança avançada da conta',
           'Acesso a comunidade, reputação e marketplace',
@@ -688,13 +688,13 @@ export const pt: SiteContent = {
         priceYearly: '8,33 €',
         billedYearly: '99,90 € /ano',
         cadence: '/mês',
-        stats: ['670 mil créditos/mês', '30 bots', '10 agentes'],
+        stats: ['670 mil créditos/mês', '30 backends · 10 com IA', '10 agentes'],
         note: 'Tudo do Free, e ainda:',
         cta: 'Torne-se Lite',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '670 000 créditos por mês',
-          'Até 30 bots e 10 agentes',
+          'Até 30 backends de widgets de app, 10 com IA',
           'Segunda cor de acento (gradientes)',
           'Mais oito padrões de canvas, superfícies de widget e vidro de painel',
           'Ecrãs de arranque animados e o seu avatar como marca do cabeçalho',
@@ -709,14 +709,14 @@ export const pt: SiteContent = {
         billedYearly: '699,90 € /ano',
         cadence: '/mês',
         badge: 'Melhor retorno',
-        stats: ['4,7 milhões de créditos/mês', '300 bots', '100 agentes'],
+        stats: ['4,7 milhões de créditos/mês', '300 backends · 100 com IA', '100 agentes'],
         note: 'Tudo do Lite, e ainda:',
         cta: 'Torne-se Elite',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '4 675 000 créditos por mês',
-          'Até 300 bots e 100 agentes',
+          'Até 300 backends de widgets de app, 100 com IA',
           'Mais dois padrões de canvas e ecrãs de arranque, além de ajuste aurora',
           'Suporte prioritário para configurações complexas',
           'Um Copilot por ecrã (em breve)',
@@ -770,8 +770,8 @@ export const pt: SiteContent = {
         models: 'Modelos Haiku, Sonnet, Opus e Fable',
         copilot: 'Conversas do Copilot',
         codegen: 'Criar e editar widgets por prompt',
-        bots: 'Bots',
-        agents: 'Agentes',
+        bots: 'Backends de widgets de app',
+        agents: 'Backends com IA',
         connectors: 'Catálogo de conectores',
         builder: 'Connector Builder (as tuas APIs)',
         signals: 'Widgets premium e sinais de estratégia',
@@ -819,15 +819,15 @@ export const pt: SiteContent = {
     faq: [
       {
         q: "O Nexow é mesmo grátis?",
-        a: "Sim. Free é um workspace completo — ecrãs, widgets e conectores ilimitados, biblioteca reutilizável, sync na cloud, 10 bots, 3 agents, comunidade e reputação, mais 100.000 créditos de IA reservados no registo. Os planos pagos acrescentam créditos mensais, quotas mais altas e aspeto premium — o núcleo não está bloqueado.",
+        a: 'Sim. Free é um workspace completo — ecrãs, widgets e conectores ilimitados, biblioteca reutilizável, sync na cloud, 10 backends de widgets de app (3 com IA), comunidade e reputação, mais 100.000 créditos de IA reservados no registo. Os planos pagos acrescentam renovação mensal de créditos, quotas mais altas e aspeto premium — o núcleo não está bloqueado.',
       },
       {
         q: "O que são créditos?",
         a: "Os créditos medem o uso de IA: gerar widgets, editá-los por conversa, criar links e usar o Copilot. Um crédito equivale a um token de saída Sonnet de custo do fornecedor, por isso o preço não depende do modelo — Haiku estica um crédito a cerca de 2 tokens; Opus usa-o em cerca de 0,4. Free reserva 100.000 no registo; Lite dá 670.000 por mês; Elite 4.675.000 — e pode comprar packs a qualquer momento.",
       },
       {
-        q: "Quando chegam os planos pagos?",
-        a: "Lite e Elite já estão definidos e visíveis na app, mas o pagamento chega em breve. Hoje todos estão no Free — crie uma conta para ser dos primeiros quando a faturação abrir.",
+        q: 'Como faço upgrade?',
+        a: 'Abra Planos na app e escolha Lite ou Elite. O pagamento é feito através do Stripe, e pode começar no Free e fazer upgrade sempre que precisar de mais.',
       },
       {
         q: "Posso pagar anualmente?",

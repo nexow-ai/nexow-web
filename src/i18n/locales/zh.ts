@@ -621,10 +621,10 @@ export const zh: SiteContent = {
       badge: '方案',
       title: '免费起步。留足成长空间。',
       subtitle:
-        '免费构建——用你自己的密钥在本地运行，或注册以预留 100,000 AI 积分。当你需要更多容量、自动化和精致体验时再升级。',
+        '四种方案，一块画布。Free 是真正的工作区，含积分、同步、应用组件后端和社区声誉。Lite、Elite 与 Partner 增加容量、高级外观，以及与我们的直接沟通渠道。',
     },
     comingSoon:
-      'Lite 与 Elite 结账即将推出，平台积分也将随之上线。今天所有人都在 Free 方案——创建账户，在计费开启时抢先一步。',
+      'Lite 与 Elite 已上线：在应用内的方案页升级，并通过 Stripe 安全付款。任何方案下解锁徽章都会发放免费积分。',
     highlights: {
       title: '随方案而扩展的内容',
       items: [
@@ -635,8 +635,8 @@ export const zh: SiteContent = {
         },
         {
           icon: 'bot',
-          title: '机器人与智能体',
-          body: '机器人监视市场并触发动作。智能体运行多步骤工作流。更高的方案提升并发上限。',
+          title: '更多自动化',
+          body: '应用组件后端从 Free 的 10 个（3 个支持 AI）增至 Elite 的 300 个（100 个支持 AI）——之后 Elite 还将推出 Connector Builder，用于我们尚未内置的 API。',
         },
         {
           icon: 'sparkles',
@@ -663,7 +663,7 @@ export const zh: SiteContent = {
         priceMonthly: '$0',
         priceYearly: '$0',
         cadence: '永久',
-        stats: ['注册即 100K 积分', '10 个机器人', '3 个智能体'],
+        stats: ['注册即 100K 积分', '10 个后端 · 3 个支持 AI', '3 个智能体'],
         cta: '免费开始',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -671,7 +671,7 @@ export const zh: SiteContent = {
           '无限屏幕、工作区与组件',
           '无限浏览器连接',
           '无限设备同步',
-          '10 个机器人和 3 个智能体',
+          '10 个应用组件后端，其中 3 个支持 AI',
           '全局 Copilot',
           'App Lock 与高级账户安全',
           '社区、声望与市场访问权',
@@ -684,13 +684,13 @@ export const zh: SiteContent = {
         priceYearly: '$8.33',
         billedYearly: '$99.90 按年计费',
         cadence: '/月',
-        stats: ['670K 积分/月', '30 个机器人', '10 个智能体'],
+        stats: ['670K 积分/月', '30 个后端 · 10 个支持 AI', '10 个智能体'],
         note: '包含 Free 的一切，另加：',
         cta: '成为 Lite',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '每月 670,000 积分',
-          '最多 30 个机器人和 10 个智能体',
+          '最多 30 个应用组件后端，10 个支持 AI',
           '第二种强调色（渐变）',
           '另加八种画布纹理、组件表面与面板玻璃',
           '动画启动画面，并以你的头像作为页眉标识',
@@ -705,14 +705,14 @@ export const zh: SiteContent = {
         billedYearly: '$699.90 按年计费',
         cadence: '/月',
         badge: '最佳回报',
-        stats: ['4.7M 积分/月', '300 个机器人', '100 个智能体'],
+        stats: ['4.7M 积分/月', '300 个后端 · 100 个支持 AI', '100 个智能体'],
         note: '包含 Lite 的一切，另加：',
         cta: '成为 Elite',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '每月 4,675,000 积分',
-          '最多 300 个机器人和 100 个智能体',
+          '最多 300 个应用组件后端，100 个支持 AI',
           '另加两种画布纹理与启动画面，以及极光微调',
           '复杂配置的优先支持',
           '每个屏幕一个 Copilot（即将推出）',
@@ -766,8 +766,8 @@ export const zh: SiteContent = {
         models: 'Haiku、Sonnet、Opus 与 Fable 模型',
         copilot: 'Copilot 对话',
         codegen: '用提示词创建与修改小组件',
-        bots: '机器人',
-        agents: '智能体',
+        bots: '应用组件后端',
+        agents: '支持 AI 的后端',
         connectors: '连接器目录',
         builder: '连接器构建器（你自己的 API）',
         signals: '高级小组件与策略信号',
@@ -815,15 +815,15 @@ export const zh: SiteContent = {
     faq: [
       {
         q: "Nexow 真的免费吗？",
-        a: "是的。Free 是完整工作区——无限屏幕、小组件与连接器、可复用资料库、云同步、10 个机器人、3 个智能体、社区与声誉，以及注册时预留的 100,000 AI 积分。付费方案增加每月积分刷新、更高配额与高级外观——核心能力不设门槛。",
+        a: '是的。Free 是完整工作区——无限屏幕、小组件与连接器、可复用资料库、云同步、10 个应用组件后端（3 个支持 AI）、社区与声誉，以及注册时预留的 100,000 AI 积分。付费方案增加每月积分刷新、更高配额与高级外观——核心能力不设门槛。',
       },
       {
         q: "积分是什么？",
         a: "积分计量 AI 用量：生成小组件、用对话编辑、创建链接以及使用 Copilot。1 积分等于 1 个 Sonnet 输出 token 的供应商成本，因此价格不取决于你选哪个模型——Haiku 大约把 1 积分拉长到 2 个 token；Opus 大约用掉 0.4。Free 在注册时预留 100,000；Lite 每月 670,000；Elite 4,675,000——也可随时购买加油包。",
       },
       {
-        q: "付费方案何时上线？",
-        a: "Lite 与 Elite 已在应用中定义并展示，但付费结算即将上线。今天大家都在 Free——先注册账号，开账时就能排在前面。",
+        q: '如何升级？',
+        a: '在应用中打开方案页，选择 Lite 或 Elite。结账通过 Stripe 完成；你可以先用 Free，需要更多时随时升级。',
       },
       {
         q: "可以按年付费吗？",

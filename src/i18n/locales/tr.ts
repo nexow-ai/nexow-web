@@ -625,10 +625,10 @@ export const tr = {
       badge: 'Planlar',
       title: 'Ücretsiz Başla. Büyümek İçin Yer.',
       subtitle:
-        'Ücretsiz yapın — kendi anahtarınız ile yerel olarak çalıştırın veya 100.000 yapay zeka kredisi ayırtmak için kaydolun. Daha fazla kapasite, otomasyon ve cilaya ihtiyaç duyduğunuzda yükseltin.',
+        'Dört plan, tek kanvas. Free; krediler, senkronizasyon, uygulama widget’ı backend’leri ve topluluk itibarıyla gerçek bir çalışma alanıdır. Lite, Elite ve Partner kapasite, premium görünüm ve bize doğrudan bir hat ekler.',
     },
     comingSoon:
-      'Lite ve Elite kasası yakında geliyor ve platform kredileri yanında başlatılıyor. Bugün herkes Ücretsiz\'te — faturalama açıldığında ilk olarak olmak için hesap oluşturun.',
+      'Lite ve Elite yayında: uygulamadaki Planlar’dan yükseltin ve Stripe ile güvenle ödeyin. Açtığınız rozetler her planda ücretsiz kredi kazandırır.',
     highlights: {
       title: 'Planınız ile Ölçeklenen',
       items: [
@@ -639,8 +639,8 @@ export const tr = {
         },
         {
           icon: 'bot',
-          title: 'Botlar ve Ajanlar',
-          body: 'Botlar piyasaları izler ve eylemleri tetikler. Ajanlar çok adımlı iş akışları çalıştırır. Daha yüksek planlar eşzamanlı limitleri yükseltir.',
+          title: 'Daha fazla otomasyon',
+          body: 'Uygulama widget’ı backend’leri Free’deki 10’dan (3’ü yapay zekâlı) Elite’teki 300’e (100’ü yapay zekâlı) çıkar — ardından henüz sunmadığımız API’ler için Connector Builder Elite’e gelir.',
         },
         {
           icon: 'sparkles',
@@ -667,7 +667,7 @@ export const tr = {
         priceMonthly: '$0',
         priceYearly: '$0',
         cadence: 'sonsuza dek',
-        stats: ['Kayıtta 100K kredi', '10 Bot', '3 Ajan'],
+        stats: ['Kayıtta 100K kredi', '10 backend · 3’ü yapay zekâlı', '3 Ajan'],
         cta: 'Ücretsiz Başla',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -675,7 +675,7 @@ export const tr = {
           'Sınırsız ekran, çalışma alanı ve widget',
           'Sınırsız tarayıcı bağlantısı',
           'Sınırsız cihaz senkronizasyonu',
-          '10 bot ve 3 ajan',
+          '10 uygulama widget’ı backend’i, 3’ü yapay zekâlı',
           'Global Copilot',
           'App Lock ve gelişmiş hesap güvenliği',
           'Topluluk, itibar ve pazar yeri erişimi',
@@ -688,13 +688,13 @@ export const tr = {
         priceYearly: '$8.33',
         billedYearly: 'Yıllık $99.90 Faturalandırılır',
         cadence: '/ay',
-        stats: ['670K Kredi/Ay', '30 Bot', '10 Ajan'],
+        stats: ['670K Kredi/Ay', '30 backend · 10’u yapay zekâlı', '10 Ajan'],
         note: 'Ücretsiz İçinde Her Şey, Artı:',
         cta: 'Lite Olun',
         ctaHref: 'https://x.nexow.ai',
         features: [
           'Her ay 670.000 kredi',
-          '30 bota ve 10 ajana kadar',
+          '30 uygulama widget’ı backend’ine kadar, 10’u yapay zekâlı',
           'İkinci vurgu rengi (gradyanlar)',
           'Sekiz kanvas deseni, widget yüzeyi ve panel camı daha',
           'Animasyonlu açılış ekranları ve başlıkta marka olarak avatarınız',
@@ -709,14 +709,14 @@ export const tr = {
         billedYearly: 'Yıllık $699.90 Faturalandırılır',
         cadence: '/ay',
         badge: 'En İyi Dönüş',
-        stats: ['4.7M Kredi/Ay', '300 Bot', '100 Ajan'],
+        stats: ['4.7M Kredi/Ay', '300 backend · 100’ü yapay zekâlı', '100 Ajan'],
         note: 'Lite İçinde Her Şey, Artı:',
         cta: 'Elite Olun',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           'Her ay 4.675.000 kredi',
-          '300 bota ve 100 ajana kadar',
+          '300 uygulama widget’ı backend’ine kadar, 100’ü yapay zekâlı',
           'İki kanvas deseni ve açılış ekranı daha, ayrıca aurora ince ayarı',
           'Karmaşık kurulumlar için öncelikli destek',
           'Ekran başına bir Copilot (yakında)',
@@ -747,15 +747,15 @@ export const tr = {
     faq: [
       {
         q: "Nexow gerçekten ücretsiz mi?",
-        a: "Evet. Free tam bir çalışma alanıdır — sınırsız ekran, widget ve bağlayıcı, yeniden kullanılabilir kütüphane, bulut senkronu, 10 bot, 3 ajan, topluluk ve itibar artı kayıtta ayrılan 100.000 AI kredisi. Ücretli planlar aylık kredi yenilemesi, daha yüksek kotalar ve premium görünüm ekler — çekirdek kilitli değildir.",
+        a: 'Evet. Free tam bir çalışma alanıdır — sınırsız ekran, widget ve bağlayıcı, yeniden kullanılabilir kütüphane, bulut senkronu, 10 uygulama widget’ı backend’i (3’ü yapay zekâlı), topluluk ve itibar artı kayıtta ayrılan 100.000 yapay zekâ kredisi. Ücretli planlar aylık kredi yenilemesi, daha yüksek kotalar ve premium görünüm ekler — çekirdek kilitli değildir.',
       },
       {
         q: "Krediler nedir?",
         a: "Krediler AI kullanımını ölçer: widget üretmek, konuşmayla düzenlemek, bağlantı oluşturmak ve Copilot kullanmak. Bir kredi, sağlayıcı maliyetinde bir Sonnet çıktı token’ına eşittir; bu yüzden fiyat seçtiğiniz modele bağlı değildir — Haiku bir krediyi yaklaşık 2 tokene uzatır; Opus yaklaşık 0,4’da tüketir. Free kayıtta 100.000 ayırır; Lite ayda 670.000 verir; Elite 4.675.000 — paketleri istediğiniz zaman alabilirsiniz.",
       },
       {
-        q: "Ücretli planlar ne zaman başlar?",
-        a: "Lite ve Elite tanımlı ve uygulamada gösteriliyor ama ücretli ödeme yakında. Bugün herkes Free’de — faturalama açıldığında önde olmak için hesap oluşturun.",
+        q: 'Nasıl yükseltirim?',
+        a: 'Uygulamada Planlar’ı açın ve Lite ya da Elite’i seçin. Ödeme Stripe üzerinden yapılır; Free ile başlayıp daha fazlasına ihtiyaç duyduğunuzda yükseltebilirsiniz.',
       },
       {
         q: "Yıllık ödeyebilir miyim?",
@@ -801,8 +801,8 @@ export const tr = {
         models: 'Haiku, Sonnet, Opus ve Fable modelleri',
         copilot: 'Copilot konuşmaları',
         codegen: 'Komutla widget kurma ve düzenleme',
-        bots: 'Botlar',
-        agents: 'Ajanlar',
+        bots: 'Uygulama widget’ı backend’leri',
+        agents: 'Yapay zekâlı backend’ler',
         connectors: 'Bağlantı kataloğu',
         builder: 'Connector Builder (kendi API’leriniz)',
         signals: 'Premium widget’lar ve strateji sinyalleri',
