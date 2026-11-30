@@ -944,14 +944,14 @@ export const ja: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: '所有する',
-        title: 'Solana 上の DAO と、毎週配当するトークン',
-        body: 'NXW は Nexow を支える Solana トークンです。保有すればプラットフォームの一部を所有することになります。ロードマップに投票し、トレジャリーの舵を取り、DAO は毎週、保有量に応じて保有者に分配をオンチェーンで支払います。DAO は NXW のミントとともに始まります。',
+        eyebrow: '舵を取る',
+        title: 'Solana 上の DAO と、それを動かすユーティリティトークン',
+        body: 'NXW は Nexow を支えるユーティリティトークンです。ロードマップへの投票、トレジャリーの舵取り、プラットフォーム上の AI クレジットやサービスの支払いに使えます。Nexow の持ち分ではなく、配当もありません。DAO は NXW のミントとともに始まります。',
         beats: [
           { label: '保有', detail: 'Solana 上の NXW — 上限 2,000 万枚、譲渡可能、自分で管理するウォレットに' },
           { label: '投票', detail: '機能、コネクタ、ルールを提案し、公開投票で決定' },
           { label: '資金', detail: 'バウンティ、助成金、次に投票で決まるものに使う共有トレジャリー' },
-          { label: '稼ぐ', detail: '毎週の配当: すべての保有者が持ち分を受け取り、毎週オンチェーンで支払われます' },
+          { label: '使う', detail: 'NXW を Nexow の AI クレジットや商品・サービスに使えます' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const ja: SiteContent = {
         signal: 'シグナル',
         conditionTrue: '条件成立',
         caption: 'ひとつのシグナル、4 つの宛先、同時に',
-      },
-      dao: {
-        ledger: '配当',
-        chain: 'solana · 毎週 · オンチェーン',
-        weekAgo: '週 −{n}',
-        thisWeek: '今週',
-        paid: '支払済',
-        due: '支払予定',
       },
       privacy: {
         chrome: '設定 · ワークスペースのセキュリティ',
@@ -2128,11 +2120,6 @@ export const ja: SiteContent = {
             body: '共有の資金を動かす — バウンティ、グラント、そしてコミュニティが次に支援するもの。',
           },
           {
-            icon: 'coins',
-            title: '配当',
-            body: 'DAO が分配するとき、保有者は取り分を受け取ります。身銭を切った分、オンチェーンで支払われます。',
-          },
-          {
             icon: 'sparkles',
             title: 'クレジット購入',
             body: 'NXW を AI の燃料に — ウィジェットの生成や改良に使うクレジットと同じものです。',
@@ -2140,7 +2127,7 @@ export const ja: SiteContent = {
           {
             icon: 'gift',
             title: 'ランダム報酬',
-            body: 'ドロップ、サプライズ、宝くじ的な配当。十分に作れば、DAO が返してくれることもあります。',
+            body: 'ドロップ、サプライズ、宝くじ的な報酬。十分に作れば、DAO が返してくれることもあります。',
           },
         ],
       },
@@ -2160,11 +2147,6 @@ export const ja: SiteContent = {
           body: '共有のトレジャリーが、コミュニティの投票で決まったバウンティやグラントに資金を出します。',
         },
         {
-          icon: 'coins',
-          title: '配当',
-          body: 'DAO がオンチェーンで分配するとき、保有者は取り分を受け取ります。',
-        },
-        {
           icon: 'sparkles',
           title: 'クレジット購入',
           body: 'NXW を AI 生成に使う — キャンバスの燃料です。',
@@ -2172,7 +2154,7 @@ export const ja: SiteContent = {
         {
           icon: 'gift',
           title: 'ランダム報酬',
-          body: 'DAO からのサプライズドロップや宝くじ的な配当。',
+          body: 'DAO からのサプライズドロップや宝くじ的な報酬。',
         },
       ],
     },

@@ -2,11 +2,13 @@
 /**
  * Act VI — the DAO.
  *
- * The one act about *owning* the thing rather than using it: NXW, the Solana
- * token, in the middle of a round table of the people who hold it. Governance
- * is a ballot docked above the table, the treasury is a ring around the token,
- * and the weekly dividend is the one gesture in the rig that repeats on a
- * clock — motes leaving the treasury along a spoke to every seat, then again.
+ * The one act about *steering* the thing rather than only using it: NXW, the
+ * Solana utility token, in the middle of a round table of the people who use
+ * it. Governance is a ballot docked above the table, the treasury is a ring
+ * around the token, and spending is the one gesture in the rig that repeats on
+ * a clock — motes leaving every seat along a spoke into the token, then again.
+ * Nothing flows back out to the seats: NXW is a utility token and pays no
+ * dividends, so the scene must never draw a payout to holders.
  *
  * Built the same way as the agents act (CSS 3D, one `preserve-3d` context, no
  * GL canvas), and the same
@@ -38,7 +40,6 @@ interface Props {
 const { lang } = Astro.props;
 const c = useContent(lang);
 const copy = c.home.acts!.dao;
-const art = c.home.art!.dao;
 
 /** The ballot on the table: the community page's own preview proposal, so the two never disagree. */
 const dao = c.communityPage.dao;
@@ -72,13 +73,6 @@ const VAULT = [0, 1, 2, 3].map((i) => ({ i, angle: i * 90 }));
 /** Coin thickness, as slices between the two faces. Odd count so one sits at z=0. */
 const EDGES = [-0.8, -0.6, -0.4, -0.2, 0, 0.2, 0.4, 0.6, 0.8];
 
-/** The payout ledger: three weeks paid, the next one already on the clock. */
-const WEEKS = [
-  { label: art.weekAgo.replace('{n}', '3'), state: 'paid' },
-  { label: art.weekAgo.replace('{n}', '2'), state: 'paid' },
-  { label: art.weekAgo.replace('{n}', '1'), state: 'paid' },
-  { label: art.thisWeek, state: 'due', due: true },
-];
 ---
 
 <Act id="dao" labelledBy="act-dao-title" height="225vh">
@@ -99,13 +93,13 @@ const WEEKS = [
           {/* Light behind the token, parked behind every plane in the rig. */}
           <span class="d-halo"></span>
 
-          {/* The table: holders on one inclined ring. See the billboarding note. */}
+          {/* The table: members on one inclined ring. See the billboarding note. */}
           <div class="d-ring">
             <span class="d-path"></span>
             {
               SEATS.map((s) => (
                 <div class="d-seat" style={`--a:${s.angle}deg;--i:${s.i};--k:var(${s.k}, 1)`}>
-                  {/* Treasury → seat. Laid into the table, turning with the seat. */}
+                  {/* Seat → treasury. Laid into the table, turning with the seat. */}
                   <span class="d-spoke">
                     <span class="d-pay" />
                   </span>
@@ -163,24 +157,6 @@ const WEEKS = [
         </div>
       </div>
 
-      {/* The ledger: one cell per week, the next one already on the clock. */}
-      <div class="d-ledger">
-        <p class="d-ledger-head">
-          <span>{art.ledger}</span>
-          <span class="d-ledger-chain"><span class="d-sol">◎</span> {art.chain}</span>
-        </p>
-        <ol class="d-weeks">
-          {
-            WEEKS.map((w, i) => (
-              <li class="d-week" data-due={w.due ? '' : undefined} style={`--i:${i}`}>
-                <span class="d-week-dot" />
-                <span class="d-week-label">{w.label}</span>
-                <span class="d-week-state">{w.state === 'paid' ? art.paid : art.due}</span>
-              </li>
-            ))
-          }
-        </ol>
-      </div>
     </div>
   </div>
 </Act>
@@ -204,7 +180,6 @@ const WEEKS = [
     --vault-dur: 11s;
     --coin-dur: 7.5s;
     --pay-dur: 4.4s;
-    --week-dur: 6.4s;
     /* Every stroke is the world's accent at some strength — it flips with the
      * theme, and a fixed brand step dissolves against the daylight scrim. */
     --ink: var(--w-accent);
@@ -334,8 +309,8 @@ const WEEKS = [
     opacity: calc(var(--k2, 1) * 0.85);
   }
 
-  /* One payout, leaving the treasury for its seat. Phase-shifted per seat so
-   * the table is never all paying at once and never all still. */
+  /* One spend, leaving its seat for the treasury. Phase-shifted per seat so
+   * the table is never all spending at once and never all still. */
   .d-pay {
     position: absolute;
     top: 50%;
@@ -575,114 +550,6 @@ const WEEKS = [
     color: var(--w-text-2);
   }
 
-  .d-ledger {
-    position: relative;
-    width: min(100%, 26rem);
-    display: grid;
-    gap: 0.2rem;
-    padding: 0.6rem 0.9rem 0.6rem;
-    border-radius: 1rem;
-    border: 1px solid var(--w-line);
-    background: color-mix(in oklab, var(--w-surface) 90%, var(--w-panel));
-    opacity: var(--k3, 1);
-  }
-
-  .d-ledger-head {
-    display: flex;
-    justify-content: space-between;
-    gap: 0.6rem;
-    font-family: var(--font-mono);
-    font-size: 0.5625rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--w-text-4);
-  }
-
-  .d-ledger-chain {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
-    color: var(--ink);
-  }
-
-  .d-weeks {
-    position: relative;
-    /* Keeps the sweep inside the last cell; the padding clears the lit glow. */
-    overflow: hidden;
-    padding: 0.7rem 0 0.2rem;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.4rem;
-  }
-
-  /* The rail, then the payout travelling it. */
-  .d-weeks::before,
-  .d-weeks::after {
-    content: '';
-    position: absolute;
-    top: 0.95rem;
-    height: 1px;
-  }
-
-  .d-weeks::before {
-    left: 14%;
-    right: 14%;
-    background: linear-gradient(90deg, transparent, var(--w-line) 14%, var(--w-line) 86%, transparent);
-  }
-
-  .d-weeks::after {
-    left: 0;
-    width: 25%;
-    background: linear-gradient(90deg, transparent, var(--color-brand-400), transparent);
-    opacity: 0;
-    animation: d-sweep var(--week-dur) linear infinite;
-  }
-
-  .d-week {
-    display: grid;
-    justify-items: center;
-    gap: 0.35rem;
-    color: var(--w-text-3);
-    animation: d-lit var(--week-dur) linear infinite;
-    animation-delay: calc(var(--week-dur) * var(--i) / 4);
-  }
-
-  .d-week-dot {
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background: currentColor;
-    animation: d-lit-dot var(--week-dur) linear infinite;
-    animation-delay: calc(var(--week-dur) * var(--i) / 4);
-  }
-
-  .d-week-label,
-  .d-week-state {
-    font-family: var(--font-mono);
-    font-size: 0.625rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    text-align: center;
-  }
-
-  .d-week-state {
-    margin-top: -0.2rem;
-    font-size: 0.5625rem;
-    color: var(--w-text-4);
-  }
-
-  /* The week that has not paid yet: its dot is hollow until the sweep gets
-   * there, and it is the only one that keeps blinking. */
-  .d-week[data-due] .d-week-dot {
-    background: transparent;
-    box-shadow: inset 0 0 0 1.5px currentColor;
-  }
-
-  .d-week[data-due] .d-week-state {
-    color: var(--ink);
-    animation: d-due 1.6s ease-in-out infinite;
-  }
-
   @keyframes d-coin {
     from { transform: rotateY(0deg); }
     to { transform: rotateY(360deg); }
@@ -706,7 +573,7 @@ const WEEKS = [
 
   /* Depth fade and depth scale, phase-locked to the orbit by the delay above:
    * 0% is nearest the reader, 50% is across the table. The scroll ramp rides
-   * inside the opacity so an unseated holder stays invisible. */
+   * inside the opacity so an unseated member stays invisible. */
   @keyframes d-depth {
     0%, 100% {
       transform: rotateX(calc(var(--tilt) * -1)) scale(1.06);
@@ -723,36 +590,13 @@ const WEEKS = [
     to { transform: rotateX(var(--tilt)) rotateY(-360deg); }
   }
 
-  /* Out from the treasury, land at the seat, gone. The scroll ramp rides in
-   * the peak opacity so nothing is paid out before its beat. */
+  /* Out from the seat, into the treasury ring, gone. The scroll ramp rides in
+   * the peak opacity so nothing is spent before its beat. */
   @keyframes d-pay {
-    0% { transform: translateX(0); opacity: 0; }
+    0% { transform: translateX(var(--len)); opacity: 0; }
     12% { opacity: var(--k3, 1); }
     62% { opacity: var(--k3, 1); }
-    72%, 100% { transform: translateX(var(--len)); opacity: 0; }
-  }
-
-  @keyframes d-sweep {
-    0% { transform: translateX(0); opacity: 0; }
-    8%, 88% { opacity: 1; }
-    100% { transform: translateX(400%); opacity: 0; }
-  }
-
-  @keyframes d-lit {
-    0%, 2% { color: var(--w-text-4); }
-    7%, 22% { color: var(--w-accent); }
-    28%, 100% { color: var(--w-text-4); }
-  }
-
-  @keyframes d-lit-dot {
-    0%, 2% { transform: scale(1); box-shadow: 0 0 0 0 transparent; }
-    7%, 22% { transform: scale(1.4); box-shadow: 0 0 12px var(--color-brand-500); }
-    28%, 100% { transform: scale(1); box-shadow: 0 0 0 0 transparent; }
-  }
-
-  @keyframes d-due {
-    0%, 100% { opacity: 0.55; }
-    50% { opacity: 1; }
+    72%, 100% { transform: translateX(0); opacity: 0; }
   }
 
   /* Where the act does not pin, the scene stacks under its copy, and the
@@ -802,22 +646,18 @@ const WEEKS = [
   }
 
   /* Reduced motion keeps the finished frame: every seat taken, the treasury
-   * ringed, the ballot docked, the ledger paid up to this week. */
+   * ringed, the ballot docked. */
   @media (prefers-reduced-motion: reduce) {
     .d-halo,
     .d-seat,
     .d-face,
     .d-wallet,
     .d-vault,
-    .d-coin,
-    .d-week,
-    .d-week-dot,
-    .d-week[data-due] .d-week-state {
+    .d-coin {
       animation: none;
     }
 
-    .d-pay,
-    .d-weeks::after {
+    .d-pay {
       display: none;
     }
 

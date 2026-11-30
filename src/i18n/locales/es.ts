@@ -944,14 +944,14 @@ export const es: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Hazlo tuyo',
-        title: 'Una DAO en Solana y un token que paga cada semana',
-        body: 'NXW es el token de Solana detrás de Nexow. Si lo tienes, eres dueño de una parte de la plataforma: votas el roadmap, diriges la tesorería y cada semana la DAO reparte a los holders su parte — on-chain, en proporción a lo que tienen. La DAO abre con el mint de NXW.',
+        eyebrow: 'Dirígelo',
+        title: 'Una DAO en Solana, impulsada por un token de utilidad',
+        body: 'NXW es el token de utilidad detrás de Nexow. Con él votas el roadmap, diriges la tesorería y pagas créditos de IA y servicios en la plataforma. No es una participación en Nexow ni paga dividendos. La DAO abre con el mint de NXW.',
         beats: [
           { label: 'Mantén', detail: 'NXW en Solana — tope de 20M, transferible, en una wallet que controlas' },
           { label: 'Vota', detail: 'Propón funciones, conectores y reglas, y decídelos en votaciones públicas' },
           { label: 'Financia', detail: 'Una tesorería común para bounties, becas y lo que financien las próximas votaciones' },
-          { label: 'Gana', detail: 'Dividendos semanales: cada holder recibe su parte, pagada on-chain cada semana' },
+          { label: 'Úsalo', detail: 'Gasta NXW en créditos de IA, bienes y servicios dentro de Nexow' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const es: SiteContent = {
         signal: 'señal',
         conditionTrue: 'condición cierta',
         caption: 'una señal, cuatro destinos, a la vez',
-      },
-      dao: {
-        ledger: 'dividendos',
-        chain: 'solana · semanal · on-chain',
-        weekAgo: 'semana −{n}',
-        thisWeek: 'esta semana',
-        paid: 'pagado',
-        due: 'pendiente',
       },
       privacy: {
         chrome: 'ajustes · seguridad',
@@ -2128,11 +2120,6 @@ export const es: SiteContent = {
             body: 'Dirige el fondo común — bounties, becas y lo que la comunidad decida financiar.',
           },
           {
-            icon: 'coins',
-            title: 'Dividendos',
-            body: 'Cuando la DAO reparte, quienes tienen NXW se llevan su parte. Piel en el juego, pagada on-chain.',
-          },
-          {
             icon: 'sparkles',
             title: 'Comprar créditos',
             body: 'Gasta NXW en combustible de IA — los mismos créditos con los que generas y refinas widgets.',
@@ -2158,11 +2145,6 @@ export const es: SiteContent = {
           icon: 'vault',
           title: 'Tesorería',
           body: 'Una tesorería común financia bounties y becas que vota la comunidad.',
-        },
-        {
-          icon: 'coins',
-          title: 'Dividendos',
-          body: 'Quien tiene NXW se lleva una parte cuando la DAO reparte on-chain.',
         },
         {
           icon: 'sparkles',

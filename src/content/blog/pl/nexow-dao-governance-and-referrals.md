@@ -1,6 +1,6 @@
 ---
 title: 'Nexow DAO: NXW, otwarte głosowania i skarbiec zarządzany przez społeczność'
-description: 'NXW to token na Solanie do governance, skarbca, dywidend, kredytów i losowych nagród. Dry mint 14 sierpnia 2026 — twardy limit 20M, otwarty mint po 1 USDC.'
+description: 'NXW to token użytkowy na Solanie do governance, skarbca, kredytów i losowych nagród. Dry mint 14 sierpnia 2026 — twardy limit 20M, otwarty mint po 1 USDC.'
 pubDate: 2026-07-29
 heroImage: ../../../assets/blog/dao.svg
 tags: ['produkt', 'społeczność', 'dao']
@@ -14,7 +14,7 @@ skarbiec i rejestr nagród wciąż są w drodze — ale to, co zapowiada, jest t
 częścią Nexow, którą najmniej chcemy zatrzymać dla siebie: **kto decyduje, co
 zostanie zbudowane jako następne**.
 
-## NXW: pięć zadań, jeden token na Solanie
+## NXW: cztery zadania, jeden token użytkowy na Solanie
 
 **NXW** to token Nexow DAO na Solanie. Zdobywasz go, budując — publikując
 widżety, uruchamiając boty, wypuszczając zasoby, które instalują inni, wspinając
@@ -23,13 +23,12 @@ się po drabinie odznak — i używasz go do czegoś więcej niż głosowanie na
 - **Governance** — proponuj funkcje, konektory i zasady; trzymaj NXW i wystawiaj
   pomysły pod głosowanie.
 - **Skarbiec** — kieruj wspólną pulą, która finansuje bounty i granty.
-- **Dywidendy** — posiadacze dostają swoją część, gdy DAO dokonuje dystrybucji
-  on-chain.
 - **Zakup kredytów** — wydawaj NXW na paliwo AI na canvasie.
 - **Losowe nagrody** — dropy i wypłaty w stylu loterii od DAO.
 
 Jest **niezmienny**, **zbywalny** i **notowany**. Użytkowe NXW jest mintowane i
-spalane przy wymianie na towary i usługi.
+spalane przy wymianie na towary i usługi. NXW to token użytkowy: nie jest
+udziałem w Nexow, a jego posiadanie nie daje dywidend ani udziału w przychodach.
 
 ### Dry mint — 14 sierpnia 2026
 

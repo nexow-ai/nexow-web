@@ -1,6 +1,6 @@
 ---
 title: 'The Nexow DAO: NXW, open ballots and a treasury the community steers'
-description: 'NXW is the Solana token for governance, treasury, dividends, credits, and random rewards. Dry mint August 14, 2026 — 20M hard cap, open mint at 1 USDC.'
+description: 'NXW is the Solana utility token for governance, treasury, credits, and random rewards. Dry mint August 14, 2026 — 20M hard cap, open mint at 1 USDC.'
 pubDate: 2026-07-29
 heroImage: ../../../assets/blog/dao.svg
 tags: ['product', 'community', 'dao']
@@ -13,7 +13,7 @@ teaser — the ballots, the treasury and the reward ledger are still landing —
 what it teases is the part of Nexow we're least willing to keep to ourselves:
 **who decides what gets built next**.
 
-## NXW: five jobs, one Solana token
+## NXW: four jobs, one Solana utility token
 
 **NXW** is the Solana token of the Nexow DAO. You earn it by building — publishing
 widgets, running bots, shipping assets other people install, climbing the badge
@@ -22,12 +22,12 @@ ladder — and you use it for more than a vanity vote:
 - **Governance** — propose features, connectors and rules; hold NXW and put ideas
   on the ballot.
 - **Treasury** — steer a shared pot that funds bounties and grants.
-- **Dividends** — holders get a cut when the DAO distributes on-chain.
 - **Buy credits** — spend NXW for AI fuel on the canvas.
 - **Random rewards** — drops and lottery-style payouts from the DAO.
 
 It is **immutable**, **transferable**, and **traded**. Utility NXW is minted and
-burned when exchanged for goods and services.
+burned when exchanged for goods and services. NXW is a utility token: it is not
+a share in Nexow, and holding it pays no dividends or share of revenue.
 
 ### Dry mint — August 14, 2026
 
