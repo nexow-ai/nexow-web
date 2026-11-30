@@ -3,14 +3,12 @@ import BlogCard from '../../src/components/BlogCard.astro';
 import BrandMark from '../../src/components/BrandMark.astro';
 import Button from '../../src/components/Button.astro';
 import Compliance from '../../src/components/sections/Compliance.astro';
-import Privacy from '../../src/components/sections/Privacy.astro';
 import ConnectorCard from '../../src/components/ConnectorCard.astro';
 import ConnectorMarquee from '../../src/components/ConnectorMarquee.astro';
 import FeatureCard from '../../src/components/FeatureCard.astro';
-import FeatureMap from '../../src/components/FeatureMap.astro';
 import Footer from '../../src/components/Footer.astro';
 import Header from '../../src/components/Header.astro';
-import Hero from '../../src/components/sections/Hero.astro';
+import Hero from '../../src/components/home/Hero.astro';
 import SocialLinks from '../../src/components/SocialLinks.astro';
 import Hex from '../../src/components/Hex.astro';
 import Icon from '../../src/components/Icon.astro';
@@ -24,7 +22,6 @@ import { CONNECTORS } from '../../src/data/connectors';
 import { SITE, SOCIALS, languages } from '../../src/i18n/config';
 import { useContent } from '../../src/i18n/content';
 import { localizePath } from '../../src/i18n/utils';
-import { resolveFeatureMapGroups } from '../../src/lib/featureMap';
 import { LANGS } from '../helpers/locales';
 import { attrs, render, text } from '../helpers/render';
 
@@ -296,30 +293,23 @@ describe('SocialLinks', () => {
 });
 
 describe('Hero', () => {
-  it('includes the social row with every profile', async () => {
+  it('opens with one headline and a prompt that deep-links into the app', async () => {
     const html = await render(Hero, '/', { props: { lang: 'en' } });
-    expect(html).toContain('hero__socials');
-    for (const social of SOCIALS) {
-      expect(html, social.label).toContain(social.href);
-    }
+    expect(html.match(/<h1\b/g)).toHaveLength(1);
+    expect(html).toContain('id="hero-prompt"');
+    expect(html).toContain(`action="${SITE.appUrl}/?signup&amp;prompt=`);
   });
 
-  it('renders starter chips, a more control, and animated dashboard boards', async () => {
+  it('names every platform and stages the desktop and phone apps', async () => {
     const html = await render(Hero, '/', { props: { lang: 'en' } });
-    expect(html).toContain('data-prompt-example');
-    expect(html).toContain('data-hero-more');
-    expect((html.match(/data-prompt-example/g) ?? []).length).toBeGreaterThan(16);
+    for (const p of useContent('en').landing!.hero.platforms) expect(text(html), p).toContain(p);
+    expect(html).toContain('data-app-video');
+    expect(html).toContain('phone-reel');
   });
 
-  it('renders no canvas, object or dashboard atlas', async () => {
+  it('renders no canvas', async () => {
     const html = await render(Hero, '/', { props: { lang: 'en' } });
-    /* The hero stands on the world's wash alone. The hidden dashboards were
-       only ever the world field's atlas, and went with it. */
     expect(html).not.toContain('<canvas');
-    expect(html).not.toContain('data-hero-crystal');
-    expect(html).not.toContain('data-hero-board');
-    expect(html).not.toContain('data-hero-scene');
-    expect(html).not.toContain('data-world-charge');
   });
 });
 
@@ -489,30 +479,6 @@ describe('ConnectorMarquee', () => {
   });
 });
 
-describe('FeatureMap', () => {
-  it.each(['en', 'es', 'ar'] as const)('renders the grouped explorer for %s', async (lang) => {
-    const content = useContent(lang);
-    const groups = resolveFeatureMapGroups(content.home.features, useContent('en').home.features);
-    const html = await render(FeatureMap, localizePath('/', lang), {
-      props: {
-        lang,
-        groups,
-        hint: 'Tap a surface',
-        moreLabel: 'More',
-        openLabel: 'Open',
-        closeLabel: 'Close',
-      },
-    });
-    for (const group of groups) {
-      for (const node of group.nodes) {
-        expect(html, `${lang} → ${node.id}`).toContain(node.title);
-      }
-    }
-    expect(html).toContain(SITE.appUrl);
-    expect(text(html)).not.toMatch(/\bundefined\b/);
-  });
-});
-
 describe('Compliance', () => {
   it.each(['en', 'es', 'ja', 'ar'] as const)(
     'names every audited standard and its status in %s',
@@ -546,22 +512,5 @@ describe('Compliance', () => {
     for (const item of useContent('en').securityPage!.compliance.items) {
       expect(html, item.standard).toMatch(new RegExp(`<h3[^>]*>\\s*${item.standard}`));
     }
-  });
-});
-
-describe('Privacy', () => {
-  it.each(['en', 'de', 'he'] as const)('shows the trust marks for %s', async (lang) => {
-    const t = useContent(lang).home.privacy;
-    const html = await render(Privacy, localizePath('/', lang), { props: { lang } });
-
-    expect(text(html)).toContain(t.certificationsLabel);
-    for (const mark of t.certifications) {
-      expect(html, `${lang} → ${mark}`).toContain(mark);
-    }
-  });
-
-  it('links the trust marks through to the security page', async () => {
-    const html = await render(Privacy, '/', { props: { lang: 'en' } });
-    expect(html).toContain('/security');
   });
 });

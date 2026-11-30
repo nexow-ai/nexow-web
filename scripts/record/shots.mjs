@@ -7,9 +7,32 @@
  *   seconds  loop length to capture; clips are trimmed to 6–15 s by encode-videos.mjs
  *
  * Web and desktop footage comes from the web app, so desktop clips reuse web steps in a native
- * window frame. Mobile clips are driven by Flutter integration tests (see record-mobile.sh).
+ * window frame. `still: true` takes one 1600×868 PNG into src/assets/dashboards/<slug>.png instead of a
+ * clip (the home page's canvas tabs pick those up by name). Mobile clips are driven by Flutter integration tests (see record-mobile.sh).
  */
 export const SHOTS = [
+  // Home page (src/components/pages/HomePage.astro).
+  { slug: 'home-stage', surface: 'web', route: '/', seconds: 12, steps: ['wait:6'] },
+  {
+    slug: 'home-build',
+    surface: 'web',
+    route: '/',
+    seconds: 18,
+    steps: ['prompt:Build a live flight tracker over London, coloured by altitude', 'wait:build'],
+  },
+  {
+    slug: 'home-copilot',
+    surface: 'web',
+    route: '/copilot',
+    seconds: 15,
+    steps: ['prompt:Research what moved crypto markets today and build a widget that tracks it', 'wait:build'],
+  },
+  { slug: 'home-kwami', surface: 'web', route: '/?copilot=kwami', seconds: 10, steps: ['wait:6'] },
+  { slug: 'home-appwidget', surface: 'web', route: '/widgets', seconds: 10, steps: ['open:app-widget-backend'] },
+  { slug: 'home-cloud', surface: 'web', route: '/', seconds: 12, steps: ['insert:pc', 'wait:stream'] },
+  { slug: 'home-web', surface: 'web', route: '/community', seconds: 10, steps: ['scroll:feed', 'scroll:feed'] },
+  { slug: 'home-desktop', surface: 'web', route: '/marketplace', seconds: 10, steps: ['scroll:store'] },
+  { slug: 'whiteboard', surface: 'web', route: '/', still: true, steps: ['open:whiteboard'] },
   {
     slug: 'web-hero',
     surface: 'web',

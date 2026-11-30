@@ -44,7 +44,7 @@ async function run(step, page) {
     await box.fill(arg);
     await box.press('Enter');
   } else if (kind === 'wait') {
-    await page.waitForTimeout(arg === 'build' ? 12_000 : 4_000);
+    await page.waitForTimeout(arg === 'build' ? 12_000 : Number(arg) * 1000 || 4_000);
   } else if (kind === 'scroll') {
     await page.mouse.wheel(0, 600);
     await page.waitForTimeout(1500);
@@ -54,21 +54,28 @@ async function run(step, page) {
   }
 }
 
-const browser = await chromium.launch();
+// The system Chrome: Playwright's bundled browsers need not be installed.
+const browser = await chromium.launch({ channel: 'chrome' });
 for (const shot of SHOTS.filter(
   (s) => s.surface === 'web' && (!wanted.size || wanted.has(s.slug)),
 )) {
   const dir = join(OUT, `.tmp-${shot.slug}`);
-  const ctx = await browser.newContext({
-    viewport: { width: 1440, height: 900 },
-    recordVideo: { dir, size: { width: 1440, height: 900 } },
-  });
+  const ctx = await browser.newContext(
+    shot.still
+      ? { viewport: { width: 1600, height: 868 } }
+      : { viewport: { width: 1440, height: 900 }, recordVideo: { dir, size: { width: 1440, height: 900 } } },
+  );
   const page = await ctx.newPage();
-  console.log(`recording ${shot.slug}`);
+  console.log(`${shot.still ? 'shooting' : 'recording'} ${shot.slug}`);
   await login(page);
   await page.goto(`${APP}${shot.route}`);
   await page.waitForTimeout(1500);
   for (const step of shot.steps) await run(step, page);
+  if (shot.still) {
+    await page.screenshot({ path: `src/assets/dashboards/${shot.slug}.png` });
+    await ctx.close();
+    continue;
+  }
   await page.waitForTimeout(Math.max(0, shot.seconds * 1000 - 4000));
   await ctx.close(); // flushes the video file
   const [file] = readdirSync(dir);

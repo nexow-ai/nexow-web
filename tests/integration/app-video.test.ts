@@ -14,6 +14,14 @@ describe('AppVideo', () => {
     expect(html).toContain('aria-label="Demo"');
   });
 
+  it('shows the screenshot it is given in place of a clip that is not recorded yet', async () => {
+    const still = { src: '/shot.png', width: 1600, height: 868, format: 'png' } as const;
+    const html = await render(AppVideo, '/', { props: { slug: 'zz-missing', alt: 'Canvas', still } });
+    expect(html).not.toContain('<video');
+    expect(html).not.toContain('Recording coming soon');
+    expect(html).toMatch(/<img[^>]*alt="Canvas"/);
+  });
+
   describe('with an encoded clip', () => {
     beforeAll(() => {
       mkdirSync('public/video', { recursive: true });

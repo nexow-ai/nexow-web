@@ -12,9 +12,8 @@
  * Time left is distance over the current speed, plus any still-ahead holds, so
  * the HUD countdown follows the rate from the scroll position and the map.
  *
- * Holds are intentional freezes at the close of the home story — plans,
- * rewards, FAQ — parked with the title under the header so the section is
- * fully in view — and a linger at the foot of the page before the music ends.
+ * Holds are intentional freezes on the home page — agents, apps, FAQ —
+ * parked with the title under the header so the section is fully in view — and a linger at the foot of the page before the music ends.
  * Their durations are written for `x1` and shrink when the transport runs
  * faster (`left -= dt × rate`).
  */
@@ -46,8 +45,8 @@ export const TOUR_RATE_INTRO: TourRate = 0.5;
  * the section title reaches the hold inset.
  */
 export const TOUR_SECTION_HOLDS = [
-  { id: 'plans', seconds: 2.5 },
-  { id: 'rewards', seconds: 2.5 },
+  { id: 'agents', seconds: 2.5 },
+  { id: 'everywhere', seconds: 2.5 },
   { id: 'faq', seconds: 2.5 },
 ] as const;
 

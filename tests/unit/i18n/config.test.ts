@@ -48,8 +48,8 @@ describe('SITE', () => {
     }
   });
 
-  it('keeps the newsletter and waitlist endpoints on the app API', () => {
-    for (const endpoint of [SITE.newsletterUrl, SITE.waitlistUrl]) {
+  it('keeps the newsletter endpoint on the app API', () => {
+    for (const endpoint of [SITE.newsletterUrl]) {
       expect(endpoint.startsWith(`${SITE.appUrl}/api/`)).toBe(true);
     }
   });
