@@ -792,6 +792,7 @@ export const en: SiteContent = {
       new: 'New',
       chapters: 'Chapters',
       steps: 'How it works',
+      skip: 'Skip the tour',
     },
     chapters: [
       {

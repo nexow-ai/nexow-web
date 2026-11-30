@@ -45,7 +45,7 @@ export interface FeatureItem {
 export interface FeaturesCopy {
   meta: { title: string; description: string };
   hero: { badge: string; title: string; subtitle: string; hint: string };
-  labels: { prev: string; next: string; tryIt: string; new: string; chapters: string; steps: string };
+  labels: { prev: string; next: string; tryIt: string; new: string; chapters: string; steps: string; skip: string };
   chapters: { id: string; title: string; body: string; items: FeatureItem[] }[];
 }
 
