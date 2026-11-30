@@ -824,7 +824,7 @@ export const en: SiteContent = {
       badge: 'Plans',
       title: 'Start simple. Scale only when needed.',
       subtitle:
-        'Four plans, one canvas. Free is a real workspace with credits, sync, bots and community reputation. Lite, Elite and Partner add capacity, premium appearance and a direct line to us.',
+        'Four plans, one canvas. Free is a real workspace with credits, sync, app-widget backends and community reputation. Lite, Elite and Partner add capacity, premium appearance and a direct line to us.',
     },
     comingSoon:
       'Lite & Elite checkout is coming soon. Everyone is on Free today — create an account to be first when billing opens. Badge unlocks already pay free credits on every plan.',
@@ -839,7 +839,7 @@ export const en: SiteContent = {
         {
           icon: 'bot',
           title: 'More automation',
-          body: 'Bot and agent quotas climb from 10 / 3 on Free to 300 / 100 on Elite — with Connector Builder, for APIs we do not ship yet, landing on Elite after that.',
+          body: 'App-widget backends climb from 10 (3 with AI) on Free to 300 (100 with AI) on Elite — with Connector Builder, for APIs we do not ship yet, landing on Elite after that.',
         },
         {
           icon: 'sparkles',
@@ -866,7 +866,7 @@ export const en: SiteContent = {
         priceMonthly: '$0',
         priceYearly: '$0',
         cadence: 'forever',
-        stats: ['100,000 credits at sign-up', '10 bots · 3 agents', 'Unlimited widgets'],
+        stats: ['100,000 credits at sign-up', '10 backends · 3 with AI', 'Unlimited widgets'],
         cta: 'Get started free',
         ctaHref: 'https://x.nexow.ai',
         features: [
@@ -874,7 +874,7 @@ export const en: SiteContent = {
           'Unlimited screens, workspaces & widgets',
           'Unlimited browser connections',
           'Unlimited device sync',
-          '10 bots and 3 agents',
+          '10 app-widget backends, 3 of them with AI',
           'Global Copilot',
           'App Lock & advanced account security',
           'Community, reputation & marketplace access',
@@ -887,13 +887,13 @@ export const en: SiteContent = {
         priceYearly: '$8.33',
         billedYearly: '$99.90 billed yearly',
         cadence: '/mo',
-        stats: ['670,000 credits/mo', '30 bots · 10 agents', 'Premium UI'],
+        stats: ['670,000 credits/mo', '30 backends · 10 with AI', 'Premium UI'],
         note: 'Everything in Free, plus:',
         cta: 'Get Lite',
         ctaHref: 'https://x.nexow.ai',
         features: [
           '670,000 credits every month',
-          'Up to 30 bots & 10 agents',
+          'Up to 30 app-widget backends, 10 with AI',
           'Second accent colour (gradients)',
           'Eight more canvas patterns, widget surfaces & panel glass',
           'Animated boot loaders and your avatar as the header brand',
@@ -908,14 +908,14 @@ export const en: SiteContent = {
         billedYearly: '$699.90 billed yearly',
         cadence: '/mo',
         badge: 'Best return',
-        stats: ['4,675,000 credits/mo', '300 bots · 100 agents', 'Priority support'],
+        stats: ['4,675,000 credits/mo', '300 backends · 100 with AI', 'Priority support'],
         note: 'Everything in Lite, plus:',
         cta: 'Get Elite',
         ctaHref: 'https://x.nexow.ai',
         featured: true,
         features: [
           '4,675,000 credits every month',
-          'Up to 300 bots & 100 agents',
+          'Up to 300 app-widget backends, 100 with AI',
           'Two more canvas patterns and boot loaders, plus aurora tuning',
           'Priority support for complex setups',
           'A Copilot per screen (coming soon)',
@@ -970,8 +970,8 @@ export const en: SiteContent = {
         models: 'Haiku, Sonnet, Opus & Fable models',
         copilot: 'Copilot conversations',
         codegen: 'Build & edit widgets by prompt',
-        bots: 'Bots',
-        agents: 'Agents',
+        bots: 'App-widget backends',
+        agents: 'Backends with AI',
         connectors: 'Connector catalogue',
         builder: 'Connector Builder (your own APIs)',
         signals: 'Premium widgets & strategy signals',
@@ -1019,7 +1019,7 @@ export const en: SiteContent = {
     faq: [
       {
         q: 'Is Nexow really free?',
-        a: 'Yes. Free is a full workspace — unlimited screens, widgets and connectors, reusable library, cloud sync, 10 bots, 3 agents, community and reputation, plus 100,000 AI credits reserved at sign-up. Paid plans add monthly credit refreshes, higher quotas and premium appearance — not a gated core.',
+        a: 'Yes. Free is a full workspace — unlimited screens, widgets and connectors, reusable library, cloud sync, 10 app-widget backends (3 with AI), community and reputation, plus 100,000 AI credits reserved at sign-up. Paid plans add monthly credit refreshes, higher quotas and premium appearance — not a gated core.',
       },
       {
         q: 'What are credits?',
