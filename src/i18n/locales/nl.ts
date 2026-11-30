@@ -944,14 +944,14 @@ export const nl: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Word eigenaar',
-        title: 'Een DAO op Solana, en een token dat elke week uitbetaalt',
-        body: 'NXW is het Solana-token achter Nexow. Houd het aan en je bezit een stukje van het platform: je stemt over de roadmap, je stuurt de treasury en elke week betaalt de DAO houders hun deel uit — on-chain, naar rato van wat ze bezitten. De DAO opent met de NXW-mint.',
+        eyebrow: 'Stuur mee',
+        title: 'Een DAO op Solana, aangedreven door een utility-token',
+        body: 'NXW is het utility-token achter Nexow. Je stemt ermee over de roadmap, stuurt de treasury en betaalt AI-credits en diensten op het platform. Het is geen aandeel in Nexow en keert geen dividend uit. De DAO opent met de NXW-mint.',
         beats: [
           { label: 'Houden', detail: 'NXW op Solana — harde cap van 20M, overdraagbaar, in een wallet die jij beheert' },
           { label: 'Stemmen', detail: 'Stel features, connectoren en regels voor en beslis erover in openbare stemmingen' },
           { label: 'Financieren', detail: 'Een gedeelde treasury voor bounties, grants en wat de stemmingen hierna financieren' },
-          { label: 'Verdienen', detail: 'Wekelijkse dividenden: elke houder krijgt zijn deel, elke week on-chain uitbetaald' },
+          { label: 'Gebruiken', detail: 'Geef NXW uit aan AI-credits, goederen en diensten op Nexow' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const nl: SiteContent = {
         signal: 'signaal',
         conditionTrue: 'voorwaarde waar',
         caption: 'één signaal, vier bestemmingen, tegelijk',
-      },
-      dao: {
-        ledger: 'dividenden',
-        chain: 'solana · wekelijks · on-chain',
-        weekAgo: 'week −{n}',
-        thisWeek: 'deze week',
-        paid: 'betaald',
-        due: 'te betalen',
       },
       privacy: {
         chrome: 'instellingen · workspace-beveiliging',
@@ -2128,11 +2120,6 @@ export const nl: SiteContent = {
             body: 'Stuur de gedeelde pot — bounties, grants en wat de community hierna financiert.',
           },
           {
-            icon: 'coins',
-            title: 'Dividenden',
-            body: 'Als de DAO uitkeert, krijgen houders een deel. Skin in the game, on-chain uitbetaald.',
-          },
-          {
             icon: 'sparkles',
             title: 'Credits kopen',
             body: 'Geef NXW uit aan AI-brandstof — dezelfde credits waarmee je widgets genereert en verfijnt.',
@@ -2158,11 +2145,6 @@ export const nl: SiteContent = {
           icon: 'vault',
           title: 'Treasury',
           body: 'Een gedeelde treasury financiert bounties en grants waar de community over stemt.',
-        },
-        {
-          icon: 'coins',
-          title: 'Dividenden',
-          body: 'Houders krijgen een deel wanneer de DAO on-chain uitkeert.',
         },
         {
           icon: 'sparkles',

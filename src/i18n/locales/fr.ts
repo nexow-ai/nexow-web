@@ -944,14 +944,14 @@ export const fr: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Possédez-le',
-        title: 'Une DAO sur Solana, et un token qui paie chaque semaine',
-        body: 'NXW est le token Solana derrière Nexow. En le détenant, vous possédez une part de la plateforme : vous votez la roadmap, vous orientez la trésorerie, et chaque semaine la DAO verse aux holders leur part — on-chain, au prorata de ce qu’ils détiennent. La DAO ouvre avec le mint de NXW.',
+        eyebrow: 'Pilotez-le',
+        title: 'Une DAO sur Solana, animée par un token utilitaire',
+        body: 'NXW est le token utilitaire derrière Nexow. Il sert à voter la roadmap, orienter la trésorerie et payer des crédits IA et des services sur la plateforme. Ce n’est pas une part de Nexow et il ne verse aucun dividende. La DAO ouvre avec le mint de NXW.',
         beats: [
           { label: 'Détenir', detail: 'NXW sur Solana — plafond de 20M, transférable, dans un wallet que vous contrôlez' },
           { label: 'Voter', detail: 'Proposez fonctionnalités, connecteurs et règles, puis tranchez-les par vote public' },
           { label: 'Financer', detail: 'Une trésorerie commune pour les bounties, les subventions et ce que les votes financeront ensuite' },
-          { label: 'Gagner', detail: 'Dividendes hebdomadaires : chaque holder reçoit sa part, versée on-chain chaque semaine' },
+          { label: 'Utiliser', detail: 'Dépensez du NXW en crédits IA, biens et services sur Nexow' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const fr: SiteContent = {
         signal: 'signal',
         conditionTrue: 'condition vraie',
         caption: 'un signal, quatre destinations, en même temps',
-      },
-      dao: {
-        ledger: 'dividendes',
-        chain: 'solana · hebdo · on-chain',
-        weekAgo: 'sem. −{n}',
-        thisWeek: 'cette sem.',
-        paid: 'payé',
-        due: 'à payer',
       },
       privacy: {
         chrome: 'réglages · sécurité',
@@ -2128,11 +2120,6 @@ export const fr: SiteContent = {
             body: 'Pilotez le pot commun — primes, subventions et ce que la communauté finance ensuite.',
           },
           {
-            icon: 'coins',
-            title: 'Dividendes',
-            body: 'Quand la DAO distribue, les détenteurs touchent leur part. Skin in the game, payé on-chain.',
-          },
-          {
             icon: 'sparkles',
             title: 'Acheter des crédits',
             body: 'Dépensez du NXW en carburant IA — les mêmes crédits qui génèrent et affinent vos widgets.',
@@ -2158,11 +2145,6 @@ export const fr: SiteContent = {
           icon: 'vault',
           title: 'Trésorerie',
           body: 'Une trésorerie commune finance primes et subventions votées par la communauté.',
-        },
-        {
-          icon: 'coins',
-          title: 'Dividendes',
-          body: 'Les détenteurs touchent une part quand la DAO distribue on-chain.',
         },
         {
           icon: 'sparkles',

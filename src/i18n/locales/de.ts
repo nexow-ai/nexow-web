@@ -944,14 +944,14 @@ export const de: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: 'Besitze es',
-        title: 'Eine DAO auf Solana und ein Token, der jede Woche zahlt',
-        body: 'NXW ist der Solana-Token hinter Nexow. Wer ihn hält, besitzt ein Stück der Plattform: Du stimmst über die Roadmap ab, lenkst die Treasury, und jede Woche zahlt die DAO den Holdern ihren Anteil aus — on-chain, im Verhältnis zu ihrem Bestand. Die DAO startet mit dem NXW-Mint.',
+        eyebrow: 'Steuere es',
+        title: 'Eine DAO auf Solana, angetrieben von einem Utility-Token',
+        body: 'NXW ist der Utility-Token hinter Nexow. Damit stimmst du über die Roadmap ab, lenkst die Treasury und bezahlst KI-Credits und Services auf der Plattform. Er ist kein Anteil an Nexow und zahlt keine Dividenden. Die DAO startet mit dem NXW-Mint.',
         beats: [
           { label: 'Halten', detail: 'NXW auf Solana — 20M Hard Cap, übertragbar, in einem Wallet, das du kontrollierst' },
           { label: 'Abstimmen', detail: 'Schlage Features, Konnektoren und Regeln vor und entscheide sie in öffentlichen Abstimmungen' },
           { label: 'Finanzieren', detail: 'Eine gemeinsame Treasury für Bounties, Grants und was die Abstimmungen als Nächstes finanzieren' },
-          { label: 'Verdienen', detail: 'Wöchentliche Dividenden: Jeder Holder bekommt seinen Anteil, jede Woche on-chain ausgezahlt' },
+          { label: 'Nutzen', detail: 'Gib NXW für KI-Credits, Waren und Services auf Nexow aus' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const de: SiteContent = {
         signal: 'Signal',
         conditionTrue: 'Bedingung wahr',
         caption: 'ein Signal, vier Ziele, gleichzeitig',
-      },
-      dao: {
-        ledger: 'Dividenden',
-        chain: 'solana · wöchentlich · on-chain',
-        weekAgo: 'Woche −{n}',
-        thisWeek: 'diese Woche',
-        paid: 'bezahlt',
-        due: 'fällig',
       },
       privacy: {
         chrome: 'Einstellungen · Sicherheit',
@@ -2128,11 +2120,6 @@ export const de: SiteContent = {
             body: 'Steuere den gemeinsamen Topf — Bounties, Grants und was die Community als Nächstes finanziert.',
           },
           {
-            icon: 'coins',
-            title: 'Dividenden',
-            body: 'Wenn die DAO ausschüttet, bekommen Halter ihren Anteil. Skin in the Game, on-chain ausgezahlt.',
-          },
-          {
             icon: 'sparkles',
             title: 'Credits kaufen',
             body: 'Gib NXW für KI-Treibstoff aus — dieselben Credits, mit denen du Widgets generierst und verfeinerst.',
@@ -2158,11 +2145,6 @@ export const de: SiteContent = {
           icon: 'vault',
           title: 'Treasury',
           body: 'Eine gemeinsame Treasury finanziert Bounties und Grants, über die die Community abstimmt.',
-        },
-        {
-          icon: 'coins',
-          title: 'Dividenden',
-          body: 'Halter bekommen einen Anteil, wenn die DAO on-chain ausschüttet.',
         },
         {
           icon: 'sparkles',

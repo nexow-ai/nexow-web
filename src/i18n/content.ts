@@ -49,7 +49,6 @@ export interface HomeArtCopy {
     conditionTrue: string;
     caption: string;
   };
-  dao: { ledger: string; chain: string; weekAgo: string; thisWeek: string; paid: string; due: string };
   privacy: {
     chrome: string;
     scoped: string;

@@ -944,14 +944,14 @@ export const ko: SiteContent = {
       },
       dao: {
         step: '06',
-        eyebrow: '소유하기',
-        title: 'Solana 위의 DAO, 그리고 매주 배당하는 토큰',
-        body: 'NXW는 Nexow를 뒷받침하는 Solana 토큰입니다. 보유하면 플랫폼의 일부를 소유하게 됩니다. 로드맵에 투표하고, 트레저리를 운영하며, DAO는 매주 보유량에 비례해 보유자에게 몫을 온체인으로 지급합니다. DAO는 NXW 민팅과 함께 열립니다.',
+        eyebrow: '함께 운영하기',
+        title: 'Solana 위의 DAO, 그리고 유틸리티 토큰',
+        body: 'NXW는 Nexow를 움직이는 유틸리티 토큰입니다. 로드맵에 투표하고, 트레저리를 운영하고, 플랫폼의 AI 크레딧과 서비스 비용을 지불하는 데 씁니다. Nexow의 지분이 아니며 배당도 없습니다. DAO는 NXW 민팅과 함께 열립니다.',
         beats: [
           { label: '보유', detail: 'Solana 위의 NXW — 최대 발행량 2천만 개, 전송 가능, 내가 통제하는 지갑에' },
           { label: '투표', detail: '기능, 커넥터, 규칙을 제안하고 공개 투표로 결정합니다' },
           { label: '펀딩', detail: '바운티, 그랜트, 그리고 다음 투표가 정하는 모든 것을 위한 공동 트레저리' },
-          { label: '수익', detail: '주간 배당: 모든 보유자가 매주 온체인으로 자기 몫을 받습니다' },
+          { label: '사용', detail: 'Nexow의 AI 크레딧, 상품과 서비스에 NXW를 씁니다' },
         ],
       },
       useCases: {
@@ -990,14 +990,6 @@ export const ko: SiteContent = {
         signal: '신호',
         conditionTrue: '조건 충족',
         caption: '하나의 신호, 네 곳의 목적지, 동시에',
-      },
-      dao: {
-        ledger: '배당',
-        chain: 'solana · 매주 · 온체인',
-        weekAgo: '{n}주 전',
-        thisWeek: '이번 주',
-        paid: '지급됨',
-        due: '지급 예정',
       },
       privacy: {
         chrome: '설정 · 워크스페이스 보안',
@@ -2165,11 +2157,6 @@ export const ko: SiteContent = {
             body: '공동 자금을 운용하세요 — 바운티, 그랜트, 그리고 커뮤니티가 다음에 지원할 것들.',
           },
           {
-            icon: 'coins',
-            title: '배당',
-            body: 'DAO가 분배할 때 보유자는 몫을 받습니다. 직접 참여한 만큼, 온체인으로 지급됩니다.',
-          },
-          {
             icon: 'sparkles',
             title: '크레딧 구매',
             body: 'NXW를 AI 연료로 쓰세요 — 위젯을 생성하고 다듬는 데 쓰는 바로 그 크레딧입니다.',
@@ -2195,11 +2182,6 @@ export const ko: SiteContent = {
           icon: 'vault',
           title: '트레저리',
           body: '공동 트레저리가 커뮤니티 투표로 정한 바운티와 그랜트에 자금을 댑니다.',
-        },
-        {
-          icon: 'coins',
-          title: '배당',
-          body: 'DAO가 온체인으로 분배할 때 보유자는 몫을 받습니다.',
         },
         {
           icon: 'sparkles',
