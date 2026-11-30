@@ -20,6 +20,35 @@ export interface Step {
   body: string;
 }
 
+/** One step of a feature's interactive explanation. */
+export interface FeatureStep {
+  title: string;
+  body: string;
+  /** Hotspot on the card's media, in % of its width and height. */
+  at: [number, number];
+  /** Seconds into the `features-<id>` clip, once it is recorded. */
+  t?: number;
+}
+
+export interface FeatureItem {
+  /** Stable id: names the `public/video/features-<id>` clip and the card's anchor. */
+  id: string;
+  icon: string;
+  title: string;
+  body: string;
+  /** Screenshot in `src/assets/<dir>/<name>.*` shown until the clip exists, e.g. `dashboards/live-planet`. */
+  still?: string;
+  isNew?: boolean;
+  steps: FeatureStep[];
+}
+
+export interface FeaturesCopy {
+  meta: { title: string; description: string };
+  hero: { badge: string; title: string; subtitle: string; hint: string };
+  labels: { prev: string; next: string; tryIt: string; new: string; chapters: string; steps: string };
+  chapters: { id: string; title: string; body: string; items: FeatureItem[] }[];
+}
+
 /**
  * The product home page (/). English-only for now: other locales fall back to
  * it through `useContent`, the same way `surfacePages` does.
@@ -541,11 +570,8 @@ export interface SiteContent {
     };
   };
   landing?: LandingCopy;
-  features: {
-    meta: { title: string; description: string };
-    hero: { badge: string; title: string; subtitle: string };
-    groups: { title: string; body: string; items: Feature[] }[];
-  };
+  /** The 3D feature tour (/features). English-first: other locales fall back through `useContent`. */
+  features?: FeaturesCopy;
   /**
    * Dedicated Community marketing page (/community).
    */
@@ -703,8 +729,6 @@ export interface SiteContent {
     ctaBody: string;
     cta: string;
   };
-  /** Heading above the cross-links to the three surface pages. */
-  surfacesStrip?: { eyebrow: string; title: string; subtitle: string; cta: string };
   /** Per-surface product tours (web app, desktop app, mobile app). Each chapter pairs copy with a real recording. */
   surfacePages?: Record<'web' | 'desktop' | 'mobile', SurfacePageContent>;
   securityPage?: {

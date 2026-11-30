@@ -26,24 +26,40 @@ const sizeOf = (files: string[]) => files.reduce((sum, f) => sum + fs.statSync(f
 const kb = (bytes: number) => Math.round((bytes / 1024) * 10) / 10;
 
 const assets = built ? walk(path.join(DIST, '_astro')) : [];
-const scripts = assets.filter((f) => f.endsWith('.js'));
+/* The features tour's 3D layer (src/lib/featureTour.ts, with three.js) is
+   imported lazily by /features alone, so it has its own budget below. */
+const isTour = (f: string) => /^featureTour\.[\w-]+\.js$/.test(path.basename(f));
+const tour = assets.filter(isTour);
+const scripts = assets.filter((f) => f.endsWith('.js') && !isTour(f));
 const styles = assets.filter((f) => f.endsWith('.css'));
 const fonts = assets.filter((f) => /\.(woff2?|ttf|otf)$/.test(f));
 
 describe.skipIf(!built)('shipped payload', () => {
   it('ships a small amount of JavaScript — there is no framework runtime here', () => {
     /* 150 → 80: the full-page world field (~50 KB), its dashboard-atlas
-       rasteriser and the hero object that briefly replaced them are gone;
-       there is no WebGL left. ~69 KB today. */
+       rasteriser and the hero object that briefly replaced them are gone.
+       ~69 KB today. The features tour's lazy WebGL chunk is budgeted apart. */
     expect(kb(sizeOf(scripts)), `total JS is ${kb(sizeOf(scripts))} KB`).toBeLessThan(80);
   });
 
   it('keeps every individual script small enough to parse cheaply', () => {
     /* 70 → 20: the world field's chunk (~67 KB at the end) was the only
-       big one; with no WebGL left the biggest script is ~12 KB. */
+       big one; outside the lazy features tour the biggest script is ~12 KB. */
     for (const file of scripts) {
       expect(kb(fs.statSync(file).size), path.basename(file)).toBeLessThan(20);
     }
+  });
+
+  it('loads three.js lazily, for the features tour only', () => {
+    /* One chunk: three.js plus the helix. Only the /features page script
+       imports it, dynamically, so no document may reference it up front. */
+    expect(tour, 'the features tour chunk was not emitted').toHaveLength(1);
+    expect(kb(sizeOf(tour)), `the tour chunk is ${kb(sizeOf(tour))} KB`).toBeLessThan(700);
+    const name = path.basename(tour[0]);
+    const eager = walk(DIST)
+      .filter((f) => f.endsWith('.html') && fs.readFileSync(f, 'utf8').includes(name))
+      .map((f) => path.relative(DIST, f));
+    expect(eager, 'pages that load the tour chunk eagerly').toEqual([]);
   });
 
   it('ships one bounded stylesheet bundle', () => {

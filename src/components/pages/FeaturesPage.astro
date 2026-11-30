@@ -1,235 +1,612 @@
 ---
+/**
+ * The feature tour. Every feature is server-rendered as a card (copy, steps and a real recording or
+ * still), grouped into chapters. Where WebGL and motion are allowed, `src/lib/featureTour.ts` lazy
+ * loads and turns the page into a full-screen 3D helix of those cards, driven by scroll, drag, the
+ * chapter chips and ←/→. Otherwise it stays a plain list. Each chapter wears its own accent theme
+ * (`[data-accent]` in global.css).
+ */
+import type { ImageMetadata } from 'astro';
+import type { PageAccent } from '../../i18n/accent';
 import { type Lang } from '../../i18n/config';
 import { useContent } from '../../i18n/content';
-import { localizePath } from '../../i18n/utils';
+import { en } from '../../i18n/locales/en';
 import { getPageBadgeIcon } from '../../i18n/page-badge-icons';
-import { featureGroupAppHref, featureItemAppHref } from '../../lib/appDeepLinks';
+import { featureItemAppHref } from '../../lib/appDeepLinks';
 import Layout from '../../layouts/Layout.astro';
-import Button from '../Button.astro';
-import FeatureGlyph from '../FeatureGlyph.astro';
-import Icon from '../Icon.astro';
-import PlaygroundMock from '../PlaygroundMock.astro';
-import CanvasMock from '../CanvasMock.astro';
-import ConnectMock from '../ConnectMock.astro';
-import BotFlowMock from '../BotFlowMock.astro';
-import CommunityMock from '../CommunityMock.astro';
-import PrivacyMock from '../PrivacyMock.astro';
-import CtaBand from '../sections/CtaBand.astro';
-import SurfacesStrip from '../sections/SurfacesStrip.astro';
 import AppVideo from '../AppVideo.astro';
-import { existsSync } from 'node:fs';
+import Icon from '../Icon.astro';
+import CtaBand from '../sections/CtaBand.astro';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
-const t = useContent(lang).features;
-const home = useContent(lang).home.hero;
-const explore = useContent(lang).connectorsPage.exploreCta;
+const c = useContent(lang);
+const t = c.features ?? en.features!;
 const badgeIcon = getPageBadgeIcon('/features');
-/** A real recording replaces the decorative mock once `features-<group>` is encoded. */
-const recorded = (id: string) => existsSync(`public/video/features-${id}.mp4`);
 
-/** Stable ids across locales (group order matches `en`). */
-const GROUP_IDS = ['widgets', 'workspace', 'connectors', 'automate', 'network', 'account'] as const;
+/** `dashboards/live-planet` → its image, for every still under src/assets/{dashboards,widgets,mobile}. */
+const stills = Object.fromEntries(
+  Object.entries(
+    import.meta.glob<{ default: ImageMetadata }>('../../assets/{dashboards,widgets,mobile}/*.{png,jpg,jpeg}', {
+      eager: true,
+    }),
+  ).map(([path, m]) => [path.split('/').slice(-2).join('/').replace(/\.\w+$/, ''), m.default]),
+);
 
-const sections = [
-  { id: 'hero', label: t.hero.badge },
-  { id: 'surfaces', label: useContent(lang).surfacesStrip?.eyebrow ?? 'Apps' },
-  ...t.groups.map((group, i) => ({
-    id: GROUP_IDS[i] ?? `group-${i + 1}`,
-    label: group.title,
-  })),
-  { id: 'cta', label: home.ctaPrimary },
-];
+/** One theme per chapter, in order. */
+const THEMES: PageAccent[] = ['brand', 'sky', 'violet', 'amber', 'rose', 'gold'];
+
+let total = 0;
+const chapters = t.chapters.map((ch, i) => {
+  const start = total;
+  total += ch.items.length;
+  return { ...ch, theme: THEMES[i % THEMES.length], start };
+});
+const pad = (n: number) => String(n).padStart(2, '0');
+
+const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { id: 'cta', label: c.home.hero.ctaPrimary }];
 ---
 
 <Layout lang={lang} route="/features" title={t.meta.title} description={t.meta.description} sections={sections}>
-  <!-- Hero -->
-  <section id="hero" class="relative scroll-mt-20 overflow-hidden pt-32 pb-16 sm:pt-40">
-    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      <div class="aurora-mesh absolute inset-[-12%]"></div>
-      <div
-        class="aurora-a absolute -top-20 left-[8%] size-[480px] rounded-full opacity-50 blur-3xl dark:opacity-40"
-        style="background:radial-gradient(circle, var(--aurora-1), transparent 65%)"
-      >
+  <section
+    id="tour"
+    class="feature-tour relative"
+    data-feature-tour
+    data-accent={chapters[0]?.theme}
+    style={`--n:${total}`}
+    aria-labelledby="tour-title"
+  >
+    <div class="tour-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <canvas class="tour-canvas" data-tour-canvas aria-hidden="true"></canvas>
+      <span class="tour-hotspot" data-tour-hotspot aria-hidden="true"></span>
+
+      <div class="tour-head container-page">
+        <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-900/10 bg-white/80 px-3 py-1 font-mono text-xs font-medium uppercase tracking-wider text-ink-700 backdrop-blur dark:border-white/10 dark:bg-white/[0.04] dark:text-ink-300">
+          {badgeIcon && <Icon name={badgeIcon} class="size-3.5 shrink-0" />}
+          {t.hero.badge}
+        </span>
+        <h1
+          id="tour-title"
+          data-text-appear
+          data-text-appear-delay="0.12"
+          class="tour-title mt-5 max-w-3xl font-display font-semibold leading-[1.05] tracking-tight text-ink-950 dark:text-white"
+        >
+          {t.hero.title}
+        </h1>
+        <p class="tour-sub mt-4 max-w-2xl text-lg leading-relaxed text-ink-600 dark:text-ink-300">{t.hero.subtitle}</p>
+        <nav class="tour-chips mt-6" aria-label={t.labels.chapters}>
+          {
+            chapters.map((ch) => (
+              <a href={`#${ch.id}`} class="tour-chip" data-tour-chip data-index={ch.start} data-chapter={ch.id} data-accent={ch.theme}>
+                <span class="tour-chip__dot" aria-hidden="true" />
+                {ch.title}
+              </a>
+            ))
+          }
+        </nav>
+        <p class="tour-hint tour-3d-only mt-3 font-mono text-xs text-ink-500 dark:text-ink-400">{t.hero.hint}</p>
       </div>
-      <div
-        class="aurora-b absolute -top-16 right-[6%] size-[520px] rounded-full opacity-45 blur-3xl dark:opacity-35"
-        style="background:radial-gradient(circle, var(--aurora-2), transparent 65%)"
-      >
+
+      <div class="tour-arrows tour-3d-only">
+        <button type="button" class="tour-arrow" data-tour-prev aria-label={t.labels.prev}>
+          <Icon name="arrow" class="size-5 rotate-180 rtl:rotate-0" />
+        </button>
+        <button type="button" class="tour-arrow" data-tour-next aria-label={t.labels.next}>
+          <Icon name="arrow" class="size-5 rtl:rotate-180" />
+        </button>
       </div>
-      <div
-        class="aurora-c absolute left-1/2 top-[20%] size-[420px] -translate-x-1/2 rounded-full opacity-40 blur-3xl dark:opacity-30"
-        style="background:radial-gradient(circle, var(--aurora-3), transparent 65%)"
-      >
-      </div>
-      <div
-        class="absolute inset-0 opacity-30 [mask-image:radial-gradient(70%_55%_at_50%_10%,black,transparent)]"
-        style="background-image:linear-gradient(to right, color-mix(in oklab, var(--color-brand-300) 12%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in oklab, var(--color-brand-300) 12%, transparent) 1px, transparent 1px); background-size:56px 56px"
-      >
-      </div>
-      <!-- Hero SVG constellation -->
-      <svg class="features-hero-svg absolute left-1/2 top-24 h-[min(55vw,360px)] w-[min(90%,640px)] -translate-x-1/2 opacity-40" viewBox="0 0 640 280" fill="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="fhero-g" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="var(--color-brand-400)" stop-opacity="0.6"></stop>
-            <stop offset="50%" stop-color="var(--color-sky-400)" stop-opacity="0.45"></stop>
-            <stop offset="100%" stop-color="var(--color-accent-400)" stop-opacity="0.35"></stop>
-          </linearGradient>
-        </defs>
-        <path class="fhero-wire" pathLength="1" d="M60 90 C 160 40 260 50 320 120" stroke="url(#fhero-g)" stroke-width="1.2"></path>
-        <path class="fhero-wire fhero-wire--2" pathLength="1" d="M580 80 C 480 30 380 50 320 110" stroke="url(#fhero-g)" stroke-width="1.2"></path>
-        <path class="fhero-wire fhero-wire--3" pathLength="1" d="M100 220 C 200 180 260 150 320 130" stroke="url(#fhero-g)" stroke-width="1.1"></path>
-        <circle r="3" fill="var(--color-brand-500)">
-          <animateMotion dur="5.5s" repeatCount="indefinite" path="M60 90 C 160 40 260 50 320 120"></animateMotion>
-        </circle>
-        <circle r="2.4" fill="var(--color-accent-500)" opacity="0.9">
-          <animateMotion dur="6.5s" begin="0.9s" repeatCount="indefinite" path="M580 80 C 480 30 380 50 320 110"></animateMotion>
-        </circle>
-        <circle cx="320" cy="120" r="6" fill="var(--color-brand-400)" opacity="0.55" class="fhero-core"></circle>
-      </svg>
     </div>
 
-    <div class="container-page relative text-center">
-      <span class="inline-flex items-center gap-1.5 rounded-full border border-ink-900/10 bg-white px-3 py-1 font-mono text-xs font-medium uppercase tracking-wider text-ink-700 dark:border-white/10 dark:bg-white/[0.04] dark:text-ink-300">
-        {badgeIcon && <Icon name={badgeIcon} class="size-3.5 shrink-0" />}
-        {t.hero.badge}
-      </span>
-      <h1
-        data-text-appear
-        data-text-appear-delay="0.12"
-        class="mx-auto mt-6 max-w-4xl text-center font-display text-4xl font-semibold leading-[1.05] tracking-tight text-ink-950 sm:text-5xl md:text-6xl dark:text-white"
-      >
-        {t.hero.title}
-      </h1>
-      <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink-600 dark:text-ink-300">{t.hero.subtitle}</p>
-      <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
-        <Button href={featureGroupAppHref(0)} size="lg" variant="gradient" external iconRight="rocket">{home.ctaPrimary}</Button>
-        <Button href={localizePath('/connectors', lang)} variant="secondary" size="lg" icon="plug">{explore}</Button>
-      </div>
-    </div>
-    <div class="hairline-gold absolute inset-x-0 bottom-0"></div>
-  </section>
-
-  <SurfacesStrip lang={lang} />
-
-  <!-- Feature pillars (zig-zag, each paired with an animated visual) -->
-  <div>
-    {
-      t.groups.map((group, i) => {
-        const reverse = i % 2 === 1;
-        const openHref = featureGroupAppHref(i);
-        return (
-          <section
-            id={GROUP_IDS[i] ?? `group-${i + 1}`}
-            class:list={['relative scroll-mt-20 overflow-hidden py-16 sm:py-24', i > 0 && 'border-t border-brand-100/80 dark:border-white/8']}
-          >
-            <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-              <div
-                class:list={[
-                  'animate-glow absolute top-1/2 size-[460px] -translate-y-1/2 blur-2xl glow-brand',
-                  reverse ? '-left-40' : '-right-40',
-                ]}
-              />
-            </div>
-            <div class="container-page relative">
-              <div class="grid items-start gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
-                <!-- Copy -->
-                <div class:list={['reveal min-w-0', reverse && 'lg:order-2']}>
-                  <span class="eyebrow inline-flex items-center gap-3 text-brand-600">
-                    <span class="font-mono text-2xl font-bold text-ink-950 dark:text-white">{String(i + 1).padStart(2, '0')}</span>
-                    {group.title}
-                  </span>
-                  <h2 class="mt-4 font-display text-3xl font-semibold tracking-tight text-ink-950 sm:text-4xl md:text-[2.5rem] md:leading-[1.1] dark:text-white">
-                    {group.body}
-                  </h2>
-                  <ul class="mt-8 space-y-5">
-                    {group.items.map((f) => (
-                      <li>
+    <div class="tour-list">
+      {
+        chapters.map((ch) => (
+          <section id={ch.id} class="tour-chapter" data-accent={ch.theme} aria-labelledby={`${ch.id}-title`}>
+            <header class="tour-chapter__head container-page">
+              <h2 id={`${ch.id}-title`} class="font-display text-3xl font-semibold tracking-tight text-ink-950 sm:text-4xl dark:text-white">
+                <span class="mr-3 font-mono text-brand-600 dark:text-brand-400">{pad(chapters.indexOf(ch) + 1)}</span>
+                {ch.title}
+              </h2>
+              <p class="mt-3 max-w-2xl text-lg text-ink-600 dark:text-ink-300">{ch.body}</p>
+            </header>
+            <ol class="tour-items container-page">
+              {ch.items.map((f, j) => {
+                const still = f.still ? stills[f.still] : undefined;
+                const phone = f.still?.startsWith('mobile/') ?? false;
+                return (
+                  <li class="tour-item" data-tour-item data-chapter={ch.id} data-accent={ch.theme}>
+                    <article id={`feature-${f.id}`} class="tour-card" data-active-step="0" aria-labelledby={`feature-${f.id}-title`}>
+                      <div class="tour-copy">
+                        <p class="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wider text-brand-700 dark:text-brand-300">
+                          <Icon name={f.icon} class="size-4" />
+                          <span>{ch.title}</span>
+                          <span class="text-ink-500 dark:text-ink-400">
+                            {pad(ch.start + j + 1)} / {pad(total)}
+                          </span>
+                          {f.isNew && (
+                            <span class="rounded-full bg-brand-600 px-2 py-0.5 text-[0.65rem] font-semibold text-white">{t.labels.new}</span>
+                          )}
+                        </p>
+                        <h3
+                          id={`feature-${f.id}-title`}
+                          class="mt-3 font-display text-2xl font-semibold tracking-tight text-ink-950 dark:text-white"
+                        >
+                          {f.title}
+                        </h3>
+                        <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{f.body}</p>
+                        <p class="mt-4 font-mono text-[0.65rem] uppercase tracking-wider text-ink-500 dark:text-ink-400">{t.labels.steps}</p>
+                        <ol class="mt-1.5 space-y-1">
+                          {f.steps.map((s, k) => (
+                            <li>
+                              <button
+                                type="button"
+                                class="tour-step"
+                                data-step={k}
+                                data-at={s.at.join(',')}
+                                data-t={s.t}
+                                aria-pressed={k === 0 ? 'true' : 'false'}
+                              >
+                                <span class="tour-step__n">{k + 1}</span>
+                                <span class="min-w-0">
+                                  <span class="block text-sm font-semibold text-ink-950 dark:text-white">{s.title}</span>
+                                  <span class="tour-step__body block text-sm text-ink-600 dark:text-ink-300">{s.body}</span>
+                                </span>
+                              </button>
+                            </li>
+                          ))}
+                        </ol>
                         <a
                           href={featureItemAppHref(f.icon)}
                           target="_blank"
                           rel="noopener noreferrer"
-                          class="group flex gap-4 rounded-xl p-1 -m-1 transition-colors hover:bg-brand-50/60 dark:hover:bg-white/[0.04]"
+                          class="mt-4 inline-flex items-center gap-1.5 rounded-full bg-ink-950 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-brand-700 dark:bg-white dark:text-ink-950 dark:hover:bg-brand-200"
                         >
-                          <FeatureGlyph name={f.icon} />
-                          <div class="min-w-0">
-                            <h3 class="font-display text-base font-semibold text-ink-950 transition-colors group-hover:text-brand-800 dark:text-white dark:group-hover:text-brand-300">{f.title}</h3>
-                            <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{f.body}</p>
-                          </div>
+                          {t.labels.tryIt}
+                          <Icon name="external" class="size-3.5" />
                         </a>
-                      </li>
-                    ))}
-                  </ul>
-                  <div class="mt-8">
-                    <Button href={openHref} variant="gradient" external iconRight="rocket">
-                      {home.ctaPrimary}
-                    </Button>
-                  </div>
-                </div>
-
-                <!-- Visual — `min-w-0` so the mock's intrinsic width cannot inflate
-                     the single mobile column and push the copy past the viewport. -->
-                <div class:list={['reveal min-w-0 lg:sticky lg:top-28', reverse && 'lg:order-1']}>
-                  <div class="animate-float rounded-3xl ring-1 ring-brand-200/60 ring-offset-4 ring-offset-white dark:ring-offset-ink-950">
-                    {recorded(GROUP_IDS[i] ?? '') ? (
-                      <AppVideo slug={`features-${GROUP_IDS[i]}`} alt={group.title} frame="browser" title="nexow" />
-                    ) : (
-                      <>
-                        {i === 0 && <PlaygroundMock promptExample={home.promptExample} />}
-                        {i === 1 && <CanvasMock />}
-                        {i === 2 && <ConnectMock lang={lang} />}
-                        {i === 3 && <BotFlowMock />}
-                        {i === 4 && <CommunityMock />}
-                        {i === 5 && <PrivacyMock />}
-                      </>
-                    )}
-                  </div>
-                </div>
-              </div>
-            </div>
+                      </div>
+                      <div class="tour-media">
+                        <AppVideo slug={`features-${f.id}${phone ? '-phone' : ''}`} alt={f.title} still={still} frame={phone ? 'phone' : 'browser'} title="x.nexow.ai">
+                          {still && (
+                            <div slot="overlay" class:list={['tour-pins', phone && 'tour-pins--phone']} aria-hidden="true">
+                              {f.steps.map((s, k) => (
+                                <span class="tour-pin" data-pin={k} style={`left:${s.at[0]}%;top:${s.at[1]}%`}>
+                                  {k + 1}
+                                </span>
+                              ))}
+                            </div>
+                          )}
+                        </AppVideo>
+                      </div>
+                    </article>
+                  </li>
+                );
+              })}
+            </ol>
           </section>
-        );
-      })
-    }
-  </div>
+        ))
+      }
+    </div>
+  </section>
 
   <CtaBand lang={lang} />
 </Layout>
 
 <style>
-  .fhero-wire {
-    fill: none;
-    stroke-dasharray: 1;
-    stroke-dashoffset: 1;
-    animation: fhero-draw 1.6s var(--ease-out-expo, ease) forwards;
+  /* ---------- Shared ---------- */
+  .tour-glow {
+    position: absolute;
+    inset: -10% -10% auto;
+    height: 120svh;
+    pointer-events: none;
+    color: var(--color-brand-500);
+    transition: color 0.8s ease;
+    background:
+      radial-gradient(38% 42% at 66% 52%, color-mix(in oklab, currentColor 26%, transparent), transparent 70%),
+      radial-gradient(30% 30% at 18% 18%, color-mix(in oklab, currentColor 14%, transparent), transparent 70%);
   }
-  .fhero-wire--2 { animation-delay: 0.18s; }
-  .fhero-wire--3 { animation-delay: 0.36s; }
-  .fhero-core {
-    animation: fhero-pulse 3s ease-in-out infinite;
+  .tour-canvas,
+  .tour-hotspot,
+  .tour-3d-only {
+    display: none;
+  }
+  .tour-title {
+    font-size: clamp(2.25rem, 5vw, 4rem);
+  }
+  .tour-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .tour-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-ink-700);
+    background: color-mix(in oklab, white 70%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-ink-900) 12%, transparent);
+    backdrop-filter: blur(8px);
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+  }
+  .tour-chip:hover,
+  .tour-chip[aria-current] {
+    color: var(--color-ink-950);
+    box-shadow: inset 0 0 0 1.5px var(--color-brand-500);
+  }
+  .tour-chip[aria-current] {
+    background: color-mix(in oklab, var(--color-brand-500) 16%, white);
+  }
+  :global(.dark) .tour-chip {
+    color: var(--color-ink-300);
+    background: color-mix(in oklab, var(--color-ink-950) 60%, transparent);
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14);
+  }
+  :global(.dark) .tour-chip:hover,
+  :global(.dark) .tour-chip[aria-current] {
+    color: white;
+    box-shadow: inset 0 0 0 1.5px var(--color-brand-400);
+  }
+  :global(.dark) .tour-chip[aria-current] {
+    background: color-mix(in oklab, var(--color-brand-500) 22%, var(--color-ink-950));
+  }
+  .tour-chip__dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: var(--color-brand-500);
   }
 
-  @keyframes fhero-draw {
-    to { stroke-dashoffset: 0; }
+  .tour-step {
+    display: flex;
+    gap: 0.75rem;
+    width: 100%;
+    text-align: start;
+    border-radius: 0.75rem;
+    padding: 0.45rem 0.6rem;
+    transition: background-color 0.25s;
   }
-  @keyframes fhero-pulse {
-    0%, 100% { opacity: 0.4; transform: scale(1); }
-    50% { opacity: 0.75; transform: scale(1.15); }
+  .tour-step:hover,
+  .tour-step[aria-pressed='true'] {
+    background: color-mix(in oklab, var(--color-brand-500) 12%, transparent);
+  }
+  .tour-step__n {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 0.05rem;
+    border-radius: 9999px;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.75rem;
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-brand-500) 50%, transparent);
+    color: var(--color-brand-700);
+    transition: background-color 0.25s, color 0.25s;
+  }
+  .tour-step[aria-pressed='true'] .tour-step__n {
+    background: var(--color-brand-600);
+    color: white;
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .fhero-wire {
-      animation: none;
-      stroke-dashoffset: 0;
+  /* Numbered spots on the still, one per step (the 3D view draws its own). */
+  .tour-pins {
+    position: absolute;
+    inset: calc(2.25rem + 1px) 0 0;
+    pointer-events: none;
+  }
+  .tour-pins--phone {
+    inset: 0;
+  }
+  .tour-pin {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    translate: -50% -50%;
+    border-radius: 9999px;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.75rem;
+    color: white;
+    background: rgb(11 13 18 / 0.8);
+    box-shadow: 0 0 0 2px rgb(255 255 255 / 0.7);
+    transition: background-color 0.25s, scale 0.25s;
+  }
+  .tour-card[data-active-step='0'] [data-pin='0'],
+  .tour-card[data-active-step='1'] [data-pin='1'],
+  .tour-card[data-active-step='2'] [data-pin='2'] {
+    background: var(--color-brand-600);
+    scale: 1.25;
+  }
+
+  /* ---------- Plain list (no WebGL, reduced motion, no JS) ---------- */
+  .feature-tour:not([data-3d]) {
+    overflow-x: clip;
+  }
+  .feature-tour:not([data-3d]) .tour-stage {
+    position: relative;
+  }
+  .feature-tour:not([data-3d]) .tour-head {
+    position: relative;
+    padding-top: 8rem;
+    padding-bottom: 3rem;
+  }
+  .feature-tour:not([data-3d]) .tour-chapter {
+    position: relative;
+    scroll-margin-top: 5rem;
+    padding-block: 4rem;
+    border-top: 1px solid color-mix(in oklab, var(--color-brand-200) 70%, transparent);
+  }
+  .feature-tour:not([data-3d]) .tour-items {
+    display: grid;
+    gap: 4rem;
+    margin-top: 3rem;
+  }
+  .feature-tour:not([data-3d]) .tour-card {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+  }
+  @media (min-width: 64rem) {
+    .feature-tour:not([data-3d]) .tour-card {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 4rem;
     }
-    .fhero-core {
-      animation: none;
+  }
+
+  /* ---------- Full-screen 3D tour ---------- */
+  .feature-tour[data-3d] {
+    --step: 60svh;
+    /* Clips the fixed copy cards to the tour, so they scroll away with it. */
+    clip-path: inset(0);
+  }
+  :global(html:has([data-feature-tour][data-3d])) {
+    scroll-padding-top: 0;
+    scroll-snap-type: y proximity;
+  }
+  /* A drag scrolls in small steps; snapping would pull each one back. */
+  :global(html:has([data-feature-tour][data-dragging])) {
+    scroll-snap-type: none;
+  }
+  .feature-tour[data-3d] .tour-stage {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    margin-bottom: -100svh;
+    overflow: hidden;
+  }
+  .feature-tour[data-3d] .tour-canvas {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y;
+    cursor: grab;
+  }
+  .feature-tour[data-3d] .tour-canvas:active {
+    cursor: grabbing;
+  }
+  .feature-tour[data-3d] .tour-3d-only {
+    display: revert;
+  }
+  .feature-tour[data-3d] .tour-head {
+    position: relative;
+    z-index: 2;
+    padding-top: 6rem;
+    pointer-events: none;
+  }
+  .feature-tour[data-3d] .tour-head > * {
+    pointer-events: auto;
+  }
+  .feature-tour[data-3d] .tour-title {
+    font-size: clamp(1.75rem, 3.6vw, 3rem);
+  }
+  .feature-tour[data-3d] .tour-sub,
+  .feature-tour[data-3d] .tour-hint {
+    transition: opacity 0.4s;
+  }
+  .feature-tour[data-3d][data-scrolled] .tour-sub,
+  .feature-tour[data-3d][data-scrolled] .tour-hint {
+    opacity: 0;
+  }
+  .feature-tour[data-3d] .tour-hotspot {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 3;
+    width: 2.25rem;
+    height: 2.25rem;
+    margin: -1.125rem 0 0 -1.125rem;
+    border-radius: 9999px;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+    background: var(--color-brand-600);
+    box-shadow:
+      0 0 0 3px rgb(255 255 255 / 0.85),
+      0 0 0 10px color-mix(in oklab, var(--color-brand-500) 35%, transparent);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+  .feature-tour[data-3d] .tour-hotspot[data-on] {
+    opacity: 1;
+    animation: tour-pulse 1.8s ease-in-out infinite;
+  }
+  .feature-tour[data-3d] .tour-arrows {
+    display: flex;
+    gap: 0.5rem;
+    position: absolute;
+    z-index: 2;
+    right: max(1rem, calc((100vw - 80rem) / 2 + 2rem));
+    bottom: 6rem;
+  }
+  .tour-arrow {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    color: var(--color-ink-900);
+    background: color-mix(in oklab, white 80%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-ink-900) 12%, transparent);
+    backdrop-filter: blur(8px);
+    transition: opacity 0.2s, box-shadow 0.2s;
+  }
+  .tour-arrow:hover {
+    box-shadow: inset 0 0 0 1.5px var(--color-brand-500);
+  }
+  .tour-arrow:disabled {
+    opacity: 0.35;
+  }
+  :global(.dark) .tour-arrow {
+    color: white;
+    background: color-mix(in oklab, var(--color-ink-950) 70%, transparent);
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14);
+  }
+
+  /* The chapters become the scroll track: one `--step` of scroll per card. */
+  .feature-tour[data-3d] .tour-list {
+    padding-bottom: calc(100svh - var(--step));
+  }
+  .feature-tour[data-3d] .tour-chapter {
+    position: relative;
+  }
+  .feature-tour[data-3d] .tour-chapter__head {
+    position: absolute;
+    top: 0;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .feature-tour[data-3d] .tour-chapter__head h2 {
+    scroll-margin-top: 0;
+  }
+  .feature-tour[data-3d] .tour-items {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  .feature-tour[data-3d] .tour-item {
+    height: var(--step);
+    scroll-snap-align: start;
+  }
+  .feature-tour[data-3d] .tour-media {
+    display: none;
+  }
+  .feature-tour[data-3d] .tour-card {
+    position: fixed;
+    z-index: 10;
+    left: max(1rem, calc((100vw - 80rem) / 2 + 2rem));
+    bottom: 6rem;
+    width: min(26rem, calc(100vw - 2rem));
+    max-height: calc(100svh - 20rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1.25rem;
+    border-radius: 1.25rem;
+    background: color-mix(in oklab, white 82%, transparent);
+    box-shadow:
+      inset 0 0 0 1px color-mix(in oklab, var(--color-brand-500) 30%, transparent),
+      0 24px 60px -20px rgb(11 13 18 / 0.35);
+    backdrop-filter: blur(16px);
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 12px;
+    transition:
+      opacity 0.4s ease,
+      translate 0.4s ease,
+      visibility 0s 0.4s;
+  }
+  :global(.dark) .feature-tour[data-3d] .tour-card {
+    background: color-mix(in oklab, var(--color-ink-950) 74%, transparent);
+  }
+  .feature-tour[data-3d] [data-active] > .tour-card {
+    opacity: 1;
+    visibility: visible;
+    translate: 0 0;
+    transition-delay: 0s;
+  }
+  /* Only the step in focus spells itself out; the rest stay one line. */
+  .feature-tour[data-3d] .tour-step[aria-pressed='false'] .tour-step__body {
+    display: none;
+  }
+
+  @media (max-width: 47.99rem) {
+    .feature-tour[data-3d] .tour-sub {
+      display: none;
     }
-    .features-hero-svg circle[r="3"],
-    .features-hero-svg circle[r="2.4"] {
+    .feature-tour[data-3d] .tour-hint {
+      display: none;
+    }
+    .feature-tour[data-3d] .tour-chips {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .feature-tour[data-3d] .tour-card {
+      left: 1rem;
+      right: 1rem;
+      width: auto;
+      bottom: 5.5rem;
+      max-height: 44svh;
+      padding: 1rem;
+    }
+    .feature-tour[data-3d] .tour-arrows {
       display: none;
     }
   }
+
+  @keyframes tour-pulse {
+    50% {
+      box-shadow:
+        0 0 0 3px rgb(255 255 255 / 0.85),
+        0 0 0 16px color-mix(in oklab, var(--color-brand-500) 10%, transparent);
+    }
+  }
 </style>
+
+<script>
+  let dispose: (() => void) | undefined;
+
+  document.addEventListener('astro:page-load', async () => {
+    const root = document.querySelector<HTMLElement>('[data-feature-tour]');
+    if (!root || root.dataset.ready) return;
+    root.dataset.ready = '1';
+
+    // A step marks its spot on the card, with or without the 3D view.
+    root.addEventListener('click', (e) => {
+      const btn = (e.target as Element).closest<HTMLElement>('button[data-step]');
+      const card = btn?.closest<HTMLElement>('.tour-card');
+      if (!btn || !card) return;
+      card.dataset.activeStep = btn.dataset.step;
+      card.querySelectorAll('button[data-step]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    });
+
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    try {
+      const { mountTour } = await import('../../lib/featureTour');
+      if (root.isConnected) dispose = mountTour(root);
+    } catch {
+      // No WebGL (or the chunk failed): the plain list stays.
+    }
+  });
+
+  document.addEventListener('astro:before-swap', () => {
+    dispose?.();
+    dispose = undefined;
+  });
+</script>

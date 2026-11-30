@@ -181,20 +181,26 @@ export function featureItemAppHref(icon: string): string {
     case 'wand':
     case 'library':
     case 'history':
+    case 'check':
       return panelAppUrl('library');
     case 'plug':
     case 'globe':
     case 'signal':
     case 'database':
+    case 'wallet':
       return panelAppUrl('connectors');
     case 'bot':
       return panelAppUrl('bots');
     case 'cpu':
       return panelAppUrl('agents');
     case 'chat':
+    case 'activity':
       return panelAppUrl('copilot');
     case 'users':
+    case 'search':
       return communityAppUrl({ tab: 'discover' });
+    case 'vote':
+      return communityAppUrl({ tab: 'dao' });
     case 'mail':
       return communityAppUrl({ tab: 'messages' });
     case 'store':
@@ -216,29 +222,6 @@ export function featureItemAppHref(icon: string): string {
     case 'link':
     case 'grid':
     case 'bolt':
-    default:
-      return SITE.appUrl;
-  }
-}
-
-/**
- * Map a Features page pillar (stable group index) to an app deep link.
- * Index matches `features.groups` in locale files.
- */
-export function featureGroupAppHref(groupIndex: number): string {
-  switch (groupIndex) {
-    case 0: // Widgets
-      return panelAppUrl('library');
-    case 1: // Workspace (canvas / toolbar / dock)
-      return SITE.appUrl;
-    case 2: // Connectors
-      return panelAppUrl('connectors');
-    case 3: // Automate
-      return panelAppUrl('bots');
-    case 4: // Network
-      return communityAppUrl({ tab: 'discover' });
-    case 5: // Account & appearance
-      return panelAppUrl('account');
     default:
       return SITE.appUrl;
   }

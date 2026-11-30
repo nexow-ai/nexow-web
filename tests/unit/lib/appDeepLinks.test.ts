@@ -7,7 +7,6 @@ import {
   communityHeroChipHref,
   communityResearchItemHref,
   communitySocialItemHref,
-  featureGroupAppHref,
   featureItemAppHref,
   panelAppUrl,
   promptAppUrl,
@@ -234,6 +233,11 @@ describe('featureItemAppHref', () => {
     ['globe', panelAppUrl('connectors')],
     ['signal', panelAppUrl('connectors')],
     ['database', panelAppUrl('connectors')],
+    ['check', panelAppUrl('library')],
+    ['wallet', panelAppUrl('connectors')],
+    ['activity', panelAppUrl('copilot')],
+    ['search', communityAppUrl({ tab: 'discover' })],
+    ['vote', communityAppUrl({ tab: 'dao' })],
     ['bot', panelAppUrl('bots')],
     ['cpu', panelAppUrl('agents')],
     ['chat', panelAppUrl('copilot')],
@@ -268,21 +272,5 @@ describe('featureItemAppHref', () => {
       const href = featureItemAppHref(icon);
       expect(href.startsWith(APP), icon).toBe(true);
     }
-  });
-});
-
-describe('featureGroupAppHref', () => {
-  it('maps the six Features pillars by index', () => {
-    expect(featureGroupAppHref(0)).toBe(panelAppUrl('library'));
-    expect(featureGroupAppHref(1)).toBe(APP);
-    expect(featureGroupAppHref(2)).toBe(panelAppUrl('connectors'));
-    expect(featureGroupAppHref(3)).toBe(panelAppUrl('bots'));
-    expect(featureGroupAppHref(4)).toBe(communityAppUrl({ tab: 'discover' }));
-    expect(featureGroupAppHref(5)).toBe(panelAppUrl('account'));
-  });
-
-  it('falls back to the app root outside the known range', () => {
-    expect(featureGroupAppHref(6)).toBe(APP);
-    expect(featureGroupAppHref(-1)).toBe(APP);
   });
 });
