@@ -2,6 +2,19 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.7.1-dev.5](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.4...v1.7.1-dev.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **home:** hide media slots that have no clip or still yet ([aebc9b6](https://github.com/nexow-ai/nexow-web/commit/aebc9b6567a5ea1940d29e9415497111b35bbe4c))
+
+
+### Features
+
+* **features:** record the codegen and verified-builds cards ([2255d68](https://github.com/nexow-ai/nexow-web/commit/2255d6897149cfd1e2357314070e3d926d3fc30b))
+* **features:** turn the 3D tour into a cinematic coverflow ([3ca6524](https://github.com/nexow-ai/nexow-web/commit/3ca652440d1992fa1cbeb1007fa9b66b30d6603b))
+
 ## [1.7.1-dev.4](https://github.com/nexow-ai/nexow-web/compare/v1.7.1-dev.3...v1.7.1-dev.4) (2026-11-30)
 
 
