@@ -72,7 +72,7 @@ for (const shot of SHOTS.filter(
   await page.waitForTimeout(1500);
   for (const step of shot.steps) await run(step, page);
   if (shot.still) {
-    await page.screenshot({ path: `src/assets/app/${shot.slug}.png` });
+    await page.screenshot({ path: `src/assets/dashboards/${shot.slug}.png` });
     await ctx.close();
     continue;
   }

@@ -7,7 +7,7 @@
  *   seconds  loop length to capture; clips are trimmed to 6–15 s by encode-videos.mjs
  *
  * Web and desktop footage comes from the web app, so desktop clips reuse web steps in a native
- * window frame. `still: true` takes one 1600×868 PNG into src/assets/app/<slug>.png instead of a
+ * window frame. `still: true` takes one 1600×868 PNG into src/assets/dashboards/<slug>.png instead of a
  * clip (the home page's canvas tabs pick those up by name). Mobile clips are driven by Flutter integration tests (see record-mobile.sh).
  */
 export const SHOTS = [
@@ -32,7 +32,6 @@ export const SHOTS = [
   { slug: 'home-cloud', surface: 'web', route: '/', seconds: 12, steps: ['insert:pc', 'wait:stream'] },
   { slug: 'home-web', surface: 'web', route: '/community', seconds: 10, steps: ['scroll:feed', 'scroll:feed'] },
   { slug: 'home-desktop', surface: 'web', route: '/marketplace', seconds: 10, steps: ['scroll:store'] },
-  { slug: 'trading-desk', surface: 'web', route: '/', still: true, steps: ['wait:6'] },
   { slug: 'whiteboard', surface: 'web', route: '/', still: true, steps: ['open:whiteboard'] },
   {
     slug: 'web-hero',
