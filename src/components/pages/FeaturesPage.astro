@@ -546,6 +546,8 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
 
   .feature-tour[data-3d] .tour-stage {
     position: sticky;
+    /* Above the scroll track (`.tour-chapter` is positioned and comes later), so its controls get clicks. */
+    z-index: 1;
     top: 0;
     height: 100svh;
     margin-bottom: -100svh;
