@@ -3,8 +3,8 @@
  * Real canvas screens behind tabs. A tab shows only when `src/assets/dashboards/<id>.*` exists,
  * so a capture lands on the page by dropping the file in; once `public/video/canvas-<id>` is
  * encoded, the tab plays that clip instead (only the active tab's clip loads and plays). Panels
- * share one grid cell and cross-fade, so switching never shifts the layout. Auto-advances while on screen until the
- * reader picks a tab; never under reduced motion.
+ * share one grid cell and cross-fade, so switching never shifts the layout. Auto-advances every 3 s while on screen,
+ * with a thin bar filling under the window chrome, until the reader picks a tab; never under reduced motion.
  */
 import type { ImageMetadata } from 'astro';
 import AppVideo from '../AppVideo.astro';
@@ -42,11 +42,12 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
   </div>
 
   <div class="overflow-hidden rounded-2xl border border-ink-900/10 bg-white shadow-2xl shadow-ink-950/10 dark:border-white/10 dark:bg-ink-900 dark:shadow-black/50">
-    <div class="flex items-center gap-2 border-b border-ink-900/8 px-4 py-2.5 dark:border-white/8" aria-hidden="true">
+    <div class="relative flex items-center gap-2 border-b border-ink-900/8 px-4 py-2.5 dark:border-white/8" aria-hidden="true">
       <span class="size-2.5 rounded-full bg-rose-500/80"></span>
       <span class="size-2.5 rounded-full bg-amber-400/80"></span>
       <span class="size-2.5 rounded-full bg-emerald-400/80"></span>
       <span class="ml-3 font-mono text-xs text-ink-500 dark:text-ink-400">x.nexow.ai</span>
+      <span class="absolute inset-x-0 -bottom-px h-0.5 origin-left bg-brand-500 rtl:origin-right" style="transform:scaleX(0)" data-canvas-progress></span>
     </div>
     <div class="grid bg-[#0b0d12]">
       {
@@ -100,8 +101,10 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
       const n = tabs.length;
       if (n < 2) return;
       let at = 0;
-      let timer = 0;
+      let run: Animation | undefined;
+      let onScreen = false;
       let picked = false;
+      const bar = root.querySelector<HTMLElement>('[data-canvas-progress]')!;
       const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
       const show = (i: number, focus = false) => {
         at = (i + n) % n;
@@ -124,7 +127,13 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
       };
       const stop = () => {
         picked = true;
-        window.clearInterval(timer);
+        run?.cancel();
+      };
+      // The bar's fill is the timer: when it completes the next tab shows and it starts over.
+      const tick = () => {
+        run = bar.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: 3000 });
+        if (!onScreen) run.pause();
+        run.finished.then(() => (show(at + 1), tick()), () => {});
       };
       tabs.forEach((t, i) => t.addEventListener('click', () => (stop(), show(i))));
       root.querySelector('[role="tablist"]')!.addEventListener('keydown', (e) => {
@@ -134,8 +143,11 @@ const tabs = Astro.props.tabs.filter((t) => still(t.id));
       });
       if (reduce) return;
       new IntersectionObserver(([e]) => {
-        window.clearInterval(timer);
-        if (e.isIntersecting && !picked) timer = window.setInterval(() => show(at + 1), 6000);
+        onScreen = e.isIntersecting;
+        if (picked) return;
+        if (!run) tick();
+        else if (onScreen) run.play();
+        else run.pause();
       }).observe(root);
       root.addEventListener('pointerdown', stop, { once: true });
     });
