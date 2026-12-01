@@ -4,7 +4,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: '시작',
-      badge: '새 기능: Kwami 음성, 클라우드 폰, 백엔드를 갖춘 위젯',
+      badge: '새 기능: Nexow 음성, 클라우드 폰, 백엔드를 갖춘 위젯',
       title: '설명하세요.\nNexow가 만듭니다.',
       subtitle:
         '문장 하나로 라이브 위젯, 대시보드 전체, AI 에이전트까지. 브라우저에서 데스크톱, 휴대폰까지 따라오는 캔버스 위에서.',
@@ -109,7 +109,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: '에이전트',
       title: '당신이 쉬는 동안 일하는 크루',
       subtitle:
-        'Copilot, Kwami, 앱 위젯이 일을 합니다. 검색하고, 만들고, 지켜보고, 실행하며, 중요한 일은 먼저 묻습니다.',
+        'Copilot, Nexow, 앱 위젯이 일을 합니다. 검색하고, 만들고, 지켜보고, 실행하며, 중요한 일은 먼저 묻습니다.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: '캔버스에서 위젯이 만들어지는 동안 여러 에이전트를 동시에 실행하는 Copilot',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, 음성으로',
-          body: '“Hey Kwami”라고 말해 손을 쓰지 않고 앱을 조작하고, 시장에서 무엇이 움직였는지 묻고, 확인을 거쳐 메시지를 보내세요.',
-          alt: '라이브 3D 아바타로 대답하는 음성 동반자 Kwami',
+          title: 'Nexow, 음성으로',
+          body: '“Hey Nexow”라고 말해 손을 쓰지 않고 앱을 조작하고, 시장에서 무엇이 움직였는지 묻고, 확인을 거쳐 메시지를 보내세요.',
+          alt: '라이브 3D 아바타로 대답하는 음성 동반자 Nexow',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS 및 Android',
-          body: '홈 화면과 잠금 화면의 위젯, 위젯 스토어, Kwami, 메시지를 담은 네이티브 앱.',
+          body: '홈 화면과 잠금 화면의 위젯, 위젯 스토어, Nexow, 메시지를 담은 네이티브 앱.',
           points: ['홈 화면·잠금 화면 위젯', '어떤 앱에서든 보드로 바로 공유'],
           cta: '모바일 앱 보기',
           alt: 'Nexow 모바일 앱',
@@ -176,7 +176,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         '앱처럼 휴대폰 화면에 배치된 위젯',
         '평점과 설치 수가 표시된 위젯 스토어',
-        '라이브 3D 아바타와 함께 말하는 Kwami',
+        '라이브 3D 아바타와 함께 말하는 Nexow',
         '그룹과 채팅이 있는 메시지',
         '메시지를 보내기 전에 확인을 요청하는 Copilot',
       ],
@@ -196,7 +196,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: '기능 — Nexow',
       description:
-        '3D 투어로 보는 Nexow의 모든 기능: AI가 만드는 위젯, 라이브 캔버스, Copilot과 Kwami, 봇과 에이전트, 연결, 커뮤니티, 마켓플레이스, 모든 화면을 위한 앱.',
+        '3D 투어로 보는 Nexow의 모든 기능: AI가 만드는 위젯, 라이브 캔버스, Copilot과 Nexow, 봇과 에이전트, 연결, 커뮤니티, 마켓플레이스, 모든 화면을 위한 앱.',
     },
     hero: {
       badge: '기능',
@@ -363,7 +363,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: '에이전트',
-        body: '탭을 닫은 뒤에도 계속 일하는 Copilot, Kwami, 봇, 에이전트.',
+        body: '탭을 닫은 뒤에도 계속 일하는 Copilot, Nexow, 봇, 에이전트.',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, 음성으로',
-            body: '“Hey Kwami”라고 말해 손을 쓰지 않고 앱을 조작하고, 시장에서 무엇이 움직였는지 묻고, 확인을 거쳐 메시지를 보내세요.',
+            title: 'Nexow, 음성으로',
+            body: '“Hey Nexow”라고 말해 손을 쓰지 않고 앱을 조작하고, 시장에서 무엇이 움직였는지 묻고, 확인을 거쳐 메시지를 보내세요.',
             steps: [
-              { title: '“Hey Kwami”라고 말하기', body: 'Kwami가 듣고 소리 내어 답합니다.', at: [50, 50] },
+              { title: '“Hey Nexow”라고 말하기', body: 'Nexow가 듣고 소리 내어 답합니다.', at: [50, 50] },
               { title: '데이터에 대해 묻기', body: '위젯과 연결을 읽어 냅니다.', at: [50, 25] },
               { title: '핸즈프리 제어', body: '확인을 거쳐 스크린을 열고 메시지를 보냅니다.', at: [50, 91] },
             ],

@@ -6,7 +6,7 @@
 import { Image } from 'astro:assets';
 import widgets from '../../assets/mobile/widgets.png';
 import store from '../../assets/mobile/store.png';
-import kwami from '../../assets/mobile/kwami.png';
+import voice from '../../assets/mobile/voice.png';
 import messages from '../../assets/mobile/messages.png';
 import copilot from '../../assets/mobile/copilot.png';
 
@@ -16,7 +16,7 @@ interface Props {
   class?: string;
 }
 const { alts, eager = false, class: className = '' } = Astro.props;
-const SCREENS = [widgets, store, kwami, messages, copilot];
+const SCREENS = [widgets, store, voice, messages, copilot];
 const SECONDS = 3.2;
 ---
 

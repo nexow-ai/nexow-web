@@ -41,7 +41,7 @@
 
 - [Home](https://nexow.ai/): clear overview, examples, how it works, core features, a bots & agents deep-dive (#bots-agents — bot vs agent, anatomy of a run, eight use cases), optional connectors, privacy, plans, FAQ.
 - [Features](https://nexow.ai/features): generate, run, connect, automate, network, own.
-- [Web app](https://nexow.ai/web): product tour of the web app with recordings — prompt-to-widget builds, free-form canvas, wires, connectors, Copilot and Kwami voice, bots and agents, cloud PCs and phones (Sponsor), marketplace, community, live collaboration, privacy.
+- [Web app](https://nexow.ai/web): product tour of the web app with recordings — prompt-to-widget builds, free-form canvas, wires, connectors, Copilot and Nexow voice, bots and agents, cloud PCs and phones (Sponsor), marketplace, community, live collaboration, privacy.
 - [Desktop app](https://nexow.ai/desktop): the web app in a native shell for macOS (Apple silicon), Windows x64 and Linux x86_64. EARLY RELEASE, builds are not code-signed yet. The Save to Nexow Chrome/Edge extension is not in the stores yet.
 - [Mobile app](https://nexow.ai/mobile): iOS and Android app sharing the web account — community mosaic and immersive feed, phone-side widget builder, native home-screen widgets (WidgetKit, Jetpack Glance), share-in, messages, calendars and push.
 - [Connectors](https://nexow.ai/connectors): searchable gallery of all 83 services — 45 live today.
