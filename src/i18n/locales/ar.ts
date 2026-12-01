@@ -35,8 +35,8 @@ export const ar: SiteContent = {
     mobileNav: 'جوّال',
     onThisPage: 'في هذه الصفحة',
     skipToContent: 'تخطي إلى المحتوى',
-  },
     video: { play: 'تشغيل', pause: 'إيقاف مؤقت', soundOn: 'تشغيل الصوت', soundOff: 'كتم الصوت', soon: 'التسجيل قريباً' },
+  },
   footer: {
     tagline: 'صِف ما تحتاجه، ويحوّله Nexow إلى ودجات على لوحة.',
     socialLabel: 'التواصل الاجتماعي',
@@ -162,9 +162,6 @@ export const ar: SiteContent = {
       title: 'المجتمع — Nexow',
       description: 'Nexow مساحة اجتماعية لصنّاع المحتوى: منشورات تفاعلية، لوحات بحث، لوحات معلومات مباشرة، سوق USDC على Solana، وDAO قادمة تتيح للمجتمع توجيه خارطة الطريق.',
     },
-    hero: {
-      badge: 'المجتمع',
-      titleLead: 'تطبيق اجتماعي لـ',
     mocks: {
       feed: {
         title: 'المجتمع · استكشاف',
@@ -187,6 +184,9 @@ export const ar: SiteContent = {
       },
       rail: 'USDC · Solana · تحويل مباشر بين المحافظ',
     },
+    hero: {
+      badge: 'المجتمع',
+      titleLead: 'تطبيق اجتماعي لـ',
       titleGradient: 'صنّاع ينشرون',
       titleTail: 'عملاً حقيقياً.',
       subtitle: 'شارك أدوات تفاعلية وأبحاثاً ولوحات معلومات. تابع الصنّاع، وتحدث فورياً، وانشر في سوق يُسوَّى بـ USDC على Solana — وابنِ مجتمعاً يتضاعف.',
@@ -1607,11 +1607,11 @@ export const ar: SiteContent = {
       ctaSecondary: 'انضم إلى المجتمع',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

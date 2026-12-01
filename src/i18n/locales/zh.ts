@@ -35,8 +35,8 @@ export const zh: SiteContent = {
     mobileNav: '移动端',
     onThisPage: '本页目录',
     skipToContent: '跳到正文',
-  },
     video: { play: '播放', pause: '暂停', soundOn: '开启声音', soundOff: '关闭声音', soon: '录屏即将上线' },
+  },
   footer: {
     tagline: '描述你需要什么，Nexow 就把它变成画布上的组件。',
     socialLabel: '社交媒体',
@@ -162,9 +162,6 @@ export const zh: SiteContent = {
       title: '社区 — Nexow',
       description: 'Nexow 是面向创作者的社交工作区：互动帖子、研究看板、实时仪表盘、Solana 上的 USDC 市场，以及即将到来、由社区主导路线图的 DAO。',
     },
-    hero: {
-      badge: '社区',
-      titleLead: '一款社交应用，为',
     mocks: {
       feed: {
         title: '社区 · 发现',
@@ -187,6 +184,9 @@ export const zh: SiteContent = {
       },
       rail: 'USDC · Solana · 钱包直接转账',
     },
+    hero: {
+      badge: '社区',
+      titleLead: '一款社交应用，为',
       titleGradient: '真正交付作品的创作者',
       titleTail: '而生。',
       subtitle: '分享互动小组件、研究与仪表盘。关注创作者，实时聊天，在 Solana 上以 USDC 结算的市场发布 — 并让社区不断复利增长。',
@@ -1604,11 +1604,11 @@ export const zh: SiteContent = {
       ctaSecondary: '加入社区',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

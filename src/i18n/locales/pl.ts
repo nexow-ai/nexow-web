@@ -35,8 +35,8 @@ export const pl = {
     mobileNav: 'Mobilna',
     onThisPage: 'Na tej stronie',
     skipToContent: 'Przejdź do treści',
-  },
     video: { play: 'Odtwórz', pause: 'Pauza', soundOn: 'Włącz dźwięk', soundOff: 'Wycisz', soon: 'Nagranie wkrótce' },
+  },
   footer: {
     tagline: 'Opisz, czego potrzebujesz. Nexow zamieni to w widżety na kanwie.',
     socialLabel: 'Media społecznościowe',
@@ -1608,11 +1608,11 @@ export const pl = {
       packCta: 'Otwórz aplikację',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 } as unknown as SiteContent;
-  landing: product.landing,
-  features: product.features,

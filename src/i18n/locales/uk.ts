@@ -35,8 +35,8 @@ export const uk: SiteContent = {
     mobileNav: 'Мобільна',
     onThisPage: 'На цій сторінці',
     skipToContent: 'Перейти до вмісту',
-  },
     video: { play: 'Відтворити', pause: 'Пауза', soundOn: 'Увімкнути звук', soundOff: 'Вимкнути звук', soon: 'Запис незабаром' },
+  },
   footer: {
     tagline: 'Опишіть, що вам потрібно. Nexow перетворить це на віджети на полотні.',
     socialLabel: 'Соцмережі',
@@ -1608,11 +1608,11 @@ export const uk: SiteContent = {
       ctaSecondary: 'Долучитися до спільноти',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

@@ -35,8 +35,8 @@ export const ru: SiteContent = {
     mobileNav: 'Мобильная',
     onThisPage: 'На этой странице',
     skipToContent: 'Перейти к содержимому',
-  },
     video: { play: 'Воспроизвести', pause: 'Пауза', soundOn: 'Включить звук', soundOff: 'Выключить звук', soon: 'Запись скоро появится' },
+  },
   footer: {
     tagline: 'Опишите, что вам нужно. Nexow превратит это в виджеты на холсте.',
     socialLabel: 'Соцсети',
@@ -1608,11 +1608,11 @@ export const ru: SiteContent = {
       ctaSecondary: 'Вступить в сообщество',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

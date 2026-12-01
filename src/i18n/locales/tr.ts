@@ -35,8 +35,8 @@ export const tr = {
     mobileNav: 'Mobil',
     onThisPage: 'Bu sayfada',
     skipToContent: 'İçeriğe atla',
-  },
     video: { play: 'Oynat', pause: 'Duraklat', soundOn: 'Sesi aç', soundOff: 'Sesi kapat', soon: 'Kayıt yakında' },
+  },
   footer: {
     tagline: 'Neye ihtiyacınız olduğunu anlatın. Nexow onu kanvas üzerinde widget’lara dönüştürür.',
     socialLabel: 'Sosyal',
@@ -162,9 +162,6 @@ export const tr = {
       title: 'Topluluk — Nexow',
       description: 'Nexow, üreticiler için sosyal bir çalışma alanıdır: etkileşimli gönderiler, araştırma panoları, canlı paneller, Solana üzerinde USDC pazaryeri ve yol haritasını topluluğun yöneteceği bir DAO.',
     },
-    hero: {
-      badge: 'Topluluk',
-      titleLead: 'Gerçek iş',
     mocks: {
       feed: {
         title: 'topluluk · keşfet',
@@ -187,6 +184,9 @@ export const tr = {
       },
       rail: 'USDC · Solana · doğrudan cüzdan transferi',
     },
+    hero: {
+      badge: 'Topluluk',
+      titleLead: 'Gerçek iş',
       titleGradient: 'yayınlayan üreticiler için',
       titleTail: 'sosyal bir uygulama.',
       subtitle: 'Etkileşimli widget’lar, araştırma ve paneller paylaşın. Üreticileri takip edin, gerçek zamanlı sohbet edin, Solana’da USDC ile tasfiye edilen bir pazaryerinde yayınlayın — ve çoğalan bir topluluk büyütün.',
@@ -1608,11 +1608,11 @@ export const tr = {
       packCta: 'Uygulamayı aç',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 } as unknown as SiteContent;
-  landing: product.landing,
-  features: product.features,

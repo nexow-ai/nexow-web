@@ -35,8 +35,8 @@ export const ko: SiteContent = {
     mobileNav: '모바일',
     onThisPage: '이 페이지에서',
     skipToContent: '본문으로 건너뛰기',
-  },
     video: { play: '재생', pause: '일시정지', soundOn: '소리 켜기', soundOff: '소리 끄기', soon: '녹화 영상 준비 중' },
+  },
   footer: {
     tagline: '필요한 것을 설명하면 Nexow가 캔버스 위의 위젯으로 만들어 줍니다.',
     socialLabel: '소셜',
@@ -162,9 +162,6 @@ export const ko: SiteContent = {
       title: '커뮤니티 — Nexow',
       description: 'Nexow는 메이커를 위한 소셜 워크스페이스입니다. 인터랙티브 게시물, 리서치 보드, 라이브 대시보드, Solana의 USDC 마켓플레이스, 그리고 커뮤니티가 로드맵을 이끄는 DAO(곧 출시).',
     },
-    hero: {
-      badge: '커뮤니티',
-      titleLead: '진짜 결과물을',
     mocks: {
       feed: {
         title: '커뮤니티 · 둘러보기',
@@ -187,6 +184,9 @@ export const ko: SiteContent = {
       },
       rail: 'USDC · Solana · 지갑 간 직접 송금',
     },
+    hero: {
+      badge: '커뮤니티',
+      titleLead: '진짜 결과물을',
       titleGradient: '내보내는 메이커를 위한',
       titleTail: '소셜 앱.',
       subtitle: '인터랙티브 위젯, 리서치, 대시보드를 공유하세요. 메이커를 팔로우하고 실시간으로 채팅하며, Solana에서 USDC로 결제되는 마켓플레이스에 게시 — 복리로 자라는 커뮤니티를 키우세요.',
@@ -1606,11 +1606,11 @@ export const ko: SiteContent = {
       ctaSecondary: '커뮤니티 참여',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

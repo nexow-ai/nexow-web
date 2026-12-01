@@ -35,8 +35,8 @@ export const he: SiteContent = {
     mobileNav: 'נייד',
     onThisPage: 'בעמוד זה',
     skipToContent: 'דילוג לתוכן',
-  },
     video: { play: 'הפעלה', pause: 'השהיה', soundOn: 'הפעלת סאונד', soundOff: 'השתקה', soon: 'ההקלטה בקרוב' },
+  },
   footer: {
     tagline: 'תארו מה אתם צריכים, ו-Nexow יהפוך את זה לווידג׳טים על קנבס.',
     socialLabel: 'רשתות חברתיות',
@@ -1606,11 +1606,11 @@ export const he: SiteContent = {
       ctaSecondary: 'הצטרפו לקהילה',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

@@ -35,8 +35,8 @@ export const fr: SiteContent = {
     mobileNav: 'Mobile',
     onThisPage: 'Sur cette page',
     skipToContent: 'Aller au contenu',
-  },
     video: { play: 'Lecture', pause: 'Pause', soundOn: 'Activer le son', soundOff: 'Couper le son', soon: 'Enregistrement bientôt disponible' },
+  },
   footer: {
     tagline: 'Décrivez ce dont vous avez besoin. Nexow le transforme en widgets sur un canvas.',
     socialLabel: 'Réseaux sociaux',
@@ -1608,11 +1608,11 @@ export const fr: SiteContent = {
       ctaSecondary: 'Rejoindre la communauté',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

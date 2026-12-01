@@ -35,8 +35,8 @@ export const el = {
     mobileNav: 'Κινητό',
     onThisPage: 'Σε αυτή τη σελίδα',
     skipToContent: 'Μετάβαση στο περιεχόμενο',
-  },
     video: { play: 'Αναπαραγωγή', pause: 'Παύση', soundOn: 'Ενεργοποίηση ήχου', soundOff: 'Σίγαση', soon: 'Η εγγραφή έρχεται σύντομα' },
+  },
   footer: {
     tagline: 'Περιγράψτε τι χρειάζεστε. Το Nexow το μετατρέπει σε widget πάνω σε έναν καμβά.',
     socialLabel: 'Κοινωνικά δίκτυα',
@@ -1608,11 +1608,11 @@ export const el = {
       packCta: 'Ανοίξτε την εφαρμογή',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 } as unknown as SiteContent;
-  landing: product.landing,
-  features: product.features,

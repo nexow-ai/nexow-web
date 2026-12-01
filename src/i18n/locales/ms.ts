@@ -35,8 +35,8 @@ export const ms = {
     mobileNav: 'Mudah alih',
     onThisPage: 'Di halaman ini',
     skipToContent: 'Langkau ke kandungan',
-  },
     video: { play: 'Main', pause: 'Jeda', soundOn: 'Hidupkan bunyi', soundOff: 'Matikan bunyi', soon: 'Rakaman akan datang' },
+  },
   footer: {
     tagline: 'Terangkan apa yang anda perlukan. Nexow menjadikannya widget pada kanvas.',
     socialLabel: 'Sosial',
@@ -162,9 +162,6 @@ export const ms = {
       title: 'Komuniti — Nexow',
       description: 'Nexow ialah ruang kerja sosial untuk pembuat: siaran interaktif, papan penyelidikan, papan pemuka langsung, pasaran USDC di Solana, dan DAO yang akan membiarkan komuniti mengemudi peta jalan.',
     },
-    hero: {
-      badge: 'Komuniti',
-      titleLead: 'Aplikasi sosial untuk',
     mocks: {
       feed: {
         title: 'komuniti · teroka',
@@ -187,6 +184,9 @@ export const ms = {
       },
       rail: 'USDC · Solana · pindahan terus antara dompet',
     },
+    hero: {
+      badge: 'Komuniti',
+      titleLead: 'Aplikasi sosial untuk',
       titleGradient: 'pembuat yang menghantar',
       titleTail: 'kerja sebenar.',
       subtitle: 'Kongsi widget interaktif, penyelidikan dan papan pemuka. Ikuti pembuat, berbual secara masa nyata, terbitkan ke pasaran yang diselesaikan dalam USDC di Solana — dan tumbuhkan komuniti yang berganda.',
@@ -1608,11 +1608,11 @@ export const ms = {
       packCta: 'Buka aplikasi',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 } as unknown as SiteContent;
-  landing: product.landing,
-  features: product.features,

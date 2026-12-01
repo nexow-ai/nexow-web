@@ -35,8 +35,8 @@ export const ja: SiteContent = {
     mobileNav: 'モバイル',
     onThisPage: 'このページ内',
     skipToContent: '本文へスキップ',
-  },
     video: { play: '再生', pause: '一時停止', soundOn: 'サウンドオン', soundOff: 'サウンドオフ', soon: '録画は近日公開' },
+  },
   footer: {
     tagline: '必要なものを説明すれば、Nexow がキャンバス上のウィジェットにします。',
     socialLabel: 'ソーシャル',
@@ -162,9 +162,6 @@ export const ja: SiteContent = {
       title: 'コミュニティ — Nexow',
       description: 'Nexow はメイカー向けのソーシャルワークスペースです。インタラクティブな投稿、リサーチボード、ライブダッシュボード、Solana 上の USDC マーケットプレイス、そしてコミュニティがロードマップを導く DAO（近日公開）。',
     },
-    hero: {
-      badge: 'コミュニティ',
-      titleLead: '本当の仕事を',
     mocks: {
       feed: {
         title: 'コミュニティ · 発見',
@@ -187,6 +184,9 @@ export const ja: SiteContent = {
       },
       rail: 'USDC · Solana · ウォレット間の直接送金',
     },
+    hero: {
+      badge: 'コミュニティ',
+      titleLead: '本当の仕事を',
       titleGradient: '届けるメイカーのための',
       titleTail: 'ソーシャルアプリ。',
       subtitle: 'インタラクティブなウィジェット、リサーチ、ダッシュボードを共有。メイカーをフォローし、リアルタイムでチャットし、Solana 上で USDC 決済されるマーケットプレイスに公開 — 複利で育つコミュニティを。',
@@ -1608,11 +1608,11 @@ export const ja: SiteContent = {
       ctaSecondary: 'コミュニティに参加',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,

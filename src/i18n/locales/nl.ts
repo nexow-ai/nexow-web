@@ -35,8 +35,8 @@ export const nl: SiteContent = {
     mobileNav: 'Mobiel',
     onThisPage: 'Op deze pagina',
     skipToContent: 'Ga naar inhoud',
-  },
     video: { play: 'Afspelen', pause: 'Pauzeren', soundOn: 'Geluid aan', soundOff: 'Geluid uit', soon: 'Opname volgt binnenkort' },
+  },
   footer: {
     tagline: 'Beschrijf wat je nodig hebt. Nexow maakt er widgets op een canvas van.',
     socialLabel: 'Sociale media',
@@ -1608,11 +1608,11 @@ export const nl: SiteContent = {
       ctaSecondary: 'Word lid van de community',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
-  landing: product.landing,
-  features: product.features,
