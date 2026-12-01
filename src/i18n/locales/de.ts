@@ -110,8 +110,12 @@ export const de: SiteContent = {
       subtitle: "Klare Antworten dazu, was Nexow ist, wie es funktioniert und was es kostet.",
       items: [
         {
-          q: "Was ist Nexow?",
-          a: "Nexow ist ein Widget-Canvas. Du beschreibst in einfacher Sprache, was du brauchst, und es erzeugt ein funktionierendes Widget — Moodboards, Planer, Spiele, Social-Tools, Datenbanken, Markt-Dashboards oder eigene Workflows — das du anordnen, per Gespräch bearbeiten und über Workspaces hinweg wiederverwenden kannst.",
+          q: 'Was ist Nexow?',
+          a: 'Nexow macht aus einfacher Sprache Live-Widgets, ganze Dashboards und KI-Agenten auf einem Canvas, den du steuerst. Beschreib, was du brauchst – einen Markt-Desk, einen Habit-Tracker, ein Projektboard, ein Spiel –, und Nexow schreibt, startet und prüft den Code. Danach verfeinerst du alles im Gespräch.',
+        },
+        {
+          q: 'Auf welchen Geräten läuft Nexow?',
+          a: 'In jedem modernen Browser, als Desktop-App für macOS (Apple Silicon), Windows und Linux sowie als native App für iOS und Android mit Widgets auf Home- und Sperrbildschirm. Derselbe Workspace synchronisiert sich über alle Geräte, und ein MCP-Konnektor holt Nexow in Claude Code, Cursor und Codex.',
         },
         {
           q: "Muss ich programmieren können?",
@@ -119,33 +123,33 @@ export const de: SiteContent = {
         },
         {
           q: "Brauche ich ein Konto?",
-          a: "Du kannst Nexow auch ohne ausprobieren. Ein kostenloses Konto schaltet Starter-KI-Credits, Cloud-Sync über Geräte, Community, Reputation und Marketplace frei — ohne Kreditkarte. Lieber komplett lokal? Nutze deinen eigenen Anthropic-Key und halte die Generierung im Browser.",
+          a: 'Ja – der Canvas liegt hinter dem Login. Ein kostenloses Konto ist im Nu erstellt und schaltet Starter-KI-Credits, Cloud-Sync über alle Geräte, Community, Reputation und Marketplace frei – ohne Kreditkarte. Du willst nichts auf unseren Servern? Aktiviere den Privatsphäre-Modus, um den Workspace auf deinem Gerät zu speichern, und nutze deinen eigenen Anthropic-Key, damit die Generierung im Browser läuft.',
         },
         {
           q: "Wie geht Nexow mit Privatsphäre um?",
-          a: "Generierte Widgets laufen in einer Sandbox-Runtime, Connector-Zugangsdaten sind auf die verbundenen Dienste beschränkt, und Versionen sowie Logs bleiben bei deinem Workspace. Cloud-Sync ist so gedacht, dass deine Widgets portabel und unter deiner Kontrolle bleiben.",
+          a: 'Generierte Widgets laufen in einer Sandbox-Runtime, Konnektor-Zugangsdaten sind auf die verbundenen Dienste beschränkt, und Versionen sowie Logs bleiben bei deinem Workspace. Cloud-Sync ist so gebaut, dass deine Widgets portabel und unter deiner Kontrolle bleiben.',
         },
         {
           q: "Ist Nexow nur für Trading?",
           a: "Nein. Trading-Dashboards waren ein früher Härtetest für Live-Widgets, aber die Plattform ist universell: Habit-Tracker, Projektboards, Research-Feeds, interne Tools und eigene Workflows laufen auf demselben Canvas.",
         },
         {
-          q: "Was sind Connectors?",
-          a: "Connectors verbinden Widgets mit Live-Daten — heute 90 für Datenbanken, Wallets, Social Apps, Broker, Exchanges und Open Data. Wo CORS es erlaubt, laufen Aufrufe direkt aus dem Browser. Viele Widgets brauchen gar keinen Connector und speichern den Zustand lokal, bis du synchronisierst.",
+          q: 'Was sind Konnektoren?',
+          a: 'Konnektoren verbinden Widgets mit Live-Daten: Broker, Börsen und Prognosemärkte, Datenbanken, Wallets, Social Apps, Gmail und Google Kalender, KI-Modellanbieter und Open Data. Wo CORS es erlaubt, laufen Aufrufe direkt aus deinem Browser. Viele Widgets brauchen gar keinen Konnektor und speichern ihren Zustand lokal, bis du synchronisierst.',
         },
         {
-          q: "Was sind Bots und Agenten?",
-          a: "Bots sind Cloud-Beobachter: Sie prüfen eine Quelle im Takt und feuern Signale oder Alerts, wenn eine Bedingung wahr ist — auch bei geschlossenem Tab. Agenten sind KI-Arbeiter mit vollem Harness (Modell, Speicher, Skills, Tools, Wissen, Trigger), die in einer Tool-Schleife denken und handeln. Copilot hilft dir, den Workspace selbst zu bauen und anzuordnen.",
+          q: 'Was ist aus Bots und Agenten geworden?',
+          a: 'Sie sind jetzt App-Widgets: Widgets mit eigenem Cloud-Backend. Ein App-Widget kann geplante Jobs ausführen, Alarme auslösen, Agenten und Agenten-Teams hosten, eine HTTP-API veröffentlichen, eine Datenbank führen und Zahlungen annehmen – auch bei geschlossenem Tab. Copilot arbeitet obendrauf: bis zu acht Agenten parallel, die suchen, Widgets bauen und die App für dich bedienen – und nachfragen, bevor es ernst wird.',
         },
         {
-          q: "Was kostet es?",
-          a: "Free umfasst den vollen Widget-Canvas, Bibliothek, Cloud-Sync, 10 Bots, 3 Agenten, Community-Zugang und 100.000 KI-Credits bei der Anmeldung. Lite und Elite ergänzen monatliche Credits, höhere Automations-Kontingente und Premium-Erscheinungsbild — Checkout kommt bald. Details auf der Tarifseite.",
+          q: 'Was kostet es?',
+          a: 'Free umfasst den kompletten Canvas, unbegrenzte Widgets, Cloud-Sync, Community-Zugang, 10 App-Widget-Backends (3 davon mit KI) und 100.000 KI-Credits bei der Anmeldung. Freigeschaltete Medaillen bringen beim Bauen weitere kostenlose Credits. Lite (9,99 €/Monat) und Elite (69,99 €/Monat) ergänzen monatliche Credits, mehr Backends und Premium-Erscheinungsbild. Den vollständigen Vergleich findest du unter Tarife.',
         },
       ],
     },
     cta: {
       title: 'Baue dein erstes Widget in der nächsten Minute',
-      subtitle: 'Die Preview ist live und kostenlos zum Ausprobieren. Kein Sign-up, kein Setup — beschreib einfach, was du sehen willst.',
+      subtitle: 'Öffne die Preview, beschreib eine nützliche Sache und platziere sie auf deinem Canvas.',
       primary: 'Nexow starten',
       secondary: 'Funktionen entdecken',
     },

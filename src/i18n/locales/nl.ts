@@ -110,8 +110,12 @@ export const nl: SiteContent = {
       subtitle: "Duidelijke antwoorden over wat Nexow is, hoe het werkt en wat het kost.",
       items: [
         {
-          q: "Wat is Nexow?",
-          a: "Nexow is een widget-canvas. Beschrijf in gewone taal wat je nodig hebt en het genereert een werkende widget — moodboards, planners, games, social tools, databases, marktdashboards of eigen workflows — die je kunt rangschikken, via gesprek bewerken en hergebruiken over workspaces.",
+          q: 'Wat is Nexow?',
+          a: 'Nexow maakt van gewone taal live widgets, complete dashboards en AI-agents op een canvas dat jij beheert. Beschrijf wat je nodig hebt – een marktdesk, een habit tracker, een projectboard, een game – en Nexow schrijft, draait en controleert de code. Daarna verfijn je alles in gesprek.',
+        },
+        {
+          q: 'Op welke apparaten werkt Nexow?',
+          a: 'In elke moderne browser, als desktop-app voor macOS (Apple Silicon), Windows en Linux, en als native app voor iOS en Android met widgets op je begin- en vergrendelscherm. Dezelfde workspace synchroniseert over al die apparaten, en een MCP-connector brengt Nexow naar Claude Code, Cursor en Codex.',
         },
         {
           q: "Moet ik kunnen programmeren?",
@@ -119,7 +123,7 @@ export const nl: SiteContent = {
         },
         {
           q: "Heb ik een account nodig?",
-          a: "Je kunt Nexow zonder account proberen. Een gratis account ontgrendelt start-AI-credits, cloud sync tussen apparaten, community, reputatie en marketplace — zonder creditcard. Liever volledig lokaal? Gebruik je eigen Anthropic-sleutel en houd generatie in de browser.",
+          a: 'Ja, het canvas zit achter een login. Een gratis account maak je in een handomdraai en ontgrendelt start-AI-credits, cloud sync tussen apparaten, community, reputatie en marketplace, zonder creditcard. Liever niets op onze servers? Zet de privacymodus aan om de workspace op je apparaat te bewaren, en gebruik je eigen Anthropic-sleutel zodat generatie in de browser draait.',
         },
         {
           q: "Hoe gaat Nexow om met privacy?",
@@ -130,22 +134,22 @@ export const nl: SiteContent = {
           a: "Nee. Trading-dashboards waren een vroege stresstest voor live widgets, maar het platform is algemeen: habit trackers, projectboards, researchfeeds, interne tools en custom workflows draaien op hetzelfde canvas.",
         },
         {
-          q: "Wat zijn connectors?",
-          a: "Connectors koppelen widgets aan live data — vandaag 90 over databases, wallets, social apps, brokers, exchanges en open data. Waar CORS het toelaat, gaan calls rechtstreeks vanuit de browser. Veel widgets hebben geen connector nodig en houden state lokaal tot je synchroniseert.",
+          q: 'Wat zijn connectoren?',
+          a: 'Connectoren koppelen widgets aan live data: brokers, exchanges en voorspellingsmarkten, databases, wallets, sociale apps, Gmail en Google Agenda, aanbieders van AI-modellen en open data. Waar CORS het toelaat, gaan calls rechtstreeks vanuit je browser. Veel widgets hebben helemaal geen connector nodig en houden hun state lokaal tot je zelf synchroniseert.',
         },
         {
-          q: "Wat zijn bots en agents?",
-          a: "Bots zijn cloud-watchers: ze checken een bron op schema en sturen signalen of alerts als een conditie waar is — ook met gesloten tab. Agents zijn AI-workers met een volledig harness (model, geheugen, skills, tools, kennis, triggers) die redeneren in een tool-loop en handelen. Copilot helpt je de workspace zelf te bouwen en te ordenen.",
+          q: 'Wat is er met bots en agents gebeurd?',
+          a: 'Die zijn app-widgets geworden: widgets met een eigen cloudbackend. Een app-widget kan geplande jobs draaien, alerts versturen, agents en agentteams hosten, een HTTP-API publiceren, een database bijhouden en betalingen ontvangen, ook met je tabblad gesloten. Copilot werkt daarbovenop: tot acht agents tegelijk die zoeken, widgets bouwen en de app voor je bedienen, en het eerst vragen als het ertoe doet.',
         },
         {
-          q: "Wat kost het?",
-          a: "Free omvat het volledige widget-canvas, bibliotheek, cloud sync, 10 bots, 3 agents, communitytoegang en 100.000 AI-credits bij aanmelding. Lite en Elite voegen maandelijkse credits, hogere automatiseringsquota en premium uiterlijk toe — checkout komt binnenkort. Zie Plans voor de volledige vergelijking.",
+          q: 'Wat kost het?',
+          a: 'Het gratis plan omvat het volledige canvas, onbeperkte widgets, cloud sync, communitytoegang, 10 app-widget-backends (waarvan 3 met AI) en 100.000 AI-credits bij aanmelding. Ontgrendelde medailles leveren extra gratis credits op terwijl je bouwt. Lite ($9.99/maand) en Elite ($69.99/maand) voegen maandelijkse credits, meer backends en een premium uiterlijk toe. Zie Plannen voor de volledige vergelijking.',
         },
       ],
     },
     cta: {
       title: 'Bouw je eerste widget in de volgende minuut',
-      subtitle: 'De preview is live en gratis om te proberen. Geen aanmelding, geen setup — beschrijf gewoon wat je wilt zien.',
+      subtitle: 'Open de preview, beschrijf één handig ding en zet het op je canvas.',
       primary: 'Start Nexow',
       secondary: 'Verken functies',
     },

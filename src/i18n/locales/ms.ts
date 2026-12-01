@@ -111,7 +111,11 @@ export const ms = {
       items: [
         {
           q: "Apakah Nexow?",
-          a: "Nexow ialah kanvas widget. Huraikan keperluan anda dalam bahasa biasa dan ia menjana widget yang berfungsi — moodboard, perancang, permainan, alat sosial, pangkalan data, papan pasaran atau aliran kerja tersuai — yang boleh anda susun, edit melalui perbualan, dan guna semula merentas ruang kerja.",
+          a: "Nexow menukar bahasa biasa menjadi widget langsung, papan pemuka penuh dan ejen AI pada kanvas yang anda kawal. Terangkan apa yang anda perlukan — meja pasaran, penjejak tabiat, papan projek, permainan — dan Nexow menulis, menjalankan serta menyemak kodnya, kemudian membolehkan anda memperhalusinya melalui perbualan.",
+        },
+        {
+          q: "Nexow berjalan pada peranti apa?",
+          a: "Mana-mana pelayar moden, apl desktop untuk macOS (Apple Silicon), Windows dan Linux, serta apl iOS dan Android natif dengan widget skrin utama dan skrin kunci. Ruang kerja yang sama disegerakkan merentas semuanya, dan penyambung MCP membawa Nexow ke Claude Code, Cursor dan Codex.",
         },
         {
           q: "Perlukah saya tahu mengekod?",
@@ -119,33 +123,33 @@ export const ms = {
         },
         {
           q: "Perlukah akaun?",
-          a: "Anda boleh mencuba Nexow tanpa akaun. Akaun percuma membuka kredit AI permulaan, sync awan merentas peranti, komuniti, reputasi dan marketplace — tanpa kad kredit. Lebih suka sepenuhnya tempatan? Bawa kunci Anthropic anda sendiri dan kekalkan penjanaan dalam pelayar.",
+          a: "Ya — kanvas memerlukan log masuk. Akaun percuma siap dalam sekejap dan membuka kredit AI permulaan, segerak awan merentas peranti, komuniti, reputasi dan pasaran, tanpa kad kredit. Tidak mahu data anda di pelayan kami? Hidupkan mod privasi untuk menyimpan ruang kerja pada peranti anda, dan bawa kunci Anthropic anda sendiri supaya penjanaan berjalan dalam pelayar.",
         },
         {
           q: "Bagaimana Nexow mengendalikan privasi?",
-          a: "Widget yang dijana berjalan dalam runtime kotak pasir, kelayakan penyambung terhad kepada perkhidmatan yang anda sambungkan, dan versi serta log kekal dengan ruang kerja anda. Sync awan direka supaya widget anda kekal mudah alih dan di bawah kawalan anda.",
+          a: "Widget yang dijana berjalan dalam runtime kotak pasir, kelayakan penyambung terhad kepada perkhidmatan yang anda sambungkan, dan versi serta log kekal dengan ruang kerja anda. Segerak awan direka supaya widget anda kekal mudah alih dan di bawah kawalan anda.",
         },
         {
-          q: "Adakah Nexow hanya untuk trading?",
-          a: "Tidak. Papan pemuka trading ialah ujian tekanan awal untuk widget langsung, tetapi platform ini tujuan umum: penjejak tabiat, papan projek, suapan penyelidikan, alat dalaman dan aliran kerja tersuai semuanya berjalan pada kanvas yang sama.",
+          q: "Adakah Nexow hanya untuk dagangan?",
+          a: "Tidak. Papan pemuka dagangan ialah ujian tekanan awal untuk widget langsung, tetapi platform ini bertujuan umum: penjejak tabiat, papan projek, suapan penyelidikan, alat dalaman dan aliran kerja tersuai semuanya berjalan pada kanvas yang sama.",
         },
         {
           q: "Apakah penyambung?",
-          a: "Penyambung menyambungkan widget kepada data langsung — 90 hari ini merentas pangkalan data, dompet, apl sosial, broker, bursa dan data terbuka. Di mana CORS membenarkan, panggilan boleh berjalan terus dari pelayar. Banyak widget tidak memerlukan penyambung dan menyimpan keadaan secara tempatan sehingga anda sync.",
+          a: "Penyambung menghubungkan widget kepada data langsung: broker, bursa dan pasaran ramalan, pangkalan data, dompet, apl sosial, Gmail dan Google Calendar, penyedia model AI serta data terbuka. Di mana CORS membenarkan, panggilan berjalan terus dari pelayar anda. Banyak widget tidak memerlukan sebarang penyambung dan menyimpan keadaan secara tempatan sehingga anda memilih untuk menyegerakkannya.",
         },
         {
-          q: "Apakah bot dan ejen?",
-          a: "Bot ialah pemerhati awan: mereka menyemak sumber mengikut jadual dan menghantar isyarat atau amaran apabila syarat benar — walaupun tab ditutup. Ejen ialah pekerja AI dengan harness penuh (model, memori, kemahiran, alatan, pengetahuan, pencetus) yang menaakul dalam gelung alatan dan bertindak. Copilot membantu anda bina dan susun ruang kerja itu sendiri.",
+          q: "Apa jadi dengan bot dan ejen?",
+          a: "Kedua-duanya kini menjadi widget apl: widget dengan backend awannya sendiri. Widget apl boleh menjalankan tugas berjadual, menghantar amaran, menempatkan ejen dan pasukan ejen, menerbitkan API HTTP, menyimpan pangkalan data dan menerima pembayaran, walaupun tab anda ditutup. Copilot bekerja di atasnya: sehingga lapan ejen secara selari yang mencari, membina widget dan mengendalikan apl untuk anda, serta bertanya dahulu sebelum apa-apa yang penting.",
         },
         {
           q: "Berapa kosnya?",
-          a: "Free merangkumi kanvas widget penuh, perpustakaan, sync awan, 10 bot, 3 ejen, akses komuniti dan 100,000 kredit AI semasa daftar. Lite dan Elite menambah kredit bulanan, kuota automasi lebih tinggi dan rupa premium — pembayaran akan datang tidak lama lagi. Lihat Pelan untuk perbandingan penuh.",
+          a: "Pelan Percuma merangkumi kanvas penuh, widget tanpa had, segerak awan, akses komuniti, 10 backend widget apl (3 daripadanya dengan AI) dan 100,000 kredit AI semasa mendaftar. Membuka lencana memberi lebih banyak kredit percuma sambil anda membina. Lite ($9.99/bulan) dan Elite ($69.99/bulan) menambah kredit bulanan, lebih banyak backend dan rupa premium. Lihat Pelan untuk perbandingan penuh.",
         },
       ],
     },
     cta: {
-      title: 'Bina widget pertama anda dalam minit berikutnya',
-      subtitle: 'Pratonton langsung dan percuma untuk dicuba. Tiada pendaftaran, tiada persediaan — hanya terangkan apa yang anda ingin lihat.',
+      title: 'Bina widget pertama anda dalam seminit',
+      subtitle: 'Buka pratonton, terangkan satu perkara yang berguna, dan letakkannya pada kanvas anda.',
       primary: 'Lancarkan Nexow',
       secondary: 'Teroka ciri-ciri',
     },

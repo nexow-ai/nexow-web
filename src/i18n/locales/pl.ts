@@ -110,7 +110,11 @@ export const pl = {
       items: [
         {
           q: 'Czym jest Nexow?',
-          a: 'Nexow to kanwa widżetów. Opisz zwykłym językiem, czego potrzebujesz, a wygeneruje działający widżet — moodboard, planer, grę, narzędzie społecznościowe, bazę danych, pulpit rynkowy lub własny przepływ pracy — który możesz układać, edytować w rozmowie i używać ponownie w różnych przestrzeniach roboczych.',
+          a: 'Nexow zamienia zwykły język w widżety na żywo, całe dashboardy i agentów AI na kanwie, nad którą masz pełną kontrolę. Opisz, czego potrzebujesz — panel rynkowy, tracker nawyków, tablicę projektu, grę — a Nexow napisze, uruchomi i sprawdzi kod, a potem pozwoli Ci go dopracować w rozmowie.',
+        },
+        {
+          q: 'Na jakich urządzeniach działa Nexow?',
+          a: 'W każdej nowoczesnej przeglądarce, w aplikacji desktopowej na macOS (Apple Silicon), Windows i Linux oraz w natywnych aplikacjach na iOS i Androida z widżetami na ekranie głównym i ekranie blokady. Ta sama przestrzeń robocza synchronizuje się na wszystkich urządzeniach, a konektor MCP wprowadza Nexow do Claude Code, Cursor i Codex.',
         },
         {
           q: 'Czy muszę umieć programować?',
@@ -130,15 +134,15 @@ export const pl = {
         },
         {
           q: 'Czym są konektory?',
-          a: 'Konektory podłączają widżety do danych na żywo — dziś to 90 integracji z bazami danych, portfelami, aplikacjami społecznościowymi, brokerami, giełdami i otwartymi danymi. Tam, gdzie pozwala CORS, zapytania mogą iść prosto z Twojej przeglądarki. Wiele widżetów w ogóle nie potrzebuje konektora i trzyma stan lokalnie, dopóki nie zdecydujesz się go zsynchronizować.',
+          a: 'Konektory podłączają widżety do danych na żywo: brokerów, giełd i rynków predykcyjnych, baz danych, portfeli, aplikacji społecznościowych, Gmaila i Kalendarza Google, dostawców modeli AI oraz otwartych danych. Tam, gdzie pozwala CORS, zapytania idą prosto z Twojej przeglądarki. Wiele widżetów w ogóle nie potrzebuje konektora i trzyma stan lokalnie, dopóki nie zdecydujesz się go zsynchronizować.',
         },
         {
-          q: 'Czym są boty i agenci?',
-          a: 'Boty to obserwatorzy w chmurze: sprawdzają źródło według harmonogramu i wysyłają sygnały lub alerty, gdy warunek jest spełniony — nawet przy zamkniętej karcie. Agenci to pracownicy AI z pełnym harnessem (model, pamięć, umiejętności, narzędzia, wiedza, wyzwalacze), którzy wnioskują w pętli narzędzi i działają na podstawie tego, co znajdą. Copilot pomaga budować i porządkować samą przestrzeń roboczą.',
+          q: 'Co się stało z botami i agentami?',
+          a: 'Stały się widżetami aplikacyjnymi, czyli widżetami z własnym backendem w chmurze. Widżet aplikacyjny może uruchamiać zaplanowane zadania, wysyłać alerty, hostować agentów i całe ich zespoły, publikować HTTP API, prowadzić bazę danych i przyjmować płatności — nawet przy zamkniętej karcie. Nad tym wszystkim działa Copilot: do ośmiu agentów równolegle, którzy szukają, budują widżety i obsługują aplikację za Ciebie, a o wszystko, co ważne, najpierw pytają.',
         },
         {
           q: 'Ile to kosztuje?',
-          a: 'Plan Free obejmuje pełną kanwę widżetów, bibliotekę, synchronizację w chmurze, 10 botów, 3 agentów, dostęp do społeczności i 100 000 kredytów AI przy rejestracji. Odblokowane odznaki dopisują kolejne darmowe kredyty w miarę tworzenia. Lite i Elite dodają comiesięczne kredyty, wyższe limity automatyzacji i wygląd premium — płatności już wkrótce. Pełne porównanie znajdziesz w sekcji Plany.',
+          a: 'Plan Free obejmuje pełną kanwę, nielimitowane widżety, synchronizację w chmurze, dostęp do społeczności, 10 backendów widżetów aplikacyjnych (3 z nich z AI) i 100 000 kredytów AI przy rejestracji. Odblokowane odznaki dopisują kolejne darmowe kredyty w miarę tworzenia. Lite ($9.99/mies.) i Elite ($69.99/mies.) dodają comiesięczne kredyty, więcej backendów i wygląd premium. Pełne porównanie znajdziesz w sekcji Plany.',
         },
       ],
     },

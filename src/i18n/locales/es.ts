@@ -111,7 +111,11 @@ export const es: SiteContent = {
       items: [
         {
           q: "¿Qué es Nexow?",
-          a: "Nexow es un lienzo de widgets. Describes lo que necesitas en lenguaje natural y genera un widget que funciona — moodboards, planificadores, juegos, herramientas sociales, bases de datos, paneles de mercado o flujos a medida — que puedes organizar, editar por conversación y reutilizar en varios workspaces.",
+          a: "Nexow convierte el lenguaje natural en widgets en vivo, dashboards completos y agentes de IA sobre un lienzo que controlas tú. Describe lo que necesitas —una mesa de mercados, un tracker de hábitos, un tablero de proyecto, un juego— y Nexow escribe, ejecuta y comprueba el código, y luego te deja afinarlo conversando.",
+        },
+        {
+          q: "¿En qué dispositivos funciona Nexow?",
+          a: "En cualquier navegador moderno, en una app de escritorio para macOS (Apple Silicon), Windows y Linux, y en apps nativas de iOS y Android con widgets en la pantalla de inicio y de bloqueo. El mismo espacio se sincroniza en todos ellos, y un conector MCP lleva Nexow a Claude Code, Cursor y Codex.",
         },
         {
           q: "¿Necesito saber programar?",
@@ -119,7 +123,7 @@ export const es: SiteContent = {
         },
         {
           q: "¿Necesito una cuenta?",
-          a: "Puedes probar Nexow sin una. Una cuenta gratis desbloquea créditos de IA de inicio, sync en la nube entre dispositivos, comunidad, reputación y marketplace — sin tarjeta. ¿Prefieres todo en local? Usa tu propia clave de Anthropic y mantén la generación en el navegador.",
+          a: "Sí: el lienzo requiere iniciar sesión. Crear una cuenta gratis lleva un momento y desbloquea créditos de IA de inicio, sync en la nube entre dispositivos, comunidad, reputación y marketplace, sin tarjeta. ¿Prefieres que tus datos no pasen por nuestros servidores? Activa el modo privacidad para guardar el espacio en tu dispositivo y usa tu propia clave de Anthropic para que la generación se ejecute en el navegador.",
         },
         {
           q: "¿Cómo gestiona Nexow la privacidad?",
@@ -131,21 +135,21 @@ export const es: SiteContent = {
         },
         {
           q: "¿Qué son los conectores?",
-          a: "Los conectores enlazan widgets con datos en vivo — 90 hoy entre bases de datos, wallets, apps sociales, brokers, exchanges y datos abiertos. Donde CORS lo permite, las llamadas pueden ir directo desde el navegador. Muchos widgets no necesitan conector y guardan el estado en local hasta que eliges sincronizar.",
+          a: "Los conectores enlazan los widgets con datos en vivo: brokers, exchanges y mercados de predicción, bases de datos, wallets, apps sociales, Gmail y Google Calendar, proveedores de modelos de IA y datos abiertos. Donde CORS lo permite, las llamadas salen directamente desde tu navegador. Muchos widgets no necesitan ningún conector y guardan el estado en local hasta que decides sincronizar.",
         },
         {
-          q: "¿Qué son los bots y los agentes?",
-          a: "Los bots son vigilantes en la nube: comprueban una fuente con una cadencia y disparan señales o alertas cuando se cumple una condición — aunque tengas la pestaña cerrada. Los agentes son trabajadores de IA con un harness completo (modelo, memoria, skills, herramientas, conocimiento, disparadores) que razonan en un bucle de herramientas y actúan. Copilot te ayuda a construir y organizar el propio workspace.",
+          q: "¿Qué ha pasado con los bots y los agentes?",
+          a: "Ahora son widgets de app: widgets con su propio backend en la nube. Un widget de app puede ejecutar tareas programadas, lanzar alertas, alojar agentes y equipos de agentes, publicar una API HTTP, mantener una base de datos y cobrar pagos, incluso con la pestaña cerrada. Por encima trabaja Copilot: hasta ocho agentes en paralelo que buscan, crean widgets y manejan la app por ti, y te preguntan antes de cualquier cosa importante.",
         },
         {
           q: "¿Cuánto cuesta?",
-          a: "Free incluye el lienzo completo de widgets, biblioteca, sync en la nube, 10 bots, 3 agentes, acceso a la comunidad y 100.000 créditos de IA al registrarte. Lite y Elite suman créditos mensuales, más automatización y apariencia premium — el pago llega pronto. Consulta Planes para la comparación completa.",
+          a: "Free incluye el lienzo completo, widgets ilimitados, sync en la nube, acceso a la comunidad, 10 backends de widgets de app (3 de ellos con IA) y 100.000 créditos de IA al registrarte. Además, cada medalla que desbloqueas te da más créditos gratis mientras construyes. Lite (9,99 €/mes) y Elite (69,99 €/mes) suman créditos mensuales, más backends y apariencia premium. Consulta Planes para la comparación completa.",
         },
       ],
     },
     cta: {
       title: 'Crea tu primer widget en el próximo minuto',
-      subtitle: 'La preview está en vivo y es gratis para probar. Sin registro, sin setup — solo describe lo que quieres ver.',
+      subtitle: 'Abre la preview, describe algo útil y colócalo en tu lienzo.',
       primary: 'Abrir Nexow',
       secondary: 'Explorar funciones',
     },

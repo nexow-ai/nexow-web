@@ -111,41 +111,45 @@ export const tr = {
       items: [
         {
           q: "Nexow nedir?",
-          a: "Nexow bir widget tuvalidir. İhtiyacınızı sade dille anlatın; çalışan bir widget üretir — moodboard’lar, planlayıcılar, oyunlar, sosyal araçlar, veritabanları, piyasa panelleri veya özel iş akışları — düzenleyebilir, konuşmayla düzenleyebilir ve çalışma alanları arasında yeniden kullanabilirsiniz.",
+          a: "Nexow gündelik dili, kontrolü sizde olan bir kanvas üzerinde canlı widget’lara, eksiksiz panellere ve yapay zekâ ajanlarına dönüştürür. İhtiyacınızı anlatın — bir piyasa masası, bir alışkanlık takipçisi, bir proje panosu, bir oyun — Nexow kodu yazar, çalıştırır ve kontrol eder; ardından sohbet ederek geliştirmenize izin verir.",
+        },
+        {
+          q: "Nexow hangi cihazlarda çalışır?",
+          a: "Tüm modern tarayıcılarda; macOS (Apple Silicon), Windows ve Linux için masaüstü uygulamasında; ana ekran ve kilit ekranı widget’larıyla yerel iOS ve Android uygulamalarında. Aynı çalışma alanı hepsinde senkronize olur; bir MCP bağlayıcısı da Nexow’u Claude Code, Cursor ve Codex’e taşır.",
         },
         {
           q: "Kod bilmem gerekir mi?",
-          a: "Hayır. Widget üretmek ve rafine etmek için doğal dil yeter. Kod okuyorsanız her widget’ın kaynağı, sürümleri ve günlükleri inceleme, geri alma veya ayarlama için hazırdır.",
+          a: "Hayır. Widget üretmek ve geliştirmek için doğal dil yeter. Kod okuyorsanız her widget’ın kaynağı, sürümleri ve günlükleri incelemeniz, geri almanız ya da ince ayar yapmanız için hazırdır.",
         },
         {
           q: "Hesap gerekir mi?",
-          a: "Olmadan da deneyebilirsiniz. Ücretsiz hesap başlangıç AI kredileri, cihazlar arası bulut senkronu, topluluk, itibar ve pazaryerini açar — kredi kartı gerekmez. Tamamen yerel mi istersiniz? Kendi Anthropic anahtarınızla üretimi tarayıcıda tutun.",
+          a: "Evet — kanvas oturum açmanın arkasında. Ücretsiz hesap bir dakikada açılır ve başlangıç yapay zekâ kredilerini, cihazlar arası bulut senkronizasyonunu, topluluğu, itibarı ve pazaryerini açar; kredi kartı gerekmez. Verilerinizin sunucularımızda durmamasını mı tercih edersiniz? Çalışma alanını cihazınızda saklamak için gizlilik modunu açın ve üretimin tarayıcıda çalışması için kendi Anthropic anahtarınızı kullanın.",
         },
         {
           q: "Nexow gizliliği nasıl ele alır?",
-          a: "Üretilen widget’lar kum sandbox çalışma zamanında çalışır, bağlayıcı kimlik bilgileri bağladığınız hizmetlerle sınırlıdır, sürümler ve günlükler çalışma alanınızda kalır. Bulut senkronu, widget’larınızın taşınabilir ve sizin kontrolünüzde kalması için tasarlanmıştır.",
+          a: "Üretilen widget’lar yalıtılmış bir çalışma zamanında çalışır, bağlayıcı kimlik bilgileri bağladığınız hizmetlerle sınırlıdır, sürümler ve günlükler de çalışma alanınızda kalır. Bulut senkronizasyonu, widget’larınız taşınabilir ve sizin kontrolünüzde kalacak şekilde tasarlanmıştır.",
         },
         {
           q: "Nexow yalnızca trading için mi?",
-          a: "Hayır. Trading panelleri canlı widget’lar için erken bir stres testiydi ama platform genel amaçlıdır: alışkanlık takipçileri, proje panoları, araştırma akışları, iç araçlar ve özel iş akışları aynı tuvalde çalışır.",
+          a: "Hayır. Trading panelleri canlı widget’lar için erken bir stres testiydi ama platform genel amaçlıdır: alışkanlık takipçileri, proje panoları, araştırma akışları, şirket içi araçlar ve özel iş akışları aynı kanvasta çalışır.",
         },
         {
           q: "Bağlayıcılar nedir?",
-          a: "Bağlayıcılar widget’ları canlı verilere bağlar — bugün veritabanları, cüzdanlar, sosyal uygulamalar, brokerlar, borsalar ve açık veri arasında 90. CORS izin verdiğinde çağrılar doğrudan tarayıcıdan gider. Birçok widget bağlayıcıya ihtiyaç duymaz ve senkronlayana kadar durumu yerelde tutar.",
+          a: "Bağlayıcılar widget’ları canlı verilere bağlar: aracı kurumlar, borsalar ve tahmin piyasaları, veritabanları, cüzdanlar, sosyal uygulamalar, Gmail ve Google Calendar, yapay zekâ model sağlayıcıları ve açık veri. CORS izin verdiğinde çağrılar doğrudan tarayıcınızdan yapılır. Birçok widget hiç bağlayıcıya ihtiyaç duymaz ve siz senkronize etmeyi seçene kadar durumunu yerelde tutar.",
         },
         {
-          q: "Botlar ve ajanlar nedir?",
-          a: "Botlar bulut gözcüleridir: bir kaynağı programa göre kontrol eder ve koşul doğru olduğunda sinyal veya uyarı yollar — sekme kapalı olsa bile. Ajanlar tam harness’li (model, bellek, beceriler, araçlar, bilgi, tetikleyiciler) AI işçileridir; araç döngüsünde akıl yürütür ve harekete geçer. Copilot çalışma alanının kendisini kurmanıza ve düzenlemenize yardım eder.",
+          q: "Botlara ve ajanlara ne oldu?",
+          a: "Uygulama widget’larına dönüştüler: kendi bulut backend’i olan widget’lar. Bir uygulama widget’ı zamanlanmış görevler çalıştırabilir, uyarı gönderebilir, ajanları ve ajan ekiplerini barındırabilir, bir HTTP API yayınlayabilir, veritabanı tutabilir ve ödeme alabilir; sekmeniz kapalıyken bile. Copilot bunların üzerinde çalışır: arama yapan, widget oluşturan, uygulamayı sizin yerinize kullanan ve önemli olan her şeyden önce size soran, paralel çalışan sekize kadar ajan.",
         },
         {
           q: "Ne kadar tutar?",
-          a: "Free tam widget tuvalini, kütüphaneyi, bulut senkronunu, 10 botu, 3 ajanı, topluluk erişimini ve kayıtta 100.000 AI kredisini içerir. Lite ve Elite aylık kredi, daha yüksek otomasyon kotası ve premium görünüm ekler — ödeme yakında. Tam karşılaştırma için Planlar’a bakın.",
+          a: "Free; eksiksiz kanvası, sınırsız widget’ı, bulut senkronizasyonunu, topluluk erişimini, 10 uygulama widget’ı backend’ini (3’ü yapay zekâlı) ve kayıtta 100.000 yapay zekâ kredisini içerir. Siz ürettikçe açtığınız rozetler ek ücretsiz kredi kazandırır. Lite ($9.99/ay) ve Elite ($69.99/ay) aylık kredi, daha fazla backend ve premium görünüm ekler. Tam karşılaştırma için Planlar’a bakın.",
         },
       ],
     },
     cta: {
-      title: 'Sonraki Dakika İçinde İlk Widget\'inizi Yapın',
-      subtitle: 'Ön izleme canlı ve ücretsiz deneyin. Kayıt yok, kurulum yok — sadece görmek istediğinizi açıklayın.',
+      title: 'İlk widget’ınızı bir dakika içinde oluşturun',
+      subtitle: 'Önizlemeyi açın, işe yarar bir şey anlatın ve onu kanvasınıza yerleştirin.',
       primary: 'Nexow\'u Başlat',
       secondary: 'Özellikleri Keşfet',
     },

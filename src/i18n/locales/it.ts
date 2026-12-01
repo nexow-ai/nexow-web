@@ -111,7 +111,11 @@ export const it: SiteContent = {
       items: [
         {
           q: "Cos’è Nexow?",
-          a: "Nexow è un canvas di widget. Descrivi in linguaggio naturale ciò che ti serve e genera un widget funzionante — moodboard, planner, giochi, tool social, database, dashboard di mercato o workflow su misura — da disporre, modificare in conversazione e riusare tra workspace.",
+          a: "Nexow trasforma il linguaggio naturale in widget live, dashboard complete e agenti AI su un canvas che controlli tu. Descrivi ciò che ti serve — un desk di mercato, un habit tracker, una board di progetto, un gioco — e Nexow scrive, esegue e verifica il codice, poi ti lascia rifinirlo in conversazione.",
+        },
+        {
+          q: "Su quali dispositivi funziona Nexow?",
+          a: "In qualsiasi browser moderno, in un’app desktop per macOS (Apple Silicon), Windows e Linux, e nelle app native per iOS e Android con widget nella schermata Home e di blocco. Lo stesso workspace si sincronizza su tutti, e un connettore MCP porta Nexow in Claude Code, Cursor e Codex.",
         },
         {
           q: "Devo saper programmare?",
@@ -119,7 +123,7 @@ export const it: SiteContent = {
         },
         {
           q: "Serve un account?",
-          a: "Puoi provare Nexow senza. Un account gratuito sblocca crediti AI iniziali, sync cloud tra dispositivi, community, reputazione e marketplace — senza carta. Preferisci tutto in locale? Porta la tua chiave Anthropic e tieni la generazione nel browser.",
+          a: "Sì — il canvas è accessibile dopo il login. Un account gratuito si crea in un attimo e sblocca crediti AI iniziali, sync cloud tra dispositivi, community, reputazione e marketplace, senza carta di credito. Preferisci tenere tutto fuori dai nostri server? Attiva la modalità privacy per salvare il workspace sul tuo dispositivo e usa la tua chiave Anthropic per generare direttamente nel browser.",
         },
         {
           q: "Come gestisce Nexow la privacy?",
@@ -131,21 +135,21 @@ export const it: SiteContent = {
         },
         {
           q: "Cosa sono i connettori?",
-          a: "I connettori collegano i widget a dati live — 90 oggi tra database, wallet, app social, broker, exchange e open data. Dove il CORS lo consente, le chiamate partono dal browser. Molti widget non servono un connettore e tengono lo stato in locale finché non sincronizzi.",
+          a: "I connettori collegano i widget a dati live: broker, exchange e mercati predittivi, database, wallet, app social, Gmail e Google Calendar, provider di modelli AI e open data. Dove il CORS lo consente, le chiamate partono direttamente dal tuo browser. Molti widget non hanno bisogno di alcun connettore e tengono lo stato in locale finché non scegli di sincronizzare.",
         },
         {
-          q: "Cosa sono bot e agent?",
-          a: "I bot sono osservatori cloud: controllano una sorgente a cadenza fissa e inviano segnali o alert quando una condizione è vera — anche a scheda chiusa. Gli agent sono worker AI con harness completo (modello, memoria, skill, tool, conoscenza, trigger) che ragionano in un loop di tool e agiscono. Copilot ti aiuta a costruire e organizzare il workspace stesso.",
+          q: "Che fine hanno fatto bot e agenti?",
+          a: "Sono diventati widget app: widget con un proprio backend cloud. Un widget app può eseguire job pianificati, inviare alert, ospitare agenti e team di agenti, pubblicare un’API HTTP, gestire un database e ricevere pagamenti, anche a scheda chiusa. Sopra c’è Copilot: fino a otto agenti in parallelo che cercano, creano widget e usano l’app per te, e chiedono prima di tutto ciò che conta.",
         },
         {
           q: "Quanto costa?",
-          a: "Free include il canvas completo di widget, libreria, sync cloud, 10 bot, 3 agent, accesso community e 100.000 crediti AI alla registrazione. Lite e Elite aggiungono crediti mensili, più automazione e aspetto premium — il checkout arriva presto. Vedi Piani per il confronto completo.",
+          a: "Free include il canvas completo, widget illimitati, sync cloud, accesso alla community, 10 backend per widget app (3 dei quali con AI) e 100.000 crediti AI alla registrazione. Ogni medaglia sbloccata ti regala altri crediti gratuiti man mano che costruisci. Lite (9,99 €/mese) ed Elite (69,99 €/mese) aggiungono crediti mensili, più backend e un aspetto premium. Vedi Piani per il confronto completo.",
         },
       ],
     },
     cta: {
       title: 'Costruisci il tuo primo widget nel prossimo minuto',
-      subtitle: 'L’anteprima è attiva e gratuita da provare. Nessuna registrazione, nessuna configurazione — basta descrivere ciò che vuoi vedere.',
+      subtitle: 'Apri l’anteprima, descrivi una cosa utile e mettila sul tuo canvas.',
       primary: 'Avvia Nexow',
       secondary: 'Esplora le funzionalità',
     },
