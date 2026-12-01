@@ -35,6 +35,7 @@ export const ru: SiteContent = {
     onThisPage: 'На этой странице',
     skipToContent: 'Перейти к содержимому',
   },
+    video: { play: 'Воспроизвести', pause: 'Пауза', soundOn: 'Включить звук', soundOff: 'Выключить звук', soon: 'Запись скоро появится' },
   footer: {
     tagline: 'Опишите, что вам нужно. Nexow превратит это в виджеты на холсте.',
     socialLabel: 'Соцсети',

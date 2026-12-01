@@ -35,6 +35,7 @@ export const tr = {
     onThisPage: 'Bu sayfada',
     skipToContent: 'İçeriğe atla',
   },
+    video: { play: 'Oynat', pause: 'Duraklat', soundOn: 'Sesi aç', soundOff: 'Sesi kapat', soon: 'Kayıt yakında' },
   footer: {
     tagline: 'Neye ihtiyacınız olduğunu anlatın. Nexow onu kanvas üzerinde widget’lara dönüştürür.',
     socialLabel: 'Sosyal',

@@ -9,6 +9,8 @@
  */
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
+import { useContent } from '../i18n/content';
+import { getLangFromUrl } from '../i18n/utils';
 
 interface Props {
   slug: string;
@@ -39,6 +41,7 @@ const {
 
 import { existsSync } from 'node:fs';
 
+const label = useContent(getLangFromUrl(Astro.url)).nav.video!;
 const base = `/video/${slug}`;
 // Until the recording is encoded into public/video, show an honest placeholder instead of a
 // broken player (and keep the build's emitted-asset check meaningful).
@@ -81,7 +84,7 @@ const shell = {
         role="img"
         aria-label={alt}
       >
-        Recording coming soon
+        {label.soon}
       </div>
     )}
     {recorded && (<video
@@ -105,16 +108,20 @@ const shell = {
       class="absolute bottom-3 right-3 hidden rounded-full border border-ink-900/10 bg-white/90 px-3 py-1.5 font-mono text-[0.65rem] text-ink-700 shadow-sm backdrop-blur dark:border-white/10 dark:bg-ink-950/80 dark:text-ink-200"
       aria-pressed="false"
       data-app-video-toggle
+      data-on={label.pause}
+      data-off={label.play}
     >
-      Pause
+      {label.pause}
     </button>}
     {recorded && sound && <button
       type="button"
       class="absolute bottom-3 left-3 hidden rounded-full border border-ink-900/10 bg-white/90 px-3 py-1.5 font-mono text-[0.65rem] text-ink-700 shadow-sm backdrop-blur dark:border-white/10 dark:bg-ink-950/80 dark:text-ink-200"
       aria-pressed="false"
       data-app-video-sound
+      data-on={label.soundOff}
+      data-off={label.soundOn}
     >
-      Sound on
+      {label.soundOn}
     </button>}
     <slot name="overlay" />
   </div>
@@ -155,7 +162,7 @@ const shell = {
           const off = v.dataset.paused !== '1';
           v.dataset.paused = off ? '1' : '0';
           btn.setAttribute('aria-pressed', String(off));
-          btn.textContent = off ? 'Play' : 'Pause';
+          btn.textContent = (off ? btn.dataset.off : btn.dataset.on) ?? '';
           if (off) v.pause();
           else void v.play().catch(() => {});
         });
@@ -165,7 +172,7 @@ const shell = {
         snd.addEventListener('click', () => {
           v.muted = !v.muted;
           snd.setAttribute('aria-pressed', String(!v.muted));
-          snd.textContent = v.muted ? 'Sound on' : 'Sound off';
+          snd.textContent = (v.muted ? snd.dataset.off : snd.dataset.on) ?? '';
           if (!v.muted && v.paused) void v.play().catch(() => {});
         });
       }

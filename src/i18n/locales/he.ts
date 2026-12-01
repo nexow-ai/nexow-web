@@ -35,6 +35,7 @@ export const he: SiteContent = {
     onThisPage: 'בעמוד זה',
     skipToContent: 'דילוג לתוכן',
   },
+    video: { play: 'הפעלה', pause: 'השהיה', soundOn: 'הפעלת סאונד', soundOff: 'השתקה', soon: 'ההקלטה בקרוב' },
   footer: {
     tagline: 'תארו מה אתם צריכים, ו-Nexow יהפוך את זה לווידג׳טים על קנבס.',
     socialLabel: 'רשתות חברתיות',

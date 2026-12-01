@@ -132,6 +132,14 @@ export interface LegalPageContent {
 /** Dedicated /community marketing page copy. */
 export interface CommunityPageContent {
   meta: { title: string; description: string };
+  /** Labels inside the decorative feed (`CommunityMock`) and research-board (`ResearchBoardMock`) mocks. */
+  mocks?: {
+    feed: { title: string; tag: string; shared: string; fork: string; typing: string; live: string; theme: string; install: string };
+    /** `tiles`: the four board tiles, in order (widget, YouTube brief, media clip, pinned post). */
+    board: { title: string; live: string; board: string; tiles: string[]; dashboard: string; open: string; streaming: string };
+    /** Badge under the marketplace purchase rail (`MarketplaceFlow`). */
+    rail: string;
+  };
   hero: {
     badge: string;
     titleLead: string;
@@ -531,6 +539,8 @@ export interface SiteContent {
     onThisPage?: string;
     /** Skip link in `Layout.astro`. */
     skipToContent?: string;
+    /** Recording controls and the not-yet-recorded placeholder in `AppVideo.astro`. */
+    video?: { play: string; pause: string; soundOn: string; soundOff: string; soon: string };
   };
   footer: {
     tagline: string;

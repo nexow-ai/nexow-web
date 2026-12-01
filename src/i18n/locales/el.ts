@@ -35,6 +35,7 @@ export const el = {
     onThisPage: 'Σε αυτή τη σελίδα',
     skipToContent: 'Μετάβαση στο περιεχόμενο',
   },
+    video: { play: 'Αναπαραγωγή', pause: 'Παύση', soundOn: 'Ενεργοποίηση ήχου', soundOff: 'Σίγαση', soon: 'Η εγγραφή έρχεται σύντομα' },
   footer: {
     tagline: 'Περιγράψτε τι χρειάζεστε. Το Nexow το μετατρέπει σε widget πάνω σε έναν καμβά.',
     socialLabel: 'Κοινωνικά δίκτυα',

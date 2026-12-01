@@ -35,6 +35,7 @@ export const uk: SiteContent = {
     onThisPage: 'На цій сторінці',
     skipToContent: 'Перейти до вмісту',
   },
+    video: { play: 'Відтворити', pause: 'Пауза', soundOn: 'Увімкнути звук', soundOff: 'Вимкнути звук', soon: 'Запис незабаром' },
   footer: {
     tagline: 'Опишіть, що вам потрібно. Nexow перетворить це на віджети на полотні.',
     socialLabel: 'Соцмережі',

@@ -35,6 +35,7 @@ export const pl = {
     onThisPage: 'Na tej stronie',
     skipToContent: 'Przejdź do treści',
   },
+    video: { play: 'Odtwórz', pause: 'Pauza', soundOn: 'Włącz dźwięk', soundOff: 'Wycisz', soon: 'Nagranie wkrótce' },
   footer: {
     tagline: 'Opisz, czego potrzebujesz. Nexow zamieni to w widżety na kanwie.',
     columns: [

@@ -35,6 +35,7 @@ export const fr: SiteContent = {
     onThisPage: 'Sur cette page',
     skipToContent: 'Aller au contenu',
   },
+    video: { play: 'Lecture', pause: 'Pause', soundOn: 'Activer le son', soundOff: 'Couper le son', soon: 'Enregistrement bientôt disponible' },
   footer: {
     tagline: 'Décrivez ce dont vous avez besoin. Nexow le transforme en widgets sur un canvas.',
     socialLabel: 'Réseaux sociaux',

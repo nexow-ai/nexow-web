@@ -35,6 +35,7 @@ export const ko: SiteContent = {
     onThisPage: '이 페이지에서',
     skipToContent: '본문으로 건너뛰기',
   },
+    video: { play: '재생', pause: '일시정지', soundOn: '소리 켜기', soundOff: '소리 끄기', soon: '녹화 영상 준비 중' },
   footer: {
     tagline: '필요한 것을 설명하면 Nexow가 캔버스 위의 위젯으로 만들어 줍니다.',
     socialLabel: '소셜',

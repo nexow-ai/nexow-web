@@ -35,6 +35,7 @@ export const ar: SiteContent = {
     onThisPage: 'في هذه الصفحة',
     skipToContent: 'تخطي إلى المحتوى',
   },
+    video: { play: 'تشغيل', pause: 'إيقاف مؤقت', soundOn: 'تشغيل الصوت', soundOff: 'كتم الصوت', soon: 'التسجيل قريباً' },
   footer: {
     tagline: 'صِف ما تحتاجه، ويحوّله Nexow إلى ودجات على لوحة.',
     socialLabel: 'التواصل الاجتماعي',

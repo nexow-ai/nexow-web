@@ -35,6 +35,7 @@ export const ja: SiteContent = {
     onThisPage: 'このページ内',
     skipToContent: '本文へスキップ',
   },
+    video: { play: '再生', pause: '一時停止', soundOn: 'サウンドオン', soundOff: 'サウンドオフ', soon: '録画は近日公開' },
   footer: {
     tagline: '必要なものを説明すれば、Nexow がキャンバス上のウィジェットにします。',
     socialLabel: 'ソーシャル',

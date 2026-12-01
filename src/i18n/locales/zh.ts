@@ -35,6 +35,7 @@ export const zh: SiteContent = {
     onThisPage: '本页目录',
     skipToContent: '跳到正文',
   },
+    video: { play: '播放', pause: '暂停', soundOn: '开启声音', soundOff: '关闭声音', soon: '录屏即将上线' },
   footer: {
     tagline: '描述你需要什么，Nexow 就把它变成画布上的组件。',
     socialLabel: '社交媒体',

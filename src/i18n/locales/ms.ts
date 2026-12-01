@@ -35,6 +35,7 @@ export const ms = {
     onThisPage: 'Di halaman ini',
     skipToContent: 'Langkau ke kandungan',
   },
+    video: { play: 'Main', pause: 'Jeda', soundOn: 'Hidupkan bunyi', soundOff: 'Matikan bunyi', soon: 'Rakaman akan datang' },
   footer: {
     tagline: 'Terangkan apa yang anda perlukan. Nexow menjadikannya widget pada kanvas.',
     socialLabel: 'Sosial',

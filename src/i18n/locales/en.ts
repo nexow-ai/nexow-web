@@ -40,6 +40,7 @@ export const en: SiteContent = {
     mobileNav: 'Mobile',
     onThisPage: 'On this page',
     skipToContent: 'Skip to content',
+    video: { play: 'Play', pause: 'Pause', soundOn: 'Sound on', soundOff: 'Sound off', soon: 'Recording coming soon' },
   },
   footer: {
     tagline: 'Describe what you need. Nexow turns it into widgets on a canvas.',
@@ -357,6 +358,28 @@ export const en: SiteContent = {
       title: 'Community — Nexow',
       description:
         'Nexow is a social workspace for makers: interactive posts, research boards, live dashboards, a USDC marketplace on Solana, and a coming DAO that lets the community steer the roadmap.',
+    },
+    mocks: {
+      feed: {
+        title: 'community · discover',
+        tag: 'feed',
+        shared: 'shared a widget',
+        fork: 'fork',
+        typing: 'typing a reply',
+        live: 'live',
+        theme: 'new theme in marketplace',
+        install: 'install',
+      },
+      board: {
+        title: 'board · research desk',
+        live: 'live',
+        board: 'Board',
+        tiles: ['widget · heatmap', 'yt · brief', 'media · clip', 'post · pinned'],
+        dashboard: 'dashboard',
+        open: 'open on canvas',
+        streaming: 'streaming · 4 widgets live',
+      },
+      rail: 'USDC · Solana · direct wallet transfer',
     },
     hero: {
       badge: 'Community',
