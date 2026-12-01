@@ -4,7 +4,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Başla',
-      badge: 'Yeni: Kwami sesi, bulut telefonlar ve backend’li widget’lar',
+      badge: 'Yeni: Nexow sesi, bulut telefonlar ve backend’li widget’lar',
       title: 'Siz anlatın.\nNexow yapsın.',
       subtitle:
         'Tek cümleyle canlı widget’lar, eksiksiz paneller ve yapay zekâ ajanları; tarayıcıdan masaüstünüze ve telefonunuza kadar sizi takip eden bir kanvasta.',
@@ -109,7 +109,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'Ajanlar',
       title: 'Siz dinlenirken çalışan bir ekip',
       subtitle:
-        'İşi Copilot, Kwami ve uygulama widget’ları yapar: arar, oluşturur, izler ve harekete geçer; önemli olan her şeyden önce size sorar.',
+        'İşi Copilot, Nexow ve uygulama widget’ları yapar: arar, oluşturur, izler ve harekete geçer; önemli olan her şeyden önce size sorar.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Kanvasta bir widget oluşurken aynı anda birkaç ajan çalıştıran Copilot',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Sesle Kwami',
-          body: '“Hey Kwami” deyin; uygulamayı ellerinizi kullanmadan yönetin, piyasalarınızda neyin hareket ettiğini sorun ya da onayladığınızda mesaj gönderin.',
-          alt: 'Sesli yardımcı Kwami, canlı 3B avatarıyla yanıt veriyor',
+          title: 'Sesle Nexow',
+          body: '“Hey Nexow” deyin; uygulamayı ellerinizi kullanmadan yönetin, piyasalarınızda neyin hareket ettiğini sorun ya da onayladığınızda mesaj gönderin.',
+          alt: 'Sesli yardımcı Nexow, canlı 3B avatarıyla yanıt veriyor',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS ve Android',
-          body: 'Widget’larınız ana ekranda ve kilit ekranında; Widget Store, Kwami ve mesajlarla birlikte yerel bir uygulama.',
+          body: 'Widget’larınız ana ekranda ve kilit ekranında; Widget Store, Nexow ve mesajlarla birlikte yerel bir uygulama.',
           points: ['Ana ekran ve kilit ekranı widget’ları', 'Herhangi bir uygulamadan doğrudan bir panoya paylaşın'],
           cta: 'Mobil uygulamayı görün',
           alt: 'Nexow mobil uygulaması',
@@ -176,7 +176,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'Telefon ekranında uygulamalar gibi dizilmiş widget’lar',
         'Puanları ve kurulum sayılarıyla Widget Store',
-        'Canlı 3B avatarıyla konuşan Kwami',
+        'Canlı 3B avatarıyla konuşan Nexow',
         'Gruplar ve sohbetlerle mesajlar',
         'Mesaj göndermeden önce soran Copilot',
       ],
@@ -196,7 +196,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'Özellikler — Nexow',
       description:
-        'Nexow’un tüm özellikleri tek bir 3B turda: yapay zekânın oluşturduğu widget’lar, canlı kanvas, Copilot ve Kwami, botlar ve ajanlar, bağlantılar, topluluk, pazaryeri ve her ekran için uygulamalar.',
+        'Nexow’un tüm özellikleri tek bir 3B turda: yapay zekânın oluşturduğu widget’lar, canlı kanvas, Copilot ve Nexow, botlar ve ajanlar, bağlantılar, topluluk, pazaryeri ve her ekran için uygulamalar.',
     },
     hero: {
       badge: 'Özellikler',
@@ -363,7 +363,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'Ajanlar',
-        body: 'Siz sekmeyi kapattıktan sonra da çalışmaya devam eden Copilot, Kwami, botlar ve ajanlar.',
+        body: 'Siz sekmeyi kapattıktan sonra da çalışmaya devam eden Copilot, Nexow, botlar ve ajanlar.',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Sesle Kwami',
-            body: '“Hey Kwami” deyin; uygulamayı ellerinizi kullanmadan yönetin, piyasalarınızda neyin hareket ettiğini sorun ya da onayladığınızda mesaj gönderin.',
+            title: 'Sesle Nexow',
+            body: '“Hey Nexow” deyin; uygulamayı ellerinizi kullanmadan yönetin, piyasalarınızda neyin hareket ettiğini sorun ya da onayladığınızda mesaj gönderin.',
             steps: [
-              { title: '“Hey Kwami” deyin', body: 'Kwami dinler ve sesli yanıt verir.', at: [50, 50] },
+              { title: '“Hey Nexow” deyin', body: 'Nexow dinler ve sesli yanıt verir.', at: [50, 50] },
               { title: 'Verilerinizi sorun', body: 'Widget’larınızı ve bağlantılarınızı okur.', at: [50, 25] },
               { title: 'Eller serbest kontrol', body: 'Onayladıktan sonra ekran açar ve mesaj gönderir.', at: [50, 91] },
             ],

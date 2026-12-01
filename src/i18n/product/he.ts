@@ -4,7 +4,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'התחלה',
-      badge: 'חדש: Kwami בקול, טלפונים בענן וווידג׳טים עם בקאנד',
+      badge: 'חדש: Nexow בקול, טלפונים בענן וווידג׳טים עם בקאנד',
       title: 'תארו את זה.\nNexow בונה את זה.',
       subtitle:
         'ווידג׳טים חיים, דשבורדים שלמים וסוכני AI ממשפט אחד, על קנבס שהולך איתכם מהדפדפן למחשב ולטלפון.',
@@ -109,7 +109,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'סוכנים',
       title: 'צוות שעובד גם כשאתם לא',
       subtitle:
-        'Copilot, Kwami וווידג׳טי אפליקציה עושים את העבודה: מחפשים, בונים, עוקבים ופועלים, ושואלים לפני כל דבר חשוב.',
+        'Copilot, Nexow וווידג׳טי אפליקציה עושים את העבודה: מחפשים, בונים, עוקבים ופועלים, ושואלים לפני כל דבר חשוב.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Copilot מריץ כמה סוכנים בבת אחת בזמן שווידג׳ט נבנה על הקנבס',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, בקול',
-          body: 'אמרו “Hey Kwami” כדי להפעיל את האפליקציה בלי ידיים, לשאול מה זז בשווקים שלכם או לשלוח הודעה אחרי שתאשרו.',
-          alt: 'Kwami, המלווה הקולי, עונה עם אווטאר תלת-ממדי חי',
+          title: 'Nexow, בקול',
+          body: 'אמרו “Hey Nexow” כדי להפעיל את האפליקציה בלי ידיים, לשאול מה זז בשווקים שלכם או לשלוח הודעה אחרי שתאשרו.',
+          alt: 'Nexow, המלווה הקולי, עונה עם אווטאר תלת-ממדי חי',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS ו-Android',
-          body: 'אפליקציה נייטיב עם הווידג׳טים שלכם במסך הבית ובמסך הנעילה, חנות הווידג׳טים, Kwami והודעות.',
+          body: 'אפליקציה נייטיב עם הווידג׳טים שלכם במסך הבית ובמסך הנעילה, חנות הווידג׳טים, Nexow והודעות.',
           points: ['ווידג׳טים במסך הבית ובמסך הנעילה', 'שתפו מכל אפליקציה ישר ללוח'],
           cta: 'הכירו את אפליקציית המובייל',
           alt: 'אפליקציית המובייל של Nexow',
@@ -176,7 +176,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'ווידג׳טים מסודרים על מסך הטלפון, כמו אפליקציות',
         'חנות הווידג׳טים עם דירוגים והתקנות',
-        'Kwami מדבר, עם אווטאר תלת-ממדי חי',
+        'Nexow מדבר, עם אווטאר תלת-ממדי חי',
         'הודעות עם קבוצות וצ׳אטים',
         'Copilot שואל לפני שהוא שולח הודעה',
       ],
@@ -196,7 +196,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'תכונות — Nexow',
       description:
-        'כל התכונות של Nexow בסיור תלת-ממדי אחד: ווידג׳טים שנבנים ב-AI, הקנבס החי, Copilot ו-Kwami, בוטים וסוכנים, חיבורים, קהילה, מרקטפלייס ואפליקציות לכל מסך.',
+        'כל התכונות של Nexow בסיור תלת-ממדי אחד: ווידג׳טים שנבנים ב-AI, הקנבס החי, Copilot ו-Nexow, בוטים וסוכנים, חיבורים, קהילה, מרקטפלייס ואפליקציות לכל מסך.',
     },
     hero: {
       badge: 'תכונות',
@@ -363,7 +363,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'סוכנים',
-        body: 'Copilot, Kwami, בוטים וסוכנים שממשיכים לעבוד אחרי שסגרתם את הלשונית.',
+        body: 'Copilot, Nexow, בוטים וסוכנים שממשיכים לעבוד אחרי שסגרתם את הלשונית.',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, בקול',
-            body: 'אמרו “Hey Kwami” כדי להפעיל את האפליקציה בלי ידיים, לשאול מה זז בשווקים שלכם או לשלוח הודעה אחרי שתאשרו.',
+            title: 'Nexow, בקול',
+            body: 'אמרו “Hey Nexow” כדי להפעיל את האפליקציה בלי ידיים, לשאול מה זז בשווקים שלכם או לשלוח הודעה אחרי שתאשרו.',
             steps: [
-              { title: 'אמרו “Hey Kwami”', body: 'Kwami מקשיב ועונה בקול.', at: [50, 50] },
+              { title: 'אמרו “Hey Nexow”', body: 'Nexow מקשיב ועונה בקול.', at: [50, 50] },
               { title: 'שאלו על הנתונים שלכם', body: 'הוא קורא את הווידג׳טים והחיבורים שלכם.', at: [50, 25] },
               { title: 'שליטה בלי ידיים', body: 'פותח מסכים ושולח הודעות אחרי שאישרתם.', at: [50, 91] },
             ],

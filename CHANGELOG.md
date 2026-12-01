@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.11.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.11.0...v1.11.1-dev.1) (2026-12-01)
+
+
+### Features
+
+* **footer:** add a "Built by nexow.studio" credit link ([b7dd419](https://github.com/nexow-ai/nexow-web/commit/b7dd419b6d21061880c1ed0b5422c7ae6f4cf689))
+* **i18n:** call the voice companion Nexow instead of Kwami ([aedb741](https://github.com/nexow-ai/nexow-web/commit/aedb741f6b6a17062eed2af0f494ba828177b5d4))
+
 # [1.11.0](https://github.com/nexow-ai/nexow-web/compare/v1.10.0...v1.11.0) (2026-12-01)
 
 

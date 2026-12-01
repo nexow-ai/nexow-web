@@ -27,7 +27,7 @@ export const SHOTS = [
     seconds: 15,
     steps: ['prompt:Research what moved crypto markets today and build a widget that tracks it', 'wait:build'],
   },
-  { slug: 'home-kwami', surface: 'web', route: '/?copilot=kwami', seconds: 10, steps: ['wait:6'] },
+  { slug: 'home-voice', surface: 'web', route: '/?copilot=kwami', seconds: 10, steps: ['wait:6'] },
   { slug: 'home-appwidget', surface: 'web', route: '/widgets', seconds: 10, steps: ['open:app-widget-backend'] },
   { slug: 'home-cloud', surface: 'web', route: '/', seconds: 12, steps: ['insert:pc', 'wait:stream'] },
   { slug: 'home-web', surface: 'web', route: '/community', seconds: 10, steps: ['scroll:feed', 'scroll:feed'] },
@@ -256,7 +256,7 @@ export const SHOTS = [
   ].map(([id, route, steps]) => ({ slug: `features-${id}`, surface: 'web', route, seconds: 10, steps })),
   ...[
     ['copilot', '/copilot', ['prompt:Research what moved crypto markets today', 'wait:build']],
-    ['kwami', '/?copilot=kwami', ['wait:6']],
+    ['voice', '/?copilot=kwami', ['wait:6']],
     ['chats', '/messages', ['open:first-chat']],
     ['marketplace', '/marketplace', ['scroll:store']],
     ['apps', '/', ['home-widget', 'share']],

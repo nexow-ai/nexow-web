@@ -165,7 +165,7 @@ export const en: SiteContent = {
   landing: {
     hero: {
       rail: 'Start',
-      badge: 'New: Kwami voice, cloud phones and widgets with a backend',
+      badge: 'New: Nexow voice, cloud phones and widgets with a backend',
       title: 'Describe it.\nNexow builds it.',
       subtitle:
         'Live widgets, whole dashboards and AI agents from one sentence, on a canvas that follows you from the browser to your desktop and your phone.',
@@ -270,7 +270,7 @@ export const en: SiteContent = {
       eyebrow: 'Agents',
       title: 'A crew that works while you don’t',
       subtitle:
-        'Copilot, Kwami and app widgets do the work: they search, build, watch and act, and ask before anything that counts.',
+        'Copilot, Nexow and app widgets do the work: they search, build, watch and act, and ask before anything that counts.',
       tiles: [
         {
           id: 'copilot',
@@ -280,11 +280,11 @@ export const en: SiteContent = {
           alt: 'Copilot running several agents at once while a widget builds on the canvas',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, by voice',
-          body: 'Say “Hey Kwami” to run the app hands-free, ask what moved in your markets, or send a message once you confirm.',
-          alt: 'Kwami, the voice companion, answering with a live 3D avatar',
+          title: 'Nexow, by voice',
+          body: 'Say “Hey Nexow” to run the app hands-free, ask what moved in your markets, or send a message once you confirm.',
+          alt: 'Nexow, the voice companion, answering with a live 3D avatar',
         },
         {
           id: 'appwidget',
@@ -327,7 +327,7 @@ export const en: SiteContent = {
         {
           id: 'mobile',
           title: 'iOS and Android',
-          body: 'A native app with your widgets on the home and lock screen, the Widget Store, Kwami and messages.',
+          body: 'A native app with your widgets on the home and lock screen, the Widget Store, Nexow and messages.',
           points: ['Home-screen and lock-screen widgets', 'Share from any app straight to a board'],
           cta: 'See the mobile app',
           alt: 'The Nexow mobile app',
@@ -337,7 +337,7 @@ export const en: SiteContent = {
       phoneScreens: [
         'Widgets arranged on a phone screen, like apps',
         'The Widget Store with ratings and installs',
-        'Kwami speaking, with a live 3D avatar',
+        'Nexow speaking, with a live 3D avatar',
         'Messages with groups and chats',
         'Copilot asking before it sends a message',
       ],
@@ -808,7 +808,7 @@ export const en: SiteContent = {
     meta: {
       title: 'Features — Nexow',
       description:
-        'Every Nexow feature in one 3D tour: AI-built widgets, the live canvas, Copilot and Kwami, bots and agents, connections, community, marketplace and apps for every screen.',
+        'Every Nexow feature in one 3D tour: AI-built widgets, the live canvas, Copilot and Nexow, bots and agents, connections, community, marketplace and apps for every screen.',
     },
     hero: {
       badge: 'Features',
@@ -975,7 +975,7 @@ export const en: SiteContent = {
       {
         id: 'agents',
         title: 'Agents',
-        body: 'Copilot, Kwami, bots and agents that keep working after you close the tab.',
+        body: 'Copilot, Nexow, bots and agents that keep working after you close the tab.',
         items: [
           {
             id: 'copilot',
@@ -990,14 +990,14 @@ export const en: SiteContent = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, by voice',
-            body: 'Say “Hey Kwami” to run the app hands-free, ask what moved in your markets, or send a message once you confirm.',
+            title: 'Nexow, by voice',
+            body: 'Say “Hey Nexow” to run the app hands-free, ask what moved in your markets, or send a message once you confirm.',
             steps: [
-              { title: 'Say “Hey Kwami”', body: 'Kwami listens and answers out loud.', at: [50, 50] },
+              { title: 'Say “Hey Nexow”', body: 'Nexow listens and answers out loud.', at: [50, 50] },
               { title: 'Ask about your data', body: 'It reads your widgets and connections.', at: [50, 25] },
               { title: 'Hands-free control', body: 'Open screens and send messages after you confirm.', at: [50, 91] },
             ],
@@ -1983,11 +1983,11 @@ export const en: SiteContent = {
   },
   surfacePages: {
     web: {
-      summary: 'Prompt-to-widget builds, wires, 90+ connectors, Copilot and Kwami, bots, a marketplace and live collaboration.',
+      summary: 'Prompt-to-widget builds, wires, 90+ connectors, Copilot and Nexow, bots, a marketplace and live collaboration.',
       meta: {
         title: 'Nexow for web — Describe it, see it built, run it live',
         description:
-          'The full Nexow web app on a free-form canvas: prompt-to-widget builds, wires, 90+ connectors, Copilot and Kwami voice, bots, cloud machines, a marketplace and live collaboration.',
+          'The full Nexow web app on a free-form canvas: prompt-to-widget builds, wires, 90+ connectors, Copilot and Nexow voice, bots, cloud machines, a marketplace and live collaboration.',
       },
       hero: {
         badge: 'Web app',
@@ -2073,16 +2073,16 @@ export const en: SiteContent = {
           id: 'copilot',
           icon: 'sparkles',
           eyebrow: 'Talk to it',
-          title: 'Copilot and Kwami run the app for you',
-          body: 'Ask Copilot to search the web, read your connections, build widgets or rearrange a screen. Turn on Kwami, a 3D voice companion, and drive the whole app hands-free.',
+          title: 'Copilot and Nexow run the app for you',
+          body: 'Ask Copilot to search the web, read your connections, build widgets or rearrange a screen. Turn on Nexow, a 3D voice companion, and drive the whole app hands-free.',
           points: [
             'Fast, balanced and deep reasoning modes.',
-            '“Hey Kwami” wake word, spoken confirmations and a live conversation tree.',
+            '“Hey Nexow” wake word, spoken confirmations and a live conversation tree.',
             'Connect Claude Code, Codex or Cursor to your workspace over MCP.',
           ],
           video: {
             slug: 'web-copilot',
-            alt: 'Kwami, the voice companion, with its live avatar and voice settings, in the Abyss theme',
+            alt: 'Nexow, the voice companion, with its live avatar and voice settings, in the Abyss theme',
             caption: 'Say it, and the app does it.',
           },
         },
@@ -2218,15 +2218,15 @@ export const en: SiteContent = {
           icon: 'lock',
           eyebrow: 'Permissions',
           title: 'Mic, camera and screen, scoped to Nexow',
-          body: 'Voice with Kwami, camera bubbles and screen capture need real device access. The desktop app grants those to Nexow only, so everything else stays out of reach.',
+          body: 'Voice with Nexow, camera bubbles and screen capture need real device access. The desktop app grants those to Nexow only, so everything else stays out of reach.',
           points: [
-            'Microphone for voice and the Kwami wake word.',
+            'Microphone for voice and the Nexow wake word.',
             'Screen capture for recordings up to 10 minutes.',
             'Native notifications for alerts and bot runs.',
           ],
           video: {
             slug: 'desktop-permissions',
-            alt: 'Talking to Kwami, the voice companion, from the desktop app',
+            alt: 'Talking to Nexow, the voice companion, from the desktop app',
             caption: 'Voice and capture work without extra setup.',
           },
         },

@@ -4,7 +4,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'スタート',
-      badge: '新登場：Kwami の音声、クラウドスマホ、バックエンド付きウィジェット',
+      badge: '新登場：Nexow の音声、クラウドスマホ、バックエンド付きウィジェット',
       title: '説明するだけ。\nNexow がつくる。',
       subtitle:
         'ひとことで、ライブウィジェットもダッシュボードまるごとも AI エージェントも。キャンバスはブラウザからデスクトップ、スマホまでついてきます。',
@@ -109,7 +109,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'エージェント',
       title: 'あなたが休む間も働くクルー',
       subtitle:
-        'Copilot、Kwami、アプリウィジェットが仕事を引き受けます。検索し、つくり、見張り、実行する。大事なことの前には必ず確認します。',
+        'Copilot、Nexow、アプリウィジェットが仕事を引き受けます。検索し、つくり、見張り、実行する。大事なことの前には必ず確認します。',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'キャンバス上でウィジェットがビルドされる間、複数のエージェントを同時に走らせる Copilot',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami を声で',
-          body: '「Hey Kwami」と話しかければ、ハンズフリーでアプリを操作したり、マーケットの動きを聞いたり、確認のうえメッセージを送ったりできます。',
-          alt: 'ライブの 3D アバターで答える音声コンパニオン Kwami',
+          title: 'Nexow を声で',
+          body: '「Hey Nexow」と話しかければ、ハンズフリーでアプリを操作したり、マーケットの動きを聞いたり、確認のうえメッセージを送ったりできます。',
+          alt: 'ライブの 3D アバターで答える音声コンパニオン Nexow',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS と Android',
-          body: 'ホーム画面とロック画面にウィジェットを置けるネイティブアプリ。ウィジェットストア、Kwami、メッセージも。',
+          body: 'ホーム画面とロック画面にウィジェットを置けるネイティブアプリ。ウィジェットストア、Nexow、メッセージも。',
           points: ['ホーム画面・ロック画面のウィジェット', 'どのアプリからでもボードへ直接共有'],
           cta: 'モバイルアプリを見る',
           alt: 'Nexow モバイルアプリ',
@@ -176,7 +176,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'アプリのようにスマホ画面に並んだウィジェット',
         '評価とインストール数が見えるウィジェットストア',
-        'ライブの 3D アバターで話す Kwami',
+        'ライブの 3D アバターで話す Nexow',
         'グループとチャットを備えたメッセージ',
         'メッセージ送信前に確認する Copilot',
       ],
@@ -196,7 +196,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: '機能 — Nexow',
       description:
-        'Nexow の全機能を 3D ツアーで：AI がつくるウィジェット、ライブキャンバス、Copilot と Kwami、ボットとエージェント、接続、コミュニティ、マーケットプレイス、そしてあらゆる画面向けのアプリ。',
+        'Nexow の全機能を 3D ツアーで：AI がつくるウィジェット、ライブキャンバス、Copilot と Nexow、ボットとエージェント、接続、コミュニティ、マーケットプレイス、そしてあらゆる画面向けのアプリ。',
     },
     hero: {
       badge: '機能',
@@ -363,7 +363,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'エージェント',
-        body: 'Copilot、Kwami、ボット、エージェントが、タブを閉じても働き続けます。',
+        body: 'Copilot、Nexow、ボット、エージェントが、タブを閉じても働き続けます。',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami を声で',
-            body: '「Hey Kwami」と話しかければ、ハンズフリーでアプリを操作したり、マーケットの動きを聞いたり、確認のうえメッセージを送ったりできます。',
+            title: 'Nexow を声で',
+            body: '「Hey Nexow」と話しかければ、ハンズフリーでアプリを操作したり、マーケットの動きを聞いたり、確認のうえメッセージを送ったりできます。',
             steps: [
-              { title: '「Hey Kwami」と言う', body: 'Kwami が聞き取り、声で答えます。', at: [50, 50] },
+              { title: '「Hey Nexow」と言う', body: 'Nexow が聞き取り、声で答えます。', at: [50, 50] },
               { title: 'データについて聞く', body: 'ウィジェットや接続の内容を読み取ります。', at: [50, 25] },
               { title: 'ハンズフリー操作', body: '確認のうえ、スクリーンを開いたりメッセージを送ったり。', at: [50, 91] },
             ],
