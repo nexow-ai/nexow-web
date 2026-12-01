@@ -2,6 +2,40 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.10.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.10.0...v1.10.1-dev.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **home:** break long hero title words instead of overflowing on narrow phones ([d95d924](https://github.com/nexow-ai/nexow-web/commit/d95d924becbd8ef76b005ac119637381f264ebce))
+
+# [1.10.0](https://github.com/nexow-ai/nexow-web/compare/v1.9.0...v1.10.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* **features:** fit the 3D tour to phones and landscape screens ([c653dac](https://github.com/nexow-ai/nexow-web/commit/c653dac7914b961853c2d0a95fd73442e608be27))
+* **header:** invert the site header over the dark 3D feature tour ([b545b20](https://github.com/nexow-ai/nexow-web/commit/b545b2084e9689c49b55889c8e62e85e606a0040))
+* **home:** scale the hero title down on narrow phones ([7474c7b](https://github.com/nexow-ai/nexow-web/commit/7474c7bca04d661fd92d1467f94ec9d12b71cc9e))
+* **i18n:** bring the home FAQ and closing CTA up to date in every locale ([2ef7d89](https://github.com/nexow-ai/nexow-web/commit/2ef7d89afb15f6f6eb930c4b518d0a8a49f4dd06))
+* **i18n:** repair misplaced keys that broke the locale objects ([dd26466](https://github.com/nexow-ai/nexow-web/commit/dd26466386f016fb01db53e803c6bc9659f13116))
+* **i18n:** restore the app links in every locale's footer ([f4594ac](https://github.com/nexow-ai/nexow-web/commit/f4594ac27eee1ebef78cbdae7e8872d2ca7bcd90))
+* **i18n:** sync the NXW rewards copy with English ([b5eb280](https://github.com/nexow-ai/nexow-web/commit/b5eb28064258ce798ab50642001e5f5fa4fed309))
+* **i18n:** translate the community page natively in every locale ([585a526](https://github.com/nexow-ai/nexow-web/commit/585a526609707ef180af88cb13af3547f8a6ea79))
+* **pages:** make the web/desktop/mobile switcher clickable ([a15c24a](https://github.com/nexow-ai/nexow-web/commit/a15c24a5058f6b77dcff05c88f753e4d94d22bbd))
+* **scripts:** never upscale captures when encoding clips ([ef578c8](https://github.com/nexow-ai/nexow-web/commit/ef578c86858eaa0f199387a4053d2536f532306d))
+
+
+### Features
+
+* **home:** add an FX desk tab to the canvas section ([4ca316f](https://github.com/nexow-ai/nexow-web/commit/4ca316fad393707b9b8fac7ea46a8579225f6274))
+* **home:** lead the canvas tabs with the quant desk and crypto market ([5c1a4d4](https://github.com/nexow-ai/nexow-web/commit/5c1a4d401ac78590a84c87dd1e1fd590bc54843c))
+* **home:** lead the canvas tabs with world events and rename the quant desk ([89765de](https://github.com/nexow-ai/nexow-web/commit/89765de6dd7bdfef87fb40e0da536d3376e5d5ad))
+* **home:** play a quant trading dashboard clip in the hero stage ([11148ff](https://github.com/nexow-ai/nexow-web/commit/11148ffeadec78981500e0aabff0519451e75992))
+* **home:** rotate the canvas tabs every 3 seconds with a progress bar ([195980d](https://github.com/nexow-ai/nexow-web/commit/195980de47d4886b4a8b0c16b8610b317352ffee))
+* **i18n:** move hardcoded page labels into the content files ([d5edbc0](https://github.com/nexow-ai/nexow-web/commit/d5edbc04dac157024b1866bbd67e08ac9013e325))
+* **i18n:** translate the home landing and the features tour into every locale ([da797f6](https://github.com/nexow-ai/nexow-web/commit/da797f6499b4cd39500ac407d91dc3a2434f5583))
+
 ## [1.9.1-dev.4](https://github.com/nexow-ai/nexow-web/compare/v1.9.1-dev.3...v1.9.1-dev.4) (2026-12-01)
 
 
