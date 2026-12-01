@@ -37,10 +37,10 @@ export const pl: { landing: LandingCopy; features: FeaturesCopy } = {
         'Przeciągaj, skaluj, grupuj i łącz widżety. Szkicuj obok nich na białej tablicy. Zaproś zespół i patrz, jak poruszają się ich kursory.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Analiza ilościowa',
-          caption: 'Przepływ zleceń, zmienność implikowana, monitor ryzyka i kalendarz ekonomiczny na jednym ekranie.',
-          alt: 'Stanowisko analizy ilościowej: wykres footprint przepływu zleceń, monitor korelacji i ryzyka, panel zmienności implikowanej i kalendarz ekonomiczny',
+          id: 'world-events',
+          label: 'Wydarzenia na świecie',
+          caption: 'Każdy zamach, bitwa, trzęsienie ziemi i tsunami od 2000 roku na globusie 3D — ze Street View i historią z Wikipedii o jedno kliknięcie.',
+          alt: 'Globus 3D z wydarzeniami na świecie od 2000 roku: wyszukiwanie Izraela, przybliżenie jego wydarzeń, potem karta masakry paschalnej, jej Street View i podsumowanie z Wikipedii',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const pl: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Panel forex na danych OANDA: stan konta, wykres złota na żywo, mapa cieplna stóp zwrotu walut, metali, energii i indeksów, indeks siły walut, powierzchnia korelacji 3D, lista obserwowanych i otwarte pozycje',
         },
         {
+          id: 'quant-desk',
+          label: 'Dashboard tradingowy',
+          caption: 'Przepływ zleceń, zmienność implikowana, monitor ryzyka i kalendarz ekonomiczny na jednym ekranie.',
+          alt: 'Stanowisko analizy ilościowej: wykres footprint przepływu zleceń, monitor korelacji i ryzyka, panel zmienności implikowanej i kalendarz ekonomiczny',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Kontrakty perpetual',
+          caption: 'Głębokość arkusza zleceń, kontrakty perpetual na Hyperliquid i spread BTC na pięciu giełdach.',
+          alt: 'Panel kontraktów perpetual: głębokość arkusza zleceń z taśmą transakcji na żywo, perpy Hyperliquid z fundingiem i open interest oraz wykres spreadu między giełdami',
+        },
+        {
           id: 'crypto-market',
           label: 'Rynek krypto',
           caption: 'Heatmapa 50 największych kryptowalut na żywo, wskaźnik Fear & Greed, podaż stablecoinów i panel tokenów Solany.',
           alt: 'Ekran rynku krypto: heatmapa 50 największych kryptowalut, wskaźnik Fear & Greed, podaż stablecoinów i panel tokenów Jupiter',
-        },
-        {
-          id: 'world-events',
-          label: 'Wydarzenia na świecie',
-          caption: 'Każdy zamach, bitwa, trzęsienie ziemi i tsunami od 2000 roku na globusie 3D — ze Street View i historią z Wikipedii o jedno kliknięcie.',
-          alt: 'Globus 3D z wydarzeniami na świecie od 2000 roku: wyszukiwanie Izraela, przybliżenie jego wydarzeń, potem karta masakry paschalnej, jej Street View i podsumowanie z Wikipedii',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const pl: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Pogoda i niebo',
           caption: 'Prognoza, jakość powietrza, owal zorzy, złota godzina i Księżyc — wszystko na żywo.',
           alt: 'Ekran pogody i nieba: widżety prognozy, jakości powietrza, owalu zorzy, złotej godziny i fazy Księżyca',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Kontrakty perpetual',
-          caption: 'Głębokość arkusza zleceń, kontrakty perpetual na Hyperliquid i spread BTC na pięciu giełdach.',
-          alt: 'Panel kontraktów perpetual: głębokość arkusza zleceń z taśmą transakcji na żywo, perpy Hyperliquid z fundingiem i open interest oraz wykres spreadu między giełdami',
         },
         {
           id: 'personal-finance',

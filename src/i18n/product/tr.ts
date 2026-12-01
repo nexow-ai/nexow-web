@@ -37,10 +37,10 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
         'Widget’ları sürükleyin, boyutlandırın, gruplayın ve birbirine bağlayın. Yanlarındaki beyaz tahtada çizim yapın. Ekibinizi davet edin ve imleçlerinin hareket ettiğini görün.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Kantitatif masa',
-          caption: 'Emir akışı, örtük volatilite, risk monitörü ve ekonomik takvim tek ekranda.',
-          alt: 'Kantitatif masa: emir akışı footprint grafiği, korelasyon ve risk monitörü, örtük volatilite paneli ve ekonomik takvim',
+          id: 'world-events',
+          label: 'Dünya olayları',
+          caption: '2000’den bu yana her saldırı, çatışma, deprem ve tsunami 3B bir küre üzerinde; Street View ve Wikipedia’daki hikâyesi bir tık ötede.',
+          alt: '2000’den bu yana dünya olaylarını gösteren 3B küre: İsrail araması, olaylarına yakınlaşma, ardından Fısıh katliamı kartı, Street View görünümü ve Wikipedia özeti',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'OANDA verileriyle bir FX masası: hesap durumu, canlı altın grafiği, döviz, metal, enerji ve endekslerde getiri ısı haritası, döviz gücü endeksi, 3B korelasyon yüzeyi, izleme listesi ve açık pozisyonlar',
         },
         {
+          id: 'quant-desk',
+          label: 'Alım satım paneli',
+          caption: 'Emir akışı, örtük volatilite, risk monitörü ve ekonomik takvim tek ekranda.',
+          alt: 'Kantitatif masa: emir akışı footprint grafiği, korelasyon ve risk monitörü, örtük volatilite paneli ve ekonomik takvim',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perp masası',
+          caption: 'Emir defteri derinliği, Hyperliquid perp’leri ve beş borsadaki BTC makası.',
+          alt: 'Bir vadeli işlem masası: canlı işlem akışıyla emir defteri derinliği, funding ve açık pozisyonla Hyperliquid perp’leri ve borsalar arası makas grafiği',
+        },
+        {
           id: 'crypto-market',
           label: 'Kripto piyasası',
           caption: 'İlk 50 coin’in canlı ısı haritası, Fear & Greed göstergesi, stablecoin arzı ve bir Solana token masası.',
           alt: 'Kripto piyasası ekranı: ilk 50 coin’in ısı haritası, Fear & Greed göstergesi, stablecoin arzı ve bir Jupiter token masası',
-        },
-        {
-          id: 'world-events',
-          label: 'Dünya olayları',
-          caption: '2000’den bu yana her saldırı, çatışma, deprem ve tsunami 3B bir küre üzerinde; Street View ve Wikipedia’daki hikâyesi bir tık ötede.',
-          alt: '2000’den bu yana dünya olaylarını gösteren 3B küre: İsrail araması, olaylarına yakınlaşma, ardından Fısıh katliamı kartı, Street View görünümü ve Wikipedia özeti',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Hava ve gökyüzü',
           caption: 'Hava tahmini, hava kalitesi, kutup ışığı ovali, altın saat ve ay; hepsi canlı.',
           alt: 'Hava ve gökyüzü ekranı: hava tahmini, hava kalitesi, kutup ışığı ovali, altın saat ve ay evresi widget’ları',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Perp masası',
-          caption: 'Emir defteri derinliği, Hyperliquid perp’leri ve beş borsadaki BTC makası.',
-          alt: 'Bir vadeli işlem masası: canlı işlem akışıyla emir defteri derinliği, funding ve açık pozisyonla Hyperliquid perp’leri ve borsalar arası makas grafiği',
         },
         {
           id: 'personal-finance',

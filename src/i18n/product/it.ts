@@ -37,10 +37,10 @@ export const it: { landing: LandingCopy; features: FeaturesCopy } = {
         'Trascina, ridimensiona, raggruppa e collega i widget. Fai schizzi sulla lavagna lì accanto. Invita il tuo team e guarda muoversi i loro cursori.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Desk quant',
-          caption: 'Order flow, volatilità implicita, un monitor del rischio e il calendario economico in un’unica schermata.',
-          alt: 'Un desk quant: un grafico footprint dell’order flow, un monitor di correlazione e rischio, un pannello di volatilità implicita e un calendario economico',
+          id: 'world-events',
+          label: 'Eventi nel mondo',
+          caption: 'Ogni attentato, battaglia, terremoto e tsunami dal 2000 su un globo 3D, con Street View e la voce di Wikipedia a un clic.',
+          alt: 'Un globo 3D degli eventi mondiali dal 2000: una ricerca su Israele, uno zoom sui suoi eventi, poi la scheda della strage di Pesach, la sua Street View e il riassunto di Wikipedia',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const it: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Un desk FX su dati OANDA: stato del conto, un grafico dell’oro live, una heatmap dei rendimenti su valute, metalli, energia e indici, un indice di forza delle valute, una superficie di correlazioni in 3D, una watchlist e le posizioni aperte',
         },
         {
+          id: 'quant-desk',
+          label: 'Dashboard di trading',
+          caption: 'Order flow, volatilità implicita, un monitor del rischio e il calendario economico in un’unica schermata.',
+          alt: 'Un desk quant: un grafico footprint dell’order flow, un monitor di correlazione e rischio, un pannello di volatilità implicita e un calendario economico',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Desk perp',
+          caption: 'Profondità dell’order book, perp di Hyperliquid e lo spread di BTC su cinque exchange.',
+          alt: 'Un desk di perpetual: profondità dell’order book con tape live, perp di Hyperliquid con funding e open interest, e un grafico dello spread tra exchange',
+        },
+        {
           id: 'crypto-market',
           label: 'Mercato crypto',
           caption: 'Una heatmap live delle prime 50 crypto, l’indicatore Fear & Greed, l’offerta di stablecoin e un desk di token Solana.',
           alt: 'Una schermata mercato crypto: una heatmap delle prime 50 crypto, un indicatore Fear & Greed, l’offerta di stablecoin e un desk di token Jupiter',
-        },
-        {
-          id: 'world-events',
-          label: 'Eventi nel mondo',
-          caption: 'Ogni attentato, battaglia, terremoto e tsunami dal 2000 su un globo 3D, con Street View e la voce di Wikipedia a un clic.',
-          alt: 'Un globo 3D degli eventi mondiali dal 2000: una ricerca su Israele, uno zoom sui suoi eventi, poi la scheda della strage di Pesach, la sua Street View e il riassunto di Wikipedia',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const it: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Meteo e cielo',
           caption: 'Previsioni, qualità dell’aria, ovale aurorale, golden hour e luna, tutto live.',
           alt: 'Una schermata meteo e cielo: widget di previsioni, qualità dell’aria, ovale aurorale, golden hour e fase lunare',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Desk perp',
-          caption: 'Profondità dell’order book, perp di Hyperliquid e lo spread di BTC su cinque exchange.',
-          alt: 'Un desk di perpetual: profondità dell’order book con tape live, perp di Hyperliquid con funding e open interest, e un grafico dello spread tra exchange',
         },
         {
           id: 'personal-finance',

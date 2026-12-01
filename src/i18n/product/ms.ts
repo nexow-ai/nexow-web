@@ -37,10 +37,10 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
         'Seret, ubah saiz, kumpulkan dan sambungkan widget. Lakar pada papan putih di sebelahnya. Jemput pasukan anda dan lihat kursor mereka bergerak.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Meja kuant',
-          caption: 'Aliran pesanan, volatiliti tersirat, pemantau risiko dan kalendar ekonomi dalam satu skrin.',
-          alt: 'Meja kuant: carta jejak aliran pesanan, pemantau korelasi dan risiko, panel volatiliti tersirat dan kalendar ekonomi',
+          id: 'world-events',
+          label: 'Peristiwa dunia',
+          caption: 'Setiap serangan, pertempuran, gempa bumi dan tsunami sejak 2000 pada glob 3D, dengan Street View dan kisah Wikipedia hanya sekali klik.',
+          alt: 'Glob 3D peristiwa dunia sejak 2000: carian Israel, zum ke peristiwanya, kemudian kad pembunuhan beramai-ramai Paskah Yahudi, Street View dan ringkasan Wikipedianya',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Meja FX dengan data OANDA: kesihatan akaun, carta emas langsung, peta haba pulangan merentas FX, logam, tenaga dan indeks, indeks kekuatan mata wang, permukaan korelasi 3D, senarai pantauan dan posisi terbuka',
         },
         {
+          id: 'quant-desk',
+          label: 'Papan pemuka dagangan',
+          caption: 'Aliran pesanan, volatiliti tersirat, pemantau risiko dan kalendar ekonomi dalam satu skrin.',
+          alt: 'Meja kuant: carta jejak aliran pesanan, pemantau korelasi dan risiko, panel volatiliti tersirat dan kalendar ekonomi',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Meja perp',
+          caption: 'Kedalaman buku pesanan, perp Hyperliquid dan spread BTC merentas lima bursa.',
+          alt: 'Meja kontrak kekal: kedalaman buku pesanan dengan pita langsung, perp Hyperliquid dengan kadar pembiayaan dan kedudukan terbuka, serta carta spread merentas bursa',
+        },
+        {
           id: 'crypto-market',
           label: 'Pasaran kripto',
           caption: 'Peta haba langsung 50 syiling teratas, tolok Fear & Greed, bekalan stablecoin dan meja token Solana.',
           alt: 'Skrin pasaran kripto: peta haba 50 syiling teratas, tolok Fear & Greed, bekalan stablecoin dan meja token Jupiter',
-        },
-        {
-          id: 'world-events',
-          label: 'Peristiwa dunia',
-          caption: 'Setiap serangan, pertempuran, gempa bumi dan tsunami sejak 2000 pada glob 3D, dengan Street View dan kisah Wikipedia hanya sekali klik.',
-          alt: 'Glob 3D peristiwa dunia sejak 2000: carian Israel, zum ke peristiwanya, kemudian kad pembunuhan beramai-ramai Paskah Yahudi, Street View dan ringkasan Wikipedianya',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Cuaca & langit',
           caption: 'Ramalan, kualiti udara, oval aurora, waktu keemasan dan bulan, semuanya langsung.',
           alt: 'Skrin cuaca dan langit: widget ramalan, kualiti udara, oval aurora, waktu keemasan dan fasa bulan',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Meja perp',
-          caption: 'Kedalaman buku pesanan, perp Hyperliquid dan spread BTC merentas lima bursa.',
-          alt: 'Meja kontrak kekal: kedalaman buku pesanan dengan pita langsung, perp Hyperliquid dengan kadar pembiayaan dan kedudukan terbuka, serta carta spread merentas bursa',
         },
         {
           id: 'personal-finance',

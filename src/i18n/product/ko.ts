@@ -37,10 +37,10 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
         '위젯을 드래그하고, 크기를 조절하고, 그룹으로 묶고, 서로 연결하세요. 바로 옆 화이트보드에 스케치하고, 팀을 초대해 커서가 움직이는 걸 지켜보세요.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: '퀀트 데스크',
-          caption: '주문 흐름, 내재 변동성, 리스크 모니터, 경제 캘린더를 한 화면에.',
-          alt: '퀀트 데스크: 주문 흐름 풋프린트 차트, 상관관계·리스크 모니터, 내재 변동성 패널, 경제 캘린더',
+          id: 'world-events',
+          label: '세계 사건',
+          caption: '2000년 이후의 모든 테러, 전투, 지진, 쓰나미를 3D 지구본 위에. Street View와 Wikipedia 이야기는 클릭 한 번이면 됩니다.',
+          alt: '2000년 이후 세계 사건을 담은 3D 지구본: 이스라엘 검색, 해당 사건으로 확대, 이어서 유월절 학살 카드와 그 Street View, Wikipedia 요약',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'OANDA 데이터로 만든 FX 데스크: 계좌 상태, 실시간 금 차트, 외환·금속·에너지·지수 수익률 히트맵, 통화 강도 지수, 3D 상관관계 곡면, 관심 종목, 보유 포지션',
         },
         {
+          id: 'quant-desk',
+          label: '트레이딩 대시보드',
+          caption: '주문 흐름, 내재 변동성, 리스크 모니터, 경제 캘린더를 한 화면에.',
+          alt: '퀀트 데스크: 주문 흐름 풋프린트 차트, 상관관계·리스크 모니터, 내재 변동성 패널, 경제 캘린더',
+        },
+        {
+          id: 'perp-desk',
+          label: '무기한 선물 데스크',
+          caption: '호가창 깊이, Hyperliquid 무기한 선물, 그리고 5개 거래소의 BTC 스프레드.',
+          alt: '무기한 선물 데스크: 실시간 체결 내역이 있는 호가창 깊이, 펀딩비와 미결제약정이 표시된 Hyperliquid 무기한 선물, 거래소 간 스프레드 차트',
+        },
+        {
           id: 'crypto-market',
           label: '암호화폐 시장',
           caption: '상위 50개 코인의 라이브 히트맵, 공포 & 탐욕 게이지, 스테이블코인 공급량, Solana 토큰 데스크.',
           alt: '암호화폐 시장 스크린: 상위 50개 코인 히트맵, 공포 & 탐욕 게이지, 스테이블코인 공급량, Jupiter 토큰 데스크',
-        },
-        {
-          id: 'world-events',
-          label: '세계 사건',
-          caption: '2000년 이후의 모든 테러, 전투, 지진, 쓰나미를 3D 지구본 위에. Street View와 Wikipedia 이야기는 클릭 한 번이면 됩니다.',
-          alt: '2000년 이후 세계 사건을 담은 3D 지구본: 이스라엘 검색, 해당 사건으로 확대, 이어서 유월절 학살 카드와 그 Street View, Wikipedia 요약',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
           label: '날씨 & 하늘',
           caption: '예보, 대기질, 오로라 오벌, 골든아워, 달까지 모두 실시간으로.',
           alt: '날씨와 하늘 스크린: 예보, 대기질, 오로라 오벌, 골든아워, 달의 위상 위젯',
-        },
-        {
-          id: 'perp-desk',
-          label: '무기한 선물 데스크',
-          caption: '호가창 깊이, Hyperliquid 무기한 선물, 그리고 5개 거래소의 BTC 스프레드.',
-          alt: '무기한 선물 데스크: 실시간 체결 내역이 있는 호가창 깊이, 펀딩비와 미결제약정이 표시된 Hyperliquid 무기한 선물, 거래소 간 스프레드 차트',
         },
         {
           id: 'personal-finance',

@@ -37,10 +37,10 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
         'Sleep, schaal, groepeer en koppel widgets aan elkaar. Schets ernaast op het whiteboard. Nodig je team uit en zie hun cursors bewegen.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Quantdesk',
-          caption: 'Orderflow, impliciete volatiliteit, een risicomonitor en de economische kalender op één scherm.',
-          alt: 'Een quantdesk: een orderflow-footprintgrafiek, een correlatie- en risicomonitor, een paneel met impliciete volatiliteit en een economische kalender',
+          id: 'world-events',
+          label: 'Wereldgebeurtenissen',
+          caption: 'Elke aanslag, veldslag, beving en tsunami sinds 2000 op een 3D-wereldbol, met Street View en het Wikipedia-verhaal op één klik afstand.',
+          alt: 'Een 3D-wereldbol met wereldgebeurtenissen sinds 2000: een zoekopdracht naar Israël, inzoomen op de gebeurtenissen daar, dan de kaart van het Pesach-bloedbad, de Street View ervan en de Wikipedia-samenvatting',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Een FX-desk op OANDA-data: accountstatus, een live goudgrafiek, een rendementsheatmap over valuta, metalen, energie en indices, een valutasterkte-index, een 3D-correlatieoppervlak, een watchlist en open posities',
         },
         {
+          id: 'quant-desk',
+          label: 'Tradingdashboard',
+          caption: 'Orderflow, impliciete volatiliteit, een risicomonitor en de economische kalender op één scherm.',
+          alt: 'Een quantdesk: een orderflow-footprintgrafiek, een correlatie- en risicomonitor, een paneel met impliciete volatiliteit en een economische kalender',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perpdesk',
+          caption: 'Orderboekdiepte, Hyperliquid-perps en de BTC-spread over vijf exchanges.',
+          alt: 'Een perpetualsdesk: orderboekdiepte met een live tape, Hyperliquid-perps met funding en open interest, en een spreadgrafiek over meerdere exchanges',
+        },
+        {
           id: 'crypto-market',
           label: 'Cryptomarkt',
           caption: 'Een live heatmap van de top 50 coins, de Fear & Greed-meter, het stablecoin-aanbod en een Solana-tokendesk.',
           alt: 'Een cryptomarktscherm: een heatmap van de top 50 coins, een Fear & Greed-meter, het stablecoin-aanbod en een Jupiter-tokendesk',
-        },
-        {
-          id: 'world-events',
-          label: 'Wereldgebeurtenissen',
-          caption: 'Elke aanslag, veldslag, beving en tsunami sinds 2000 op een 3D-wereldbol, met Street View en het Wikipedia-verhaal op één klik afstand.',
-          alt: 'Een 3D-wereldbol met wereldgebeurtenissen sinds 2000: een zoekopdracht naar Israël, inzoomen op de gebeurtenissen daar, dan de kaart van het Pesach-bloedbad, de Street View ervan en de Wikipedia-samenvatting',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Weer & lucht',
           caption: 'Weersverwachting, luchtkwaliteit, de poollichtovaal, het gouden uur en de maan, allemaal live.',
           alt: 'Een weer- en luchtscherm: widgets voor weersverwachting, luchtkwaliteit, poollichtovaal, gouden uur en maanfase',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Perpdesk',
-          caption: 'Orderboekdiepte, Hyperliquid-perps en de BTC-spread over vijf exchanges.',
-          alt: 'Een perpetualsdesk: orderboekdiepte met een live tape, Hyperliquid-perps met funding en open interest, en een spreadgrafiek over meerdere exchanges',
         },
         {
           id: 'personal-finance',

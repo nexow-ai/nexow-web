@@ -37,10 +37,10 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
         '拖动、缩放、分组，把组件连在一起。在旁边的白板上随手画。邀请团队，看着他们的光标移动。',
       tabs: [
         {
-          id: 'quant-desk',
-          label: '量化交易台',
-          caption: '订单流、隐含波动率、风险监控和经济日历，同屏呈现。',
-          alt: '量化交易台：订单流足迹图、相关性与风险监控、隐含波动率面板和经济日历',
+          id: 'world-events',
+          label: '世界大事',
+          caption: '2000 年以来的每一次袭击、战役、地震和海啸都在 3D 地球上，Street View 和 Wikipedia 上的来龙去脉一键可达。',
+          alt: '2000 年以来世界大事的 3D 地球：搜索以色列，放大到相关事件，再打开逾越节大屠杀卡片、它的 Street View 和 Wikipedia 摘要',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: '基于 OANDA 数据的外汇交易台：账户状态、黄金实时图表、外汇、金属、能源和指数的收益热力图、货币强弱指数、3D 相关性曲面、自选列表和持仓',
         },
         {
+          id: 'quant-desk',
+          label: '交易仪表盘',
+          caption: '订单流、隐含波动率、风险监控和经济日历，同屏呈现。',
+          alt: '量化交易台：订单流足迹图、相关性与风险监控、隐含波动率面板和经济日历',
+        },
+        {
+          id: 'perp-desk',
+          label: '永续合约台',
+          caption: '订单簿深度、Hyperliquid 永续合约，以及 BTC 在五家交易所间的价差。',
+          alt: '永续合约交易台：带实时成交流的订单簿深度、含资金费率和未平仓量的 Hyperliquid 永续合约，以及跨交易所价差图',
+        },
+        {
           id: 'crypto-market',
           label: '加密市场',
           caption: '前 50 种币的实时热力图、恐惧与贪婪指数、稳定币供应量和 Solana 代币交易台。',
           alt: '加密市场屏幕：前 50 种币的热力图、恐惧与贪婪指数仪表、稳定币供应量和 Jupiter 代币交易台',
-        },
-        {
-          id: 'world-events',
-          label: '世界大事',
-          caption: '2000 年以来的每一次袭击、战役、地震和海啸都在 3D 地球上，Street View 和 Wikipedia 上的来龙去脉一键可达。',
-          alt: '2000 年以来世界大事的 3D 地球：搜索以色列，放大到相关事件，再打开逾越节大屠杀卡片、它的 Street View 和 Wikipedia 摘要',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
           label: '天气与天空',
           caption: '天气预报、空气质量、极光椭圆带、黄金时刻和月亮，全部实时。',
           alt: '天气与天空屏幕：天气预报、空气质量、极光椭圆带、黄金时刻和月相组件',
-        },
-        {
-          id: 'perp-desk',
-          label: '永续合约台',
-          caption: '订单簿深度、Hyperliquid 永续合约，以及 BTC 在五家交易所间的价差。',
-          alt: '永续合约交易台：带实时成交流的订单簿深度、含资金费率和未平仓量的 Hyperliquid 永续合约，以及跨交易所价差图',
         },
         {
           id: 'personal-finance',

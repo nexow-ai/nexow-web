@@ -198,10 +198,10 @@ export const en: SiteContent = {
         'Drag, resize, group and wire widgets together. Sketch on the whiteboard beside them. Invite your team and watch their cursors move.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Quant desk',
-          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
-          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
+          id: 'world-events',
+          label: 'World events',
+          caption: 'Every attack, battle, quake and tsunami since 2000 on a 3D globe, with Street View and the Wikipedia story one click away.',
+          alt: 'A 3D globe of world events since 2000: a search for Israel, a zoom into its events, then the Passover massacre card, its Street View and its Wikipedia summary',
         },
         {
           id: 'fx-desk',
@@ -210,16 +210,22 @@ export const en: SiteContent = {
           alt: 'An FX desk on OANDA data: account health, a live gold chart, a returns heatmap across FX, metals, energy and indices, a currency strength index, a 3D correlation surface, a watchlist and open positions',
         },
         {
+          id: 'quant-desk',
+          label: 'Trading dashboard',
+          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
+          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perp desk',
+          caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
+          alt: 'A perpetuals desk: order-book depth with a live tape, Hyperliquid perps with funding and open interest, and a cross-exchange spread chart',
+        },
+        {
           id: 'crypto-market',
           label: 'Crypto market',
           caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
           alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
-        },
-        {
-          id: 'world-events',
-          label: 'World events',
-          caption: 'Every attack, battle, quake and tsunami since 2000 on a 3D globe, with Street View and the Wikipedia story one click away.',
-          alt: 'A 3D globe of world events since 2000: a search for Israel, a zoom into its events, then the Passover massacre card, its Street View and its Wikipedia summary',
         },
         {
           id: 'live-planet',
@@ -232,12 +238,6 @@ export const en: SiteContent = {
           label: 'Weather & sky',
           caption: 'Forecast, air quality, the aurora oval, golden hour and the moon, all live.',
           alt: 'A weather and sky screen: forecast, air quality, aurora oval, golden hour and moon phase widgets',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Perp desk',
-          caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
-          alt: 'A perpetuals desk: order-book depth with a live tape, Hyperliquid perps with funding and open interest, and a cross-exchange spread chart',
         },
         {
           id: 'personal-finance',

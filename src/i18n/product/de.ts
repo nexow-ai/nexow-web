@@ -37,10 +37,10 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
         'Widgets ziehen, skalieren, gruppieren und miteinander verbinden. Daneben auf dem Whiteboard skizzieren. Lade dein Team ein und sieh ihre Cursor live.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Quant-Desk',
-          caption: 'Orderflow, implizite Volatilität, ein Risikomonitor und der Wirtschaftskalender auf einem Screen.',
-          alt: 'Ein Quant-Desk: ein Orderflow-Footprint-Chart, ein Korrelations- und Risikomonitor, ein Panel zur impliziten Volatilität und ein Wirtschaftskalender',
+          id: 'world-events',
+          label: 'Weltgeschehen',
+          caption: 'Jeder Anschlag, jede Schlacht, jedes Beben und jeder Tsunami seit 2000 auf einem 3D-Globus – Street View und die Wikipedia-Geschichte nur einen Klick entfernt.',
+          alt: 'Ein 3D-Globus mit Weltereignissen seit 2000: eine Suche nach Israel, ein Zoom auf die Ereignisse dort, dann die Karte zum Pessach-Massaker, ihre Street View und ihre Wikipedia-Zusammenfassung',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Ein FX-Desk mit OANDA-Daten: Kontostatus, ein Live-Goldchart, eine Rendite-Heatmap über Devisen, Metalle, Energie und Indizes, ein Währungsstärke-Index, eine 3D-Korrelationsfläche, eine Watchlist und offene Positionen',
         },
         {
+          id: 'quant-desk',
+          label: 'Trading-Dashboard',
+          caption: 'Orderflow, implizite Volatilität, ein Risikomonitor und der Wirtschaftskalender auf einem Screen.',
+          alt: 'Ein Quant-Desk: ein Orderflow-Footprint-Chart, ein Korrelations- und Risikomonitor, ein Panel zur impliziten Volatilität und ein Wirtschaftskalender',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perp-Desk',
+          caption: 'Orderbuchtiefe, Hyperliquid-Perps und der BTC-Spread über fünf Börsen.',
+          alt: 'Ein Perpetuals-Desk: Orderbuchtiefe mit Live-Tape, Hyperliquid-Perps mit Funding und Open Interest sowie ein Spread-Chart über mehrere Börsen',
+        },
+        {
           id: 'crypto-market',
           label: 'Kryptomarkt',
           caption: 'Eine Live-Heatmap der Top-50-Coins, das Fear-&-Greed-Barometer, das Stablecoin-Angebot und ein Solana-Token-Desk.',
           alt: 'Ein Kryptomarkt-Screen: eine Heatmap der Top-50-Coins, ein Fear-&-Greed-Barometer, das Stablecoin-Angebot und ein Jupiter-Token-Desk',
-        },
-        {
-          id: 'world-events',
-          label: 'Weltgeschehen',
-          caption: 'Jeder Anschlag, jede Schlacht, jedes Beben und jeder Tsunami seit 2000 auf einem 3D-Globus – Street View und die Wikipedia-Geschichte nur einen Klick entfernt.',
-          alt: 'Ein 3D-Globus mit Weltereignissen seit 2000: eine Suche nach Israel, ein Zoom auf die Ereignisse dort, dann die Karte zum Pessach-Massaker, ihre Street View und ihre Wikipedia-Zusammenfassung',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Wetter & Himmel',
           caption: 'Vorhersage, Luftqualität, Polarlichtoval, goldene Stunde und Mond – alles live.',
           alt: 'Ein Wetter- und Himmels-Screen: Widgets für Vorhersage, Luftqualität, Polarlichtoval, goldene Stunde und Mondphase',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Perp-Desk',
-          caption: 'Orderbuchtiefe, Hyperliquid-Perps und der BTC-Spread über fünf Börsen.',
-          alt: 'Ein Perpetuals-Desk: Orderbuchtiefe mit Live-Tape, Hyperliquid-Perps mit Funding und Open Interest sowie ein Spread-Chart über mehrere Börsen',
         },
         {
           id: 'personal-finance',

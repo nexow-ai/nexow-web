@@ -37,10 +37,10 @@ export const es: { landing: LandingCopy; features: FeaturesCopy } = {
         'Arrastra, redimensiona, agrupa y conecta widgets entre sí. Dibuja en la pizarra a su lado. Invita a tu equipo y mira cómo se mueven sus cursores.',
       tabs: [
         {
-          id: 'quant-desk',
-          label: 'Mesa quant',
-          caption: 'Flujo de órdenes, volatilidad implícita, un monitor de riesgo y el calendario económico en una sola pantalla.',
-          alt: 'Una mesa quant: un gráfico footprint del flujo de órdenes, un monitor de correlación y riesgo, un panel de volatilidad implícita y un calendario económico',
+          id: 'world-events',
+          label: 'Eventos mundiales',
+          caption: 'Cada atentado, batalla, terremoto y tsunami desde el año 2000 en un globo 3D, con Street View y la historia de Wikipedia a un clic.',
+          alt: 'Un globo 3D de eventos mundiales desde el año 2000: una búsqueda de Israel, un zoom a sus eventos y luego la ficha de la masacre de Pésaj, su Street View y su resumen de Wikipedia',
         },
         {
           id: 'fx-desk',
@@ -49,16 +49,22 @@ export const es: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Una mesa FX con datos de OANDA: estado de la cuenta, un gráfico del oro en vivo, un mapa de calor de rentabilidades de divisas, metales, energía e índices, un índice de fuerza de divisas, una superficie de correlaciones en 3D, una lista de seguimiento y posiciones abiertas',
         },
         {
+          id: 'quant-desk',
+          label: 'Dashboard de trading',
+          caption: 'Flujo de órdenes, volatilidad implícita, un monitor de riesgo y el calendario económico en una sola pantalla.',
+          alt: 'Una mesa quant: un gráfico footprint del flujo de órdenes, un monitor de correlación y riesgo, un panel de volatilidad implícita y un calendario económico',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Mesa de perpetuos',
+          caption: 'Profundidad del libro de órdenes, perpetuos de Hyperliquid y el spread de BTC en cinco exchanges.',
+          alt: 'Una mesa de perpetuos: profundidad del libro de órdenes con la cinta en vivo, perpetuos de Hyperliquid con funding e interés abierto, y un gráfico de spread entre exchanges',
+        },
+        {
           id: 'crypto-market',
           label: 'Mercado cripto',
           caption: 'Un mapa de calor en vivo de las 50 principales monedas, el indicador Fear & Greed, el suministro de stablecoins y un panel de tokens de Solana.',
           alt: 'Una pantalla de mercado cripto: un mapa de calor de las 50 principales monedas, un indicador Fear & Greed, el suministro de stablecoins y un panel de tokens de Jupiter',
-        },
-        {
-          id: 'world-events',
-          label: 'Eventos mundiales',
-          caption: 'Cada atentado, batalla, terremoto y tsunami desde el año 2000 en un globo 3D, con Street View y la historia de Wikipedia a un clic.',
-          alt: 'Un globo 3D de eventos mundiales desde el año 2000: una búsqueda de Israel, un zoom a sus eventos y luego la ficha de la masacre de Pésaj, su Street View y su resumen de Wikipedia',
         },
         {
           id: 'live-planet',
@@ -71,12 +77,6 @@ export const es: { landing: LandingCopy; features: FeaturesCopy } = {
           label: 'Tiempo y cielo',
           caption: 'Previsión, calidad del aire, el óvalo auroral, la hora dorada y la luna, todo en vivo.',
           alt: 'Una pantalla de tiempo y cielo: widgets de previsión, calidad del aire, óvalo auroral, hora dorada y fase lunar',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Mesa de perpetuos',
-          caption: 'Profundidad del libro de órdenes, perpetuos de Hyperliquid y el spread de BTC en cinco exchanges.',
-          alt: 'Una mesa de perpetuos: profundidad del libro de órdenes con la cinta en vivo, perpetuos de Hyperliquid con funding e interés abierto, y un gráfico de spread entre exchanges',
         },
         {
           id: 'personal-finance',
