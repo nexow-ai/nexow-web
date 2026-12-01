@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.10.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.10.0...v1.10.1-dev.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **home:** break long hero title words instead of overflowing on narrow phones ([d95d924](https://github.com/nexow-ai/nexow-web/commit/d95d924becbd8ef76b005ac119637381f264ebce))
+
 # [1.10.0](https://github.com/nexow-ai/nexow-web/compare/v1.9.0...v1.10.0) (2026-12-01)
 
 
