@@ -2,6 +2,19 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.9.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.9.1-dev.1...v1.9.1-dev.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **pages:** make the web/desktop/mobile switcher clickable ([a15c24a](https://github.com/nexow-ai/nexow-web/commit/a15c24a5058f6b77dcff05c88f753e4d94d22bbd))
+
+
+### Features
+
+* **home:** lead the canvas tabs with world events and rename the quant desk ([89765de](https://github.com/nexow-ai/nexow-web/commit/89765de6dd7bdfef87fb40e0da536d3376e5d5ad))
+* **home:** rotate the canvas tabs every 3 seconds with a progress bar ([195980d](https://github.com/nexow-ai/nexow-web/commit/195980de47d4886b4a8b0c16b8610b317352ffee))
+
 ## [1.9.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.9.0...v1.9.1-dev.1) (2026-12-01)
 
 
