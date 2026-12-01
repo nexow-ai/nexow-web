@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.9.1-dev.4](https://github.com/nexow-ai/nexow-web/compare/v1.9.1-dev.3...v1.9.1-dev.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* **home:** scale the hero title down on narrow phones ([7474c7b](https://github.com/nexow-ai/nexow-web/commit/7474c7bca04d661fd92d1467f94ec9d12b71cc9e))
+
 ## [1.9.1-dev.3](https://github.com/nexow-ai/nexow-web/compare/v1.9.1-dev.2...v1.9.1-dev.3) (2026-12-01)
 
 
