@@ -203,6 +203,12 @@ export const en: SiteContent = {
           alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
         },
         {
+          id: 'fx-desk',
+          label: 'FX desk',
+          caption: 'OANDA account health, a returns heatmap across FX, metals, energy and indices, currency strength and 3D correlations, all live.',
+          alt: 'An FX desk on OANDA data: account health, a live gold chart, a returns heatmap across FX, metals, energy and indices, a currency strength index, a 3D correlation surface, a watchlist and open positions',
+        },
+        {
           id: 'crypto-market',
           label: 'Crypto market',
           caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
