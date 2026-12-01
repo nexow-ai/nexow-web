@@ -197,6 +197,18 @@ export const en: SiteContent = {
         'Drag, resize, group and wire widgets together. Sketch on the whiteboard beside them. Invite your team and watch their cursors move.',
       tabs: [
         {
+          id: 'quant-desk',
+          label: 'Quant desk',
+          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
+          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
+        },
+        {
+          id: 'crypto-market',
+          label: 'Crypto market',
+          caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
+          alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
+        },
+        {
           id: 'world-events',
           label: 'World events',
           caption: 'Every attack, battle, quake and tsunami since 2000 on a 3D globe, with Street View and the Wikipedia story one click away.',
@@ -215,12 +227,6 @@ export const en: SiteContent = {
           alt: 'A weather and sky screen: forecast, air quality, aurora oval, golden hour and moon phase widgets',
         },
         {
-          id: 'crypto-market',
-          label: 'Crypto market',
-          caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
-          alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
-        },
-        {
           id: 'perp-desk',
           label: 'Perp desk',
           caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
@@ -237,12 +243,6 @@ export const en: SiteContent = {
           label: 'Creative studio',
           caption: 'A sketch pad, a 16-step drum machine and a colour palette generator.',
           alt: 'A creative screen: a sketch pad with a rainbow drawing, a drum pad sequencer and a colour palette generator',
-        },
-        {
-          id: 'quant-desk',
-          label: 'Quant desk',
-          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
-          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
         },
         {
           id: 'newsroom',
