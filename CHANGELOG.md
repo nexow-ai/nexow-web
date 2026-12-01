@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.9.1-dev.3](https://github.com/nexow-ai/nexow-web/compare/v1.9.1-dev.2...v1.9.1-dev.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **features:** fit the 3D tour to phones and landscape screens ([c653dac](https://github.com/nexow-ai/nexow-web/commit/c653dac7914b961853c2d0a95fd73442e608be27))
+* **header:** invert the site header over the dark 3D feature tour ([b545b20](https://github.com/nexow-ai/nexow-web/commit/b545b2084e9689c49b55889c8e62e85e606a0040))
+* **i18n:** repair misplaced keys that broke the locale objects ([dd26466](https://github.com/nexow-ai/nexow-web/commit/dd26466386f016fb01db53e803c6bc9659f13116))
+* **i18n:** sync the NXW rewards copy with English ([b5eb280](https://github.com/nexow-ai/nexow-web/commit/b5eb28064258ce798ab50642001e5f5fa4fed309))
+
 ## [1.9.1-dev.2](https://github.com/nexow-ai/nexow-web/compare/v1.9.1-dev.1...v1.9.1-dev.2) (2026-12-01)
 
 
