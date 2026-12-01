@@ -162,6 +162,28 @@ export const ko: SiteContent = {
     hero: {
       badge: '커뮤니티',
       titleLead: '진짜 결과물을',
+    mocks: {
+      feed: {
+        title: '커뮤니티 · 둘러보기',
+        tag: '피드',
+        shared: '위젯을 공유했어요',
+        fork: '포크',
+        typing: '답장 입력 중',
+        live: '라이브',
+        theme: '마켓플레이스에 새 테마',
+        install: '설치',
+      },
+      board: {
+        title: '보드 · 리서치 데스크',
+        live: '라이브',
+        board: '보드',
+        tiles: ['위젯 · 히트맵', 'yt · 요약', '미디어 · 클립', '게시물 · 고정됨'],
+        dashboard: '대시보드',
+        open: '캔버스에서 열기',
+        streaming: '스트리밍 · 위젯 4개 라이브',
+      },
+      rail: 'USDC · Solana · 지갑 간 직접 송금',
+    },
       titleGradient: '내보내는 메이커를 위한',
       titleTail: '소셜 앱.',
       subtitle: '인터랙티브 위젯, 리서치, 대시보드를 공유하세요. 메이커를 팔로우하고 실시간으로 채팅하며, Solana에서 USDC로 결제되는 마켓플레이스에 게시 — 복리로 자라는 커뮤니티를 키우세요.',
@@ -241,7 +263,7 @@ export const ko: SiteContent = {
         {
           icon: 'signal',
           title: '발견 & 팔로우',
-          body: 'Discover 피드를 보고 위젯·이미지·영상으로 필터링하고, 사람과 게시물을 검색한 뒤 스트림에 넣고 싶은 메이커를 팔로우하세요.',
+          body: '발견 피드를 보고 위젯·이미지·영상으로 필터링하고, 사람과 게시물을 검색한 뒤 스트림에 넣고 싶은 메이커를 팔로우하세요.',
         },
         {
           icon: 'award',
@@ -318,7 +340,7 @@ export const ko: SiteContent = {
         {
           n: '02',
           title: 'Phantom으로 결제',
-          body: '지갑이 메모에 주문 id가 담긴 USDC 전송에 서명하고 Solana에 브로드캐스트합니다.',
+          body: '지갑이 메모에 주문 ID가 담긴 USDC 전송에 서명하고 Solana에 브로드캐스트합니다.',
         },
         {
           n: '03',
@@ -334,7 +356,7 @@ export const ko: SiteContent = {
       railNotes: [
         '지갑이 서명을 반환하는 즉시 영수증을 로컬에 저장 — 확인 중 탭을 닫아도 «구매 완료»로 이어가며 두 번 내지 않습니다.',
         '설치된 봇은 일시정지, 에이전트는 미배포, 테마는 자동 적용되지 않습니다. 첫 실행은 항상 당신의 선택.',
-        '비공개는 함께 가지 않습니다: 프롬프트, 채팅 기록, 연결 id, 지갑 주소, 에이전트 메모리는 작성자에게 남습니다.',
+        '비공개는 함께 가지 않습니다: 프롬프트, 채팅 기록, 연결 ID, 지갑 주소, 에이전트 메모리는 작성자에게 남습니다.',
       ],
       kindsTitle: '게시할 수 있는 것',
       kinds: [
@@ -361,31 +383,32 @@ export const ko: SiteContent = {
       ],
     },
     dao: {
-      eyebrow: '거버넌스',
-      badge: '곧 출시',
-      title: 'Nexow DAO로 로드맵을 소유하세요.',
-      subtitle: 'NXW는 거버넌스 토큰입니다. 만들고 배포해 얻고, 제안·투표·공유 트레저리 조율로 쓰세요.',
-      body: 'DAO 탭은 이미 커뮤니티 패널에 티저로 있습니다 — 실제 투표, 트레저리, 크리에이터 보상은 다음입니다. 그때까지 평판과 메달이 라이브라 초기 메이커가 앞서 갑니다.',
+      eyebrow: 'DAO',
+      badge: 'devnet 운영 중',
+      title: 'NXW로 Nexow를 쓰고, NXW로 Nexow를 이끄세요.',
+      subtitle: 'NXW는 Solana 기반 Nexow의 유틸리티 겸 거버넌스 토큰입니다. AI 크레딧, 상품과 서비스에 쓰고, 보유해서 로드맵과 트레저리에 대해 제안하고 투표하세요.',
+      body: 'NXW는 2026년 8월 14일 Solana devnet에서 발행되었고, DAO는 지금 그곳에서 테스트 중입니다. 메인넷 일정은 아직 정해지지 않았으며, 투표와 트레저리, NXW 보상은 메인넷과 함께 켜집니다. 최대 발행량 2,000만 개. 만들어서 얻으세요. 평판과 메달은 이미 라이브라 초기 메이커가 앞서 갑니다.',
+      cta: 'DAO 탭 열기',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: '제안',
-          body: '기능, 커넥터, 규칙을 제안하세요. NXW 보유자라면 누구나 아이디어를 투표에 올릴 수 있습니다.',
+          icon: 'store',
+          title: '상품과 서비스',
+          body: 'Nexow 전반에서 상품과 서비스 대금을 지불하세요. 유틸리티 NXW는 획득할 때 발행되고 사용할 때 소각됩니다.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'AI 크레딧',
+          body: 'NXW를 위젯을 생성하고 다듬는 바로 그 크레딧으로 교환하세요.',
         },
         {
           icon: 'vote',
-          title: '투표',
-          body: '공개·투명한 투표가 다음에 무엇을 어떤 순서로 만들지 정합니다.',
+          title: '제안과 투표',
+          body: 'NXW를 보유하고 기능, 커넥터, 규칙을 투표에 올린 뒤 공개적으로 투표하세요.',
         },
         {
           icon: 'vault',
           title: '트레저리',
-          body: '공유 트레저리가 커뮤니티가 가결한 바운티와 그랜트를 지원합니다.',
-        },
-        {
-          icon: 'gift',
-          title: '크리에이터 보상',
-          body: 'DAO가 작업을 배포하고 홍보할 때 빌더가 몫을 받습니다.',
+          body: '공유 트레저리가 무엇에 자금을 댈지는 투표로 정합니다: 바운티, 그랜트, 크리에이터 풀.',
         },
       ],
       previewTitle: '첫 투표',
@@ -418,8 +441,8 @@ export const ko: SiteContent = {
           votes: 203,
         },
         {
-          title: 'Solana 마켓 수수료를 2.5%로 인하',
-          tag: '수수료',
+          title: '트레저리에서 크리에이터 그랜트 풀 조성',
+          tag: '트레저리',
           pct: 81,
           votes: 456,
         },
@@ -430,7 +453,7 @@ export const ko: SiteContent = {
           votes: 318,
         },
       ],
-      footer: '커뮤니티와 공개적으로 다듬습니다 — 세부사항은 먼저 DAO 탭에 착륙합니다.',
+      footer: '공개적으로 다듬습니다 — 세부사항은 먼저 DAO 탭에 착륙합니다. NXW는 유틸리티 토큰입니다. Nexow의 지분이 아니며 배당금을 지급하지 않습니다.',
     },
     cta: {
       title: '@handle을 확보하고 무언가를 내보내세요.',

@@ -162,6 +162,28 @@ export const ms = {
     hero: {
       badge: 'Komuniti',
       titleLead: 'Aplikasi sosial untuk',
+    mocks: {
+      feed: {
+        title: 'komuniti · teroka',
+        tag: 'suapan',
+        shared: 'berkongsi widget',
+        fork: 'salin',
+        typing: 'sedang menaip balasan',
+        live: 'langsung',
+        theme: 'tema baharu di pasaran',
+        install: 'pasang',
+      },
+      board: {
+        title: 'papan · meja penyelidikan',
+        live: 'langsung',
+        board: 'Papan',
+        tiles: ['widget · peta haba', 'yt · ringkasan', 'media · klip', 'hantaran · disemat'],
+        dashboard: 'papan pemuka',
+        open: 'buka pada kanvas',
+        streaming: 'penstriman · 4 widget langsung',
+      },
+      rail: 'USDC · Solana · pindahan terus antara dompet',
+    },
       titleGradient: 'pembuat yang menghantar',
       titleTail: 'kerja sebenar.',
       subtitle: 'Kongsi widget interaktif, penyelidikan dan papan pemuka. Ikuti pembuat, berbual secara masa nyata, terbitkan ke pasaran yang diselesaikan dalam USDC di Solana — dan tumbuhkan komuniti yang berganda.',
@@ -182,7 +204,7 @@ export const ms = {
         {
           icon: 'sparkles',
           title: 'Siaran widget interaktif',
-          body: 'Lampirkan widget langsung pada siaran. Penonton pratontonnya dalam suapan, kemudian tambah terus ke pustaka — dengan keturunan yang mengkredit kerja anda.',
+          body: 'Lampirkan widget langsung pada siaran. Penonton pratontonnya dalam suapan, kemudian tambah terus ke pustaka — dengan salasilah yang mengkredit kerja anda.',
         },
         {
           icon: 'chat',
@@ -231,17 +253,17 @@ export const ms = {
     grow: {
       eyebrow: 'Tumbuhkan rangkaian',
       title: 'Reputasi yang mengikuti kerja yang anda kongsi.',
-      subtitle: 'Membina, menghantar dan membantu orang lain mendapat mata, pingat dan tahap pada profil awam anda — permukaan reputasi yang sama merentasi Free dan pelan berbayar.',
+      subtitle: 'Membina, menghantar dan membantu orang lain memberi anda mata, pingat dan tahap — serta kredit percuma bagi setiap lencana yang anda buka. Permukaan reputasi yang sama merentasi Free dan pelan berbayar.',
       items: [
         {
           icon: 'trophy',
-          title: 'Mata, pingat & tahap',
-          body: 'Peroleh reputasi untuk widget, bot, kongsi dan aktiviti sosial. Buka pencapaian berperingkat dan pingat jarang yang ditunjukkan pada profil anda.',
+          title: 'Mata, pingat & kredit percuma',
+          body: 'Peroleh reputasi untuk widget, bot, perkongsian dan aktiviti sosial. Buka pencapaian berperingkat dan pingat jarang — setiap peringkat lencana membayar kredit sebenar ke dalam baki anda.',
         },
         {
           icon: 'signal',
           title: 'Temui & ikut',
-          body: 'Layari suapan Discover, tapis mengikut widget, imej atau video, cari orang dan siaran, dan ikut pembuat yang kerja mereka anda mahu dalam strim anda.',
+          body: 'Layari suapan Teroka, tapis mengikut widget, imej atau video, cari orang dan siaran, dan ikut pembuat yang kerja mereka anda mahu dalam strim anda.',
         },
         {
           icon: 'award',
@@ -260,12 +282,12 @@ export const ms = {
       badge: 'Tidak lama lagi',
       title: 'Kembangkan rangkaian. Dapatkan ganjaran bila ia berkompaun.',
       subtitle: 'Jemput pembuat yang menghantar hasil — dan dapat ganjaran bila pengikut baharu masuk orbit anda.',
-      body: 'Ganjaran rujukan dan bonus pengikut ialah langkah seterusnya pada landasan komuniti. Tuntut @handle sekarang supaya anda bersedia bila lejar live.',
+      body: 'Ganjaran rujukan dan bonus pengikut ialah langkah seterusnya pada landasan komuniti. Tuntut @handle sekarang supaya anda bersedia apabila lejar mula beroperasi.',
       pillars: [
         {
           icon: 'gift',
           title: 'Dapat ganjaran dari rujukan',
-          body: 'Kongsi jemputan anda. Bila seseorang yang anda bawa bina, hantar atau naik taraf, anda dapat bahagian upside.',
+          body: 'Kongsi jemputan anda. Bila seseorang yang anda bawa bina, hantar atau naik taraf, anda mendapat sebahagian daripada keuntungannya.',
         },
         {
           icon: 'users',
@@ -282,7 +304,7 @@ export const ms = {
     },
     marketplace: {
       eyebrow: 'Pasaran',
-      title: 'Terbitkan sekali. Jual dalam USDC. Kekalkan keturunan.',
+      title: 'Terbitkan sekali. Jual dalam USDC. Kekalkan salasilah.',
       subtitle: 'Satu dialog kongsi meliputi widget, skrin, ruang kerja, bot, ejen dan tema — percuma dipasang, atau berharga dalam USDC dan diselesaikan di Solana.',
       intro: 'Nexow tidak pernah menjaga wang. Jualan ialah pemindahan token SPL terus dari dompet pembeli kepada anda. Platform mengesahkan rantaian, membuka aset, dan hanya menyimpan perakaunan yang kedua-dua pihak perlukan untuk mempercayai hasilnya.',
       pillars: [
@@ -293,18 +315,18 @@ export const ms = {
         },
         {
           icon: 'history',
-          title: 'Keturunan pada setiap remake',
-          body: 'Jika anda menerbitkan remake, dialog menamakan kerja siapa ia berasal sebelum apa-apa dihantar. Kredit bukan sesuatu yang anda temui kemudian.',
+          title: 'Salasilah pada setiap ciptaan semula',
+          body: 'Jika anda menerbitkan ciptaan semula, dialog menamakan kerja siapa ia berasal sebelum apa-apa dihantar. Kredit bukan sesuatu yang anda temui kemudian.',
         },
         {
           icon: 'shield',
-          title: 'Tiada escrow, tiada potongan platform',
-          body: 'Phantom menandatangani pemindahan USDC. Nexow tidak memegang dana dan tidak mengambil potongan — hanya mengesahkan resit on-chain sebelum membuka pemasangan.',
+          title: 'Tiada eskrow, tiada potongan platform',
+          body: 'Phantom menandatangani pemindahan USDC. Nexow tidak memegang dana dan tidak mengambil potongan — hanya mengesahkan resit dalam rantaian sebelum membuka pemasangan.',
         },
         {
           icon: 'check',
           title: 'Kemas kini kekal dengan pembeli',
-          body: 'Membeli mana-mana versi memberi anda hak kepada versi kemudian daripada pengarang yang sama. Remake orang lain ialah produk berasingan dengan harganya sendiri.',
+          body: 'Membeli mana-mana versi memberi anda hak kepada versi kemudian daripada pengarang yang sama. Ciptaan semula orang lain ialah produk berasingan dengan harganya sendiri.',
         },
       ],
       railTitle: 'Bagaimana pembelian USDC berfungsi',
@@ -313,17 +335,17 @@ export const ms = {
         {
           n: '01',
           title: 'Cipta pesanan',
-          body: 'Checkout bertanya kepada pelayan untuk harga dan dompet penjual — klien tidak pernah mencipta jumlah.',
+          body: 'Halaman pembayaran meminta harga dan dompet penjual daripada pelayan — aplikasi klien tidak pernah menetapkan jumlahnya sendiri.',
         },
         {
           n: '02',
           title: 'Bayar dengan Phantom',
-          body: 'Dompet anda menandatangani pemindahan USDC dengan id pesanan dalam memo dan menyiarkannya di Solana.',
+          body: 'Dompet anda menandatangani pemindahan USDC dengan ID pesanan dalam medan memo dan menyiarkannya di Solana.',
         },
         {
           n: '03',
-          title: 'Sahkan on-chain',
-          body: 'Nexow membaca semula transaksi: disahkan, memo sepadan, baki USDC penjual naik sekurang-kurangnya jumlah disebut, mint betul.',
+          title: 'Sahkan dalam rantaian',
+          body: 'Nexow membaca semula transaksi: disahkan, memo sepadan, baki USDC penjual naik sebanyak jumlah yang disebut harga, token yang betul.',
         },
         {
           n: '04',
@@ -334,13 +356,13 @@ export const ms = {
       railNotes: [
         'Resit disimpan secara setempat sebaik sahaja dompet mengembalikan tandatangan — jika tab ditutup semasa pengesahan, «Selesaikan pembelian» menyambung tanpa membayar dua kali.',
         'Bot yang dipasang tiba dijeda; ejen tidak dilancarkan; tema tidak pernah digunakan secara automatik. Larian pertama sentiasa pilihan anda.',
-        'Bahagian peribadi tidak bergerak: arahan, sejarah sembang, id sambungan, alamat dompet dan memori ejen kekal dengan pengarang.',
+        'Bahagian peribadi tidak bergerak: arahan, sejarah sembang, ID sambungan, alamat dompet dan memori ejen kekal dengan pengarang.',
       ],
       kindsTitle: 'Apa yang boleh anda terbitkan',
       kinds: [
         {
           label: 'Widget',
-          body: 'Kod versi aktif — bersandbox dan boleh dibuat semula.',
+          body: 'Kod versi aktif — berjalan dalam kotak pasir dan boleh dicipta semula.',
         },
         {
           label: 'Skrin & ruang kerja',
@@ -361,31 +383,32 @@ export const ms = {
       ],
     },
     dao: {
-      eyebrow: 'Tadbir urus',
-      badge: 'Tidak lama lagi',
-      title: 'Miliki peta jalan dengan Nexow DAO.',
-      subtitle: 'NXW ialah token tadbir urus. Perolehnya dengan membina dan menghantar; belanjakannya dengan mencadang, mengundi dan mengemudi perbendaharaan bersama.',
-      body: 'Tab DAO sudah ada dalam panel komuniti sebagai teaser — undian sebenar, perbendaharaan dan ganjaran pencipta datang seterusnya. Sementara itu reputasi dan pingat sudah langsung supaya pembuat awal bermula di hadapan.',
+      eyebrow: 'DAO',
+      badge: 'Di rangkaian ujian',
+      title: 'Gunakan Nexow dengannya. Kemudi Nexow dengannya.',
+      subtitle: 'NXW ialah token utiliti dan tadbir urus Nexow di Solana. Belanjakannya untuk kredit AI, barangan dan perkhidmatan; pegangnya untuk mencadang dan mengundi tentang peta jalan dan perbendaharaan.',
+      body: 'NXW telah dicipta di rangkaian ujian Solana pada 14 Ogos 2026, dan DAO sedang diuji di sana sekarang. Rangkaian utama belum ada tarikh; undian, perbendaharaan dan ganjaran NXW diaktifkan bersamanya. Had maksimum 20 juta. Perolehnya dengan membina: reputasi dan pingat sudah langsung, jadi pembuat awal bermula di hadapan.',
+      cta: 'Buka tab DAO',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: 'Cadang',
-          body: 'Cadangkan ciri, penyambung dan peraturan. Sesiapa yang memegang NXW boleh meletakkan idea pada undian.',
+          icon: 'store',
+          title: 'Barangan & perkhidmatan',
+          body: 'Bayar untuk barangan dan perkhidmatan di seluruh Nexow. NXW utiliti dicipta apabila anda memperolehnya dan dibakar apabila anda membelanjakannya.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'Kredit AI',
+          body: 'Tukar NXW dengan kredit yang sama yang menjana dan memperhalus widget anda.',
         },
         {
           icon: 'vote',
-          title: 'Undi',
-          body: 'Undian awam dan telus memutuskan apa yang dibina seterusnya dan dalam urutan apa.',
+          title: 'Cadang & undi',
+          body: 'Pegang NXW untuk meletakkan ciri, penyambung dan peraturan pada undian, kemudian undi secara terbuka.',
         },
         {
           icon: 'vault',
           title: 'Perbendaharaan',
-          body: 'Perbendaharaan bersama membiayai baunti dan geran yang komuniti undi.',
-        },
-        {
-          icon: 'gift',
-          title: 'Ganjaran pencipta',
-          body: 'Pembina mendapat bahagian apabila DAO menghantar dan mempromosikan kerja mereka.',
+          body: 'Undian menentukan apa yang dibiayai oleh perbendaharaan bersama: ganjaran tugasan, geran dan kumpulan dana pencipta.',
         },
       ],
       previewTitle: 'Undian pertama',
@@ -394,7 +417,7 @@ export const ms = {
       votesLabel: '{n} undi',
       proposals: [
         {
-          title: 'Biayai program baunti widget komuniti',
+          title: 'Biayai program ganjaran tugasan widget komuniti',
           tag: 'Perbendaharaan',
           pct: 72,
           votes: 341,
@@ -406,7 +429,7 @@ export const ms = {
           votes: 512,
         },
         {
-          title: 'Sumber terbuka runtime widget',
+          title: 'Jadikan masa jalan widget sumber terbuka',
           tag: 'Peta jalan',
           pct: 64,
           votes: 289,
@@ -418,8 +441,8 @@ export const ms = {
           votes: 203,
         },
         {
-          title: 'Potong yuran pasaran Solana kepada 2.5%',
-          tag: 'Yuran',
+          title: 'Biayai kumpulan geran pencipta daripada perbendaharaan',
+          tag: 'Perbendaharaan',
           pct: 81,
           votes: 456,
         },
@@ -430,7 +453,7 @@ export const ms = {
           votes: 318,
         },
       ],
-      footer: 'Dibentuk secara terbuka dengan komuniti — butiran mendarat dahulu dalam tab DAO.',
+      footer: 'Dibentuk secara terbuka — butiran mendarat dahulu dalam tab DAO. NXW ialah token utiliti: ia bukan saham dalam Nexow dan tidak membayar dividen.',
     },
     cta: {
       title: 'Tuntut @handle anda dan hantar sesuatu.',

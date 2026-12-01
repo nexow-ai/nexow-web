@@ -162,6 +162,28 @@ export const zh: SiteContent = {
     hero: {
       badge: '社区',
       titleLead: '一款社交应用，为',
+    mocks: {
+      feed: {
+        title: '社区 · 发现',
+        tag: '动态',
+        shared: '分享了一个组件',
+        fork: '复刻',
+        typing: '正在输入回复',
+        live: '在线',
+        theme: '市场上新了主题',
+        install: '安装',
+      },
+      board: {
+        title: '看板 · 研究台',
+        live: '实时',
+        board: '看板',
+        tiles: ['组件 · 热力图', 'yt · 简报', '媒体 · 片段', '帖子 · 已置顶'],
+        dashboard: '仪表盘',
+        open: '在画布打开',
+        streaming: '直播中 · 4 个组件在线',
+      },
+      rail: 'USDC · Solana · 钱包直接转账',
+    },
       titleGradient: '真正交付作品的创作者',
       titleTail: '而生。',
       subtitle: '分享互动小组件、研究与仪表盘。关注创作者，实时聊天，在 Solana 上以 USDC 结算的市场发布 — 并让社区不断复利增长。',
@@ -192,7 +214,7 @@ export const zh: SiteContent = {
         {
           icon: 'mail',
           title: '实时聊天',
-          body: '一对一与群组私信，含在线状态与反应，可从账户或 Dock 进入 — 好友与联系人一键可达。',
+          body: '一对一与群组私信，含在线状态与反应，可从账户或程序坞进入 — 好友与联系人一键可达。',
         },
         {
           icon: 'users',
@@ -241,7 +263,7 @@ export const zh: SiteContent = {
         {
           icon: 'signal',
           title: '发现与关注',
-          body: '浏览 Discover 动态，按小组件、图片或视频筛选，搜索人物与帖子，关注你想看进信息流的创作者。',
+          body: '浏览“发现”动态，按小组件、图片或视频筛选，搜索人物与帖子，关注你想看进信息流的创作者。',
         },
         {
           icon: 'award',
@@ -318,7 +340,7 @@ export const zh: SiteContent = {
         {
           n: '02',
           title: '用 Phantom 支付',
-          body: '钱包签署带订单 id 备忘录的 USDC 转账，并在 Solana 上广播。',
+          body: '钱包签署带订单 ID 备忘录的 USDC 转账，并在 Solana 上广播。',
         },
         {
           n: '03',
@@ -334,7 +356,7 @@ export const zh: SiteContent = {
       railNotes: [
         '钱包一返回签名，回执即本地保存 — 若确认中途关闭标签页，「完成购买」可续办且不会二次付款。',
         '安装的机器人处于暂停；智能体未部署；主题永不自动应用。第一次运行始终由你决定。',
-        '私密内容不会随行：提示词、聊天记录、连接 id、钱包地址与智能体记忆留在作者侧。',
+        '私密内容不会随行：提示词、聊天记录、连接 ID、钱包地址与智能体记忆留在作者侧。',
       ],
       kindsTitle: '你可以发布什么',
       kinds: [
@@ -361,31 +383,32 @@ export const zh: SiteContent = {
       ],
     },
     dao: {
-      eyebrow: '治理',
-      badge: '即将推出',
-      title: '用 Nexow DAO 拥有路线图。',
-      subtitle: 'NXW 是治理代币。通过构建与发布获得；通过提案、投票与共同金库调度来花费。',
-      body: '社区面板里已有 DAO 标签作为预告 — 真正的投票、金库与创作者奖励随后上线。在此之前，声誉与勋章已上线，让早期创作者抢先一步。',
+      eyebrow: 'DAO',
+      badge: '已在 devnet 上',
+      title: '用它使用 Nexow。用它掌舵 Nexow。',
+      subtitle: 'NXW 是 Nexow 在 Solana 上的实用与治理代币。用它购买 AI 积分、商品与服务；持有它即可就路线图与金库提案和投票。',
+      body: 'NXW 已于 2026 年 8 月 14 日在 Solana devnet 上铸造，DAO 目前正在那里测试。主网尚无日期；投票、金库与 NXW 奖励将随主网一同开启。硬上限 2000 万枚。靠构建赚取：声誉与勋章已上线，让早期创作者抢先一步。',
+      cta: '打开 DAO 标签',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: '提案',
-          body: '提出功能、连接器与规则。持有 NXW 即可把想法放上选票。',
+          icon: 'store',
+          title: '商品与服务',
+          body: '在 Nexow 各处支付商品与服务。实用型 NXW 在你赚取时铸造，在你花费时销毁。',
+        },
+        {
+          icon: 'sparkles',
+          title: 'AI 积分',
+          body: '用 NXW 兑换生成与打磨小组件所用的同一种积分。',
         },
         {
           icon: 'vote',
-          title: '投票',
-          body: '公开透明的投票决定下一步构建什么、以何顺序。',
+          title: '提案与投票',
+          body: '持有 NXW 即可把功能、连接器与规则放上选票，然后公开投票。',
         },
         {
           icon: 'vault',
           title: '金库',
-          body: '共享金库资助社区投票通过的赏金与资助。',
-        },
-        {
-          icon: 'gift',
-          title: '创作者奖励',
-          body: '当 DAO 发布并推广其作品时，构建者获得分成。',
+          body: '投票决定共享金库资助什么：赏金、资助与创作者奖池。',
         },
       ],
       previewTitle: '首批选票',
@@ -418,8 +441,8 @@ export const zh: SiteContent = {
           votes: 203,
         },
         {
-          title: '将 Solana 市场手续费降至 2.5%',
-          tag: '费用',
+          title: '从金库出资设立创作者资助池',
+          tag: '金库',
           pct: 81,
           votes: 456,
         },
@@ -430,7 +453,7 @@ export const zh: SiteContent = {
           votes: 318,
         },
       ],
-      footer: '与社区公开共创 — 细节会先出现在 DAO 标签。',
+      footer: '公开共创 — 细节会先出现在 DAO 标签。NXW 是实用型代币：它不是 Nexow 的股份，也不派发分红。',
     },
     cta: {
       title: '领取你的 @handle，发布点什么。',

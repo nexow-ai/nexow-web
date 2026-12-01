@@ -162,6 +162,28 @@ export const tr = {
     hero: {
       badge: 'Topluluk',
       titleLead: 'Gerçek iş',
+    mocks: {
+      feed: {
+        title: 'topluluk · keşfet',
+        tag: 'akış',
+        shared: 'bir widget paylaştı',
+        fork: 'çatalla',
+        typing: 'yanıt yazıyor',
+        live: 'canlı',
+        theme: 'pazaryerinde yeni tema',
+        install: 'yükle',
+      },
+      board: {
+        title: 'pano · araştırma masası',
+        live: 'canlı',
+        board: 'Pano',
+        tiles: ['widget · ısı haritası', 'yt · özet', 'medya · klip', 'gönderi · sabitlendi'],
+        dashboard: 'panel',
+        open: 'kanvasta aç',
+        streaming: 'yayında · 4 widget canlı',
+      },
+      rail: 'USDC · Solana · doğrudan cüzdan transferi',
+    },
       titleGradient: 'yayınlayan üreticiler için',
       titleTail: 'sosyal bir uygulama.',
       subtitle: 'Etkileşimli widget’lar, araştırma ve paneller paylaşın. Üreticileri takip edin, gerçek zamanlı sohbet edin, Solana’da USDC ile tasfiye edilen bir pazaryerinde yayınlayın — ve çoğalan bir topluluk büyütün.',
@@ -209,21 +231,21 @@ export const tr = {
         {
           icon: 'library',
           title: 'Profil panoları',
-          body: 'Üreticiler için moodboard’lar: widget bırakın, medya yükleyin, akıştan gönderi sabitleyin ve TikTok, YouTube, makaleler ve her yerden bağlantı kaydedin.',
+          body: 'Üreticiler için ilham panoları: widget bırakın, medya yükleyin, akıştan gönderi sabitleyin ve TikTok, YouTube, makaleler ve her yerden bağlantı kaydedin.',
         },
         {
           icon: 'link',
           title: 'Nexow’a paylaş',
-          body: 'PWA’yı kurun veya paylaşım hedefini kullanın — bir URL önizlemeli olarak panoya iner, tuvalinizde açılmaya hazır.',
+          body: 'PWA’yı kurun veya paylaşım hedefini kullanın — bir URL önizlemeli olarak panoya iner, kanvasınızda açılmaya hazır.',
         },
         {
           icon: 'layers',
           title: 'Paneller, ekranlar & çalışma alanları',
-          body: 'Canlı widget’ları serbest bir tuvalde düzenleyin, ekran ve çalışma alanlarında gruplayın ve sıfırdan yeniden kurmadan kurulum değiştirin.',
+          body: 'Canlı widget’ları serbest bir kanvasta düzenleyin, ekran ve çalışma alanlarında gruplayın ve sıfırdan yeniden kurmadan kurulum değiştirin.',
         },
         {
           icon: 'bolt',
-          title: 'Panoyu tuvalde aç',
+          title: 'Panoyu kanvasta aç',
           body: 'Kayıtlı bağlantıları tek hareketle panelde canlı gömülere dönüştürün — araştırma, onu kullanan araçlara bağlı kalır.',
         },
       ],
@@ -231,17 +253,17 @@ export const tr = {
     grow: {
       eyebrow: 'Ağı büyütün',
       title: 'Paylaştığınız işi takip eden itibar.',
-      subtitle: 'İnşa etmek, yayınlamak ve başkalarına yardım etmek kamu profilinizde puan, madalya ve seviyeler kazandırır — Free ve ücretli planlarda aynı itibar yüzeyi.',
+      subtitle: 'İnşa etmek, yayınlamak ve başkalarına yardım etmek puan, madalya ve seviye kazandırır — açtığınız her rozet için de ücretsiz kredi. Free ve ücretli planlarda aynı itibar yüzeyi.',
       items: [
         {
           icon: 'trophy',
-          title: 'Puanlar, madalyalar & seviyeler',
-          body: 'Widget’lar, botlar, paylaşımlar ve sosyal etkinlik için itibar kazanın. Profilinizde görünen kademeli başarılar ve nadir madalyalar açın.',
+          title: 'Puanlar, madalyalar & ücretsiz krediler',
+          body: 'Widget’lar, botlar, paylaşımlar ve sosyal etkinlik için itibar kazanın. Kademeli başarılar ve nadir madalyalar açın — her rozet kademesi bakiyenize gerçek kredi yatırır.',
         },
         {
           icon: 'signal',
           title: 'Keşfet & takip et',
-          body: 'Discover akışına göz atın, widget, görsel veya videoya göre filtreleyin, kişi ve gönderi arayın ve akışınıza istediğiniz üreticileri takip edin.',
+          body: 'Keşfet akışına göz atın, widget, görsel veya videoya göre filtreleyin, kişi ve gönderi arayın ve akışınıza istediğiniz üreticileri takip edin.',
         },
         {
           icon: 'award',
@@ -259,13 +281,13 @@ export const tr = {
       eyebrow: 'Referanslar',
       badge: 'Yakında',
       title: 'Ağı büyütün. Bileşik kazanın.',
-      subtitle: 'Üreten maker’ları davet edin — ve yeni takipçiler yörüngenize girince kazanın.',
-      body: 'Referans ödülleri ve takipçi bonusları community yolunun sıradaki adımı. Ledger canlı olduğunda hazır olmak için şimdi @handle’ınızı alın.',
+      subtitle: 'İş çıkaran üreticileri davet edin — ve yeni takipçiler yörüngenize katıldıkça kazanın.',
+      body: 'Referans ödülleri ve takipçi bonusları, topluluk yol haritasında sıradaki adım. Kayıt defteri devreye girdiğinde hazır olmak için @handle’ınızı şimdi alın.',
       pillars: [
         {
           icon: 'gift',
           title: 'Referanslardan kazanın',
-          body: 'Davetinizi paylaşın. Getirdiğiniz biri inşa eder, yayınlar veya yükseltirse upside’ın bir payını alırsınız.',
+          body: 'Davetinizi paylaşın. Getirdiğiniz biri inşa eder, yayınlar veya planını yükseltirse elde edilen kazançtan pay alırsınız.',
         },
         {
           icon: 'users',
@@ -293,8 +315,8 @@ export const tr = {
         },
         {
           icon: 'history',
-          title: 'Her remake’te soyağacı',
-          body: 'Bir remake yayınlarsanız diyalog, herhangi bir şey çıkmadan önce kimin işinden geldiğini adlandırır. Kredi sonradan keşfettiğiniz bir şey değildir.',
+          title: 'Her yeniden yapımda soyağacı',
+          body: 'Bir yeniden yapım yayınlarsanız diyalog, herhangi bir şey çıkmadan önce kimin işinden geldiğini adlandırır. Kredi sonradan keşfettiğiniz bir şey değildir.',
         },
         {
           icon: 'shield',
@@ -304,7 +326,7 @@ export const tr = {
         {
           icon: 'check',
           title: 'Güncellemeler alıcıda kalır',
-          body: 'Herhangi bir sürümü almak, aynı yazarın sonraki sürümlerine hak kazandırır. Başkasının remake’i kendi fiyatıyla ayrı bir üründür.',
+          body: 'Herhangi bir sürümü almak, aynı yazarın sonraki sürümlerine hak kazandırır. Başkasının yeniden yapımı kendi fiyatıyla ayrı bir üründür.',
         },
       ],
       railTitle: 'USDC satın alma nasıl çalışır',
@@ -313,17 +335,17 @@ export const tr = {
         {
           n: '01',
           title: 'Sipariş oluştur',
-          body: 'Ödeme, sunucuya fiyatı ve satıcı cüzdanını sorar — istemci tutarı asla uydurmaz.',
+          body: 'Ödeme ekranı fiyatı ve satıcı cüzdanını sunucudan ister — istemci tutarı asla kendisi belirlemez.',
         },
         {
           n: '02',
           title: 'Phantom ile öde',
-          body: 'Cüzdanınız, memo’da sipariş kimliği olan bir USDC transferini imzalar ve Solana’da yayınlar.',
+          body: 'Cüzdanınız, not alanında sipariş kimliği bulunan bir USDC transferini imzalar ve Solana’da yayınlar.',
         },
         {
           n: '03',
           title: 'Zincirde doğrula',
-          body: 'Nexow işlemi geri okur: onaylı, eşleşen memo, satıcı USDC bakiyesi en az kota kadar artmış, doğru mint.',
+          body: 'Nexow işlemi geri okur: onaylanmış, not eşleşiyor, satıcının USDC bakiyesi kotelenen tutar kadar artmış, token doğru.',
         },
         {
           n: '04',
@@ -340,7 +362,7 @@ export const tr = {
       kinds: [
         {
           label: 'Widget’lar',
-          body: 'Etkin sürümün kodu — kum sandıklı ve yeniden yapılabilir.',
+          body: 'Etkin sürümün kodu — yalıtılmış ortamda çalışır ve yeniden yapıma açıktır.',
         },
         {
           label: 'Ekranlar & çalışma alanları',
@@ -361,31 +383,32 @@ export const tr = {
       ],
     },
     dao: {
-      eyebrow: 'Yönetişim',
-      badge: 'Yakında',
-      title: 'Nexow DAO ile yol haritasına sahip olun.',
-      subtitle: 'NXW yönetişim token’ıdır. İnşa edip yayınlayarak kazanın; önererek, oy vererek ve ortak hazinede yön vererek harcayın.',
-      body: 'DAO sekmesi zaten topluluk panelinde bir teaser olarak var — gerçek oylamalar, hazine ve üretici ödülleri sonra gelir. O zamana kadar itibar ve madalyalar canlıdır; erken üreticiler önde başlar.',
+      eyebrow: 'DAO',
+      badge: 'Test ağında',
+      title: 'Nexow’u onunla kullanın. Nexow’a onunla yön verin.',
+      subtitle: 'NXW, Nexow’un Solana üzerindeki fayda ve yönetişim token’ıdır. Onu yapay zekâ kredilerine, mal ve hizmetlere harcayın; yol haritası ve hazine üzerine önerip oy vermek için elinizde tutun.',
+      body: 'NXW, 14 Ağustos 2026’da Solana test ağında basıldı ve DAO şu anda orada test ediliyor. Ana ağa geçişin henüz bir tarihi yok; oylamalar, hazine ve NXW ödülleri onunla birlikte açılır. Kesin üst sınır 20 milyon. İnşa ederek kazanın: itibar ve madalyalar zaten canlı, böylece erken üreticiler önde başlar.',
+      cta: 'DAO sekmesini açın',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: 'Öner',
-          body: 'Özellikler, bağlayıcılar ve kurallar önerin. NXW tutan herkes bir fikri oylamaya koyabilir.',
+          icon: 'store',
+          title: 'Mal ve hizmetler',
+          body: 'Nexow genelinde mal ve hizmetler için ödeme yapın. Fayda NXW’si kazandığınızda basılır, harcadığınızda yakılır.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'Yapay zekâ kredileri',
+          body: 'NXW’yi widget’larınızı üreten ve iyileştiren kredilerin aynısıyla takas edin.',
         },
         {
           icon: 'vote',
-          title: 'Oy ver',
-          body: 'Kamuya açık, şeffaf oylar sırada neyin hangi sırayla yapılacağına karar verir.',
+          title: 'Öner ve oy ver',
+          body: 'Özellikleri, bağlayıcıları ve kuralları oylamaya koymak için NXW tutun, ardından açıkça oy verin.',
         },
         {
           icon: 'vault',
           title: 'Hazine',
-          body: 'Ortak bir hazine, topluluğun oyladığı ödülleri ve hibeleri finanse eder.',
-        },
-        {
-          icon: 'gift',
-          title: 'Üretici ödülleri',
-          body: 'DAO işlerini yayınlayıp tanıttığında üreticiler pay alır.',
+          body: 'Ortak hazinenin neyi finanse edeceğine oylamalar karar verir: ödüller, hibeler ve üretici havuzları.',
         },
       ],
       previewTitle: 'İlk oylamalar',
@@ -418,8 +441,8 @@ export const tr = {
           votes: 203,
         },
         {
-          title: 'Solana pazaryeri ücretlerini %2,5’e indir',
-          tag: 'Ücretler',
+          title: 'Hazineden bir üretici hibe havuzunu finanse et',
+          tag: 'Hazine',
           pct: 81,
           votes: 456,
         },
@@ -430,7 +453,7 @@ export const tr = {
           votes: 318,
         },
       ],
-      footer: 'Toplulukla açıkça şekillenir — ayrıntılar önce DAO sekmesine iner.',
+      footer: 'Açıkça şekillenir — ayrıntılar önce DAO sekmesine iner. NXW bir fayda token’ıdır: Nexow’da bir hisse değildir ve temettü ödemez.',
     },
     cta: {
       title: '@handle’ınızı alın ve bir şey yayınlayın.',
