@@ -52,6 +52,9 @@ export const de: SiteContent = {
           { label: 'Für Trader', href: '/for/traders' },
           { label: 'Für Gründer', href: '/for/founders' },
           { label: 'Für Entwickler', href: '/for/builders' },
+          { label: 'Web-App', href: '/web' },
+          { label: 'Desktop-App', href: '/desktop' },
+          { label: 'Mobile-App', href: '/mobile' },
         ],
       },
       {

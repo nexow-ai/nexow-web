@@ -52,6 +52,9 @@ export const uk: SiteContent = {
           { label: 'Для трейдерів', href: '/for/traders' },
           { label: 'Для засновників', href: '/for/founders' },
           { label: 'Для розробників', href: '/for/builders' },
+          { label: 'Вебдодаток', href: '/web' },
+          { label: 'Додаток для комп’ютера', href: '/desktop' },
+          { label: 'Мобільний додаток', href: '/mobile' },
         ],
       },
       {
@@ -71,7 +74,7 @@ export const uk: SiteContent = {
         links: [
           { label: 'Приватність', href: '/privacy' },
           { label: 'Умови використання', href: '/terms' },
-          { label: 'Cookies', href: '/cookies' },
+          { label: 'Файли cookie', href: '/cookies' },
           { label: 'Прийнятне використання', href: '/acceptable-use' },
           { label: 'Правила спільноти', href: '/community-rules' },
           { label: 'Відкрити застосунок', href: 'https://x.nexow.ai' },

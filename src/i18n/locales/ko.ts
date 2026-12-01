@@ -52,6 +52,9 @@ export const ko: SiteContent = {
           { label: '트레이더용', href: '/for/traders' },
           { label: '창업자용', href: '/for/founders' },
           { label: '빌더용', href: '/for/builders' },
+          { label: '웹 앱', href: '/web' },
+          { label: '데스크톱 앱', href: '/desktop' },
+          { label: '모바일 앱', href: '/mobile' },
         ],
       },
       {

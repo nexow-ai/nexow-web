@@ -52,6 +52,9 @@ export const tr = {
           { label: 'Yatırımcılar için', href: '/for/traders' },
           { label: 'Kurucular için', href: '/for/founders' },
           { label: 'Geliştiriciler için', href: '/for/builders' },
+          { label: 'Web uygulaması', href: '/web' },
+          { label: 'Masaüstü uygulaması', href: '/desktop' },
+          { label: 'Mobil uygulama', href: '/mobile' },
         ],
       },
       {

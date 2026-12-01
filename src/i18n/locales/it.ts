@@ -52,6 +52,9 @@ export const it: SiteContent = {
           { label: 'Per i trader', href: '/for/traders' },
           { label: 'Per i founder', href: '/for/founders' },
           { label: 'Per i creator', href: '/for/builders' },
+          { label: 'App web', href: '/web' },
+          { label: 'App desktop', href: '/desktop' },
+          { label: 'App mobile', href: '/mobile' },
         ],
       },
       {

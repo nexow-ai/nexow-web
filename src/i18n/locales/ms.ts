@@ -52,6 +52,9 @@ export const ms = {
           { label: 'Untuk pedagang', href: '/for/traders' },
           { label: 'Untuk pengasas', href: '/for/founders' },
           { label: 'Untuk pembina', href: '/for/builders' },
+          { label: 'Aplikasi web', href: '/web' },
+          { label: 'Aplikasi desktop', href: '/desktop' },
+          { label: 'Aplikasi mudah alih', href: '/mobile' },
         ],
       },
       {

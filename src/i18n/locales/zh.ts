@@ -52,6 +52,9 @@ export const zh: SiteContent = {
           { label: '面向交易者', href: '/for/traders' },
           { label: '面向创始人', href: '/for/founders' },
           { label: '面向开发者', href: '/for/builders' },
+          { label: '网页应用', href: '/web' },
+          { label: '桌面应用', href: '/desktop' },
+          { label: '移动应用', href: '/mobile' },
         ],
       },
       {

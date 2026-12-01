@@ -52,6 +52,9 @@ export const ar: SiteContent = {
           { label: 'للمتداولين', href: '/for/traders' },
           { label: 'للمؤسسين', href: '/for/founders' },
           { label: 'للمطورين', href: '/for/builders' },
+          { label: 'تطبيق الويب', href: '/web' },
+          { label: 'تطبيق سطح المكتب', href: '/desktop' },
+          { label: 'تطبيق الجوال', href: '/mobile' },
         ],
       },
       {

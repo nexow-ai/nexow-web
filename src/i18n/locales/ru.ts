@@ -52,6 +52,9 @@ export const ru: SiteContent = {
           { label: 'Для трейдеров', href: '/for/traders' },
           { label: 'Для основателей', href: '/for/founders' },
           { label: 'Для разработчиков', href: '/for/builders' },
+          { label: 'Веб-приложение', href: '/web' },
+          { label: 'Приложение для компьютера', href: '/desktop' },
+          { label: 'Мобильное приложение', href: '/mobile' },
         ],
       },
       {
@@ -71,7 +74,7 @@ export const ru: SiteContent = {
         links: [
           { label: 'Приватность', href: '/privacy' },
           { label: 'Условия использования', href: '/terms' },
-          { label: 'Cookies', href: '/cookies' },
+          { label: 'Файлы cookie', href: '/cookies' },
           { label: 'Допустимое использование', href: '/acceptable-use' },
           { label: 'Правила сообщества', href: '/community-rules' },
           { label: 'Открыть приложение', href: 'https://x.nexow.ai' },

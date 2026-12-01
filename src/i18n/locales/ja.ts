@@ -52,6 +52,9 @@ export const ja: SiteContent = {
           { label: 'トレーダー向け', href: '/for/traders' },
           { label: '創業者向け', href: '/for/founders' },
           { label: 'ビルダー向け', href: '/for/builders' },
+          { label: 'Web アプリ', href: '/web' },
+          { label: 'デスクトップアプリ', href: '/desktop' },
+          { label: 'モバイルアプリ', href: '/mobile' },
         ],
       },
       {

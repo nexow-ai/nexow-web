@@ -52,6 +52,9 @@ export const he: SiteContent = {
           { label: 'לסוחרים', href: '/for/traders' },
           { label: 'למייסדים', href: '/for/founders' },
           { label: 'לבונים', href: '/for/builders' },
+          { label: 'אפליקציית ווב', href: '/web' },
+          { label: 'אפליקציית דסקטופ', href: '/desktop' },
+          { label: 'אפליקציית מובייל', href: '/mobile' },
         ],
       },
       {

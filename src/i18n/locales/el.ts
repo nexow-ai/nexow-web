@@ -52,6 +52,9 @@ export const el = {
           { label: 'Για traders', href: '/for/traders' },
           { label: 'Για ιδρυτές', href: '/for/founders' },
           { label: 'Για δημιουργούς', href: '/for/builders' },
+          { label: 'Εφαρμογή web', href: '/web' },
+          { label: 'Εφαρμογή υπολογιστή', href: '/desktop' },
+          { label: 'Εφαρμογή κινητού', href: '/mobile' },
         ],
       },
       {
@@ -71,7 +74,7 @@ export const el = {
         links: [
           { label: 'Ιδιωτικότητα', href: '/privacy' },
           { label: 'Όροι χρήσης', href: '/terms' },
-          { label: 'Cookies', href: '/cookies' },
+          { label: 'Πολιτική cookies', href: '/cookies' },
           { label: 'Αποδεκτή χρήση', href: '/acceptable-use' },
           { label: 'Κανόνες κοινότητας', href: '/community-rules' },
           { label: 'Άνοιγμα εφαρμογής', href: 'https://x.nexow.ai' },

@@ -52,6 +52,9 @@ export const nl: SiteContent = {
           { label: 'Voor traders', href: '/for/traders' },
           { label: 'Voor oprichters', href: '/for/founders' },
           { label: 'Voor bouwers', href: '/for/builders' },
+          { label: 'Web-app', href: '/web' },
+          { label: 'Desktop-app', href: '/desktop' },
+          { label: 'Mobiele app', href: '/mobile' },
         ],
       },
       {

@@ -39,6 +39,7 @@ export const pl = {
     video: { play: 'Odtwórz', pause: 'Pauza', soundOn: 'Włącz dźwięk', soundOff: 'Wycisz', soon: 'Nagranie wkrótce' },
   footer: {
     tagline: 'Opisz, czego potrzebujesz. Nexow zamieni to w widżety na kanwie.',
+    socialLabel: 'Media społecznościowe',
     columns: [
       {
         title: 'Produkt',
@@ -51,6 +52,9 @@ export const pl = {
           { label: 'Dla traderów', href: '/for/traders' },
           { label: 'Dla founderów', href: '/for/founders' },
           { label: 'Dla twórców', href: '/for/builders' },
+          { label: 'Aplikacja webowa', href: '/web' },
+          { label: 'Aplikacja desktopowa', href: '/desktop' },
+          { label: 'Aplikacja mobilna', href: '/mobile' },
         ],
       },
       {
