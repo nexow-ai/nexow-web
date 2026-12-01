@@ -88,6 +88,7 @@ export function mountTour(root: HTMLElement): () => void {
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   root.setAttribute('data-3d', '');
+  root.setAttribute('data-ink', ''); // dark in either theme: the site chrome reads it (ChromeTone)
 
   const scene = new Scene();
   const camera = new PerspectiveCamera(34, 1, 0.1, 120);
@@ -491,7 +492,7 @@ export function mountTour(root: HTMLElement): () => void {
     for (const x of owned) x.dispose();
     renderer.dispose();
     for (const el of items) el.removeAttribute('data-active');
-    for (const a of ['data-3d', 'data-scrolled', 'data-immersive', 'data-settled', 'data-dragging']) root.removeAttribute(a);
+    for (const a of ['data-3d', 'data-ink', 'data-scrolled', 'data-immersive', 'data-settled', 'data-dragging']) root.removeAttribute(a);
   };
 }
 

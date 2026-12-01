@@ -33,6 +33,7 @@
     invertedAt,
     type ToneBand,
   } from '../lib/chrome-tone';
+  import { THEME_CHANGE_EVENT } from '../lib/theme';
 
   /* The header bar, not the whole `#site-header`: the mobile menu is a
    * viewport-filling overlay inside it, so it belongs to the page's tone
@@ -69,7 +70,10 @@
    * the page can have grown under it — a lazy image, a font, an act that pins. */
   function measure() {
     const y = window.scrollY;
-    bands = [...document.querySelectorAll<HTMLElement>('.tone-invert')]
+    // `[data-ink]` is a ground that stays dark in either theme (the features page's 3D tour),
+    // so it is the opposite tone only on a light page.
+    const dark = document.documentElement.classList.contains('dark');
+    bands = [...document.querySelectorAll<HTMLElement>(dark ? '.tone-invert' : '.tone-invert, [data-ink]')]
       .filter((el) => el.offsetHeight > 0 && !el.classList.contains('pg-pin'))
       .map((el) => {
         const box = el.getBoundingClientRect();
@@ -99,6 +103,7 @@
 
     window.addEventListener('scroll', schedule, { passive: true, signal });
     window.addEventListener('resize', measure, { passive: true, signal });
+    document.addEventListener(THEME_CHANGE_EVENT, measure, { signal });
     if ('ResizeObserver' in window) {
       ro = new ResizeObserver(measure);
       ro.observe(document.documentElement);
