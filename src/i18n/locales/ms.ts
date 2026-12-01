@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { ms as legal } from '../legal/ms';
+import { ms as product } from '../product/ms';
 
 export const ms = {
   nav: {
@@ -34,6 +35,7 @@ export const ms = {
     mobileNav: 'Mudah alih',
     onThisPage: 'Di halaman ini',
     skipToContent: 'Langkau ke kandungan',
+    video: { play: 'Main', pause: 'Jeda', soundOn: 'Hidupkan bunyi', soundOff: 'Matikan bunyi', soon: 'Rakaman akan datang' },
   },
   footer: {
     tagline: 'Terangkan apa yang anda perlukan. Nexow menjadikannya widget pada kanvas.',
@@ -50,6 +52,9 @@ export const ms = {
           { label: 'Untuk pedagang', href: '/for/traders' },
           { label: 'Untuk pengasas', href: '/for/founders' },
           { label: 'Untuk pembina', href: '/for/builders' },
+          { label: 'Aplikasi web', href: '/web' },
+          { label: 'Aplikasi desktop', href: '/desktop' },
+          { label: 'Aplikasi mudah alih', href: '/mobile' },
         ],
       },
       {
@@ -109,7 +114,11 @@ export const ms = {
       items: [
         {
           q: "Apakah Nexow?",
-          a: "Nexow ialah kanvas widget. Huraikan keperluan anda dalam bahasa biasa dan ia menjana widget yang berfungsi — moodboard, perancang, permainan, alat sosial, pangkalan data, papan pasaran atau aliran kerja tersuai — yang boleh anda susun, edit melalui perbualan, dan guna semula merentas ruang kerja.",
+          a: "Nexow menukar bahasa biasa menjadi widget langsung, papan pemuka penuh dan ejen AI pada kanvas yang anda kawal. Terangkan apa yang anda perlukan — meja pasaran, penjejak tabiat, papan projek, permainan — dan Nexow menulis, menjalankan serta menyemak kodnya, kemudian membolehkan anda memperhalusinya melalui perbualan.",
+        },
+        {
+          q: "Nexow berjalan pada peranti apa?",
+          a: "Mana-mana pelayar moden, apl desktop untuk macOS (Apple Silicon), Windows dan Linux, serta apl iOS dan Android natif dengan widget skrin utama dan skrin kunci. Ruang kerja yang sama disegerakkan merentas semuanya, dan penyambung MCP membawa Nexow ke Claude Code, Cursor dan Codex.",
         },
         {
           q: "Perlukah saya tahu mengekod?",
@@ -117,33 +126,33 @@ export const ms = {
         },
         {
           q: "Perlukah akaun?",
-          a: "Anda boleh mencuba Nexow tanpa akaun. Akaun percuma membuka kredit AI permulaan, sync awan merentas peranti, komuniti, reputasi dan marketplace — tanpa kad kredit. Lebih suka sepenuhnya tempatan? Bawa kunci Anthropic anda sendiri dan kekalkan penjanaan dalam pelayar.",
+          a: "Ya — kanvas memerlukan log masuk. Akaun percuma siap dalam sekejap dan membuka kredit AI permulaan, segerak awan merentas peranti, komuniti, reputasi dan pasaran, tanpa kad kredit. Tidak mahu data anda di pelayan kami? Hidupkan mod privasi untuk menyimpan ruang kerja pada peranti anda, dan bawa kunci Anthropic anda sendiri supaya penjanaan berjalan dalam pelayar.",
         },
         {
           q: "Bagaimana Nexow mengendalikan privasi?",
-          a: "Widget yang dijana berjalan dalam runtime kotak pasir, kelayakan penyambung terhad kepada perkhidmatan yang anda sambungkan, dan versi serta log kekal dengan ruang kerja anda. Sync awan direka supaya widget anda kekal mudah alih dan di bawah kawalan anda.",
+          a: "Widget yang dijana berjalan dalam runtime kotak pasir, kelayakan penyambung terhad kepada perkhidmatan yang anda sambungkan, dan versi serta log kekal dengan ruang kerja anda. Segerak awan direka supaya widget anda kekal mudah alih dan di bawah kawalan anda.",
         },
         {
-          q: "Adakah Nexow hanya untuk trading?",
-          a: "Tidak. Papan pemuka trading ialah ujian tekanan awal untuk widget langsung, tetapi platform ini tujuan umum: penjejak tabiat, papan projek, suapan penyelidikan, alat dalaman dan aliran kerja tersuai semuanya berjalan pada kanvas yang sama.",
+          q: "Adakah Nexow hanya untuk dagangan?",
+          a: "Tidak. Papan pemuka dagangan ialah ujian tekanan awal untuk widget langsung, tetapi platform ini bertujuan umum: penjejak tabiat, papan projek, suapan penyelidikan, alat dalaman dan aliran kerja tersuai semuanya berjalan pada kanvas yang sama.",
         },
         {
           q: "Apakah penyambung?",
-          a: "Penyambung menyambungkan widget kepada data langsung — 90 hari ini merentas pangkalan data, dompet, apl sosial, broker, bursa dan data terbuka. Di mana CORS membenarkan, panggilan boleh berjalan terus dari pelayar. Banyak widget tidak memerlukan penyambung dan menyimpan keadaan secara tempatan sehingga anda sync.",
+          a: "Penyambung menghubungkan widget kepada data langsung: broker, bursa dan pasaran ramalan, pangkalan data, dompet, apl sosial, Gmail dan Google Calendar, penyedia model AI serta data terbuka. Di mana CORS membenarkan, panggilan berjalan terus dari pelayar anda. Banyak widget tidak memerlukan sebarang penyambung dan menyimpan keadaan secara tempatan sehingga anda memilih untuk menyegerakkannya.",
         },
         {
-          q: "Apakah bot dan ejen?",
-          a: "Bot ialah pemerhati awan: mereka menyemak sumber mengikut jadual dan menghantar isyarat atau amaran apabila syarat benar — walaupun tab ditutup. Ejen ialah pekerja AI dengan harness penuh (model, memori, kemahiran, alatan, pengetahuan, pencetus) yang menaakul dalam gelung alatan dan bertindak. Copilot membantu anda bina dan susun ruang kerja itu sendiri.",
+          q: "Apa jadi dengan bot dan ejen?",
+          a: "Kedua-duanya kini menjadi widget apl: widget dengan backend awannya sendiri. Widget apl boleh menjalankan tugas berjadual, menghantar amaran, menempatkan ejen dan pasukan ejen, menerbitkan API HTTP, menyimpan pangkalan data dan menerima pembayaran, walaupun tab anda ditutup. Copilot bekerja di atasnya: sehingga lapan ejen secara selari yang mencari, membina widget dan mengendalikan apl untuk anda, serta bertanya dahulu sebelum apa-apa yang penting.",
         },
         {
           q: "Berapa kosnya?",
-          a: "Free merangkumi kanvas widget penuh, perpustakaan, sync awan, 10 bot, 3 ejen, akses komuniti dan 100,000 kredit AI semasa daftar. Lite dan Elite menambah kredit bulanan, kuota automasi lebih tinggi dan rupa premium — pembayaran akan datang tidak lama lagi. Lihat Pelan untuk perbandingan penuh.",
+          a: "Pelan Percuma merangkumi kanvas penuh, widget tanpa had, segerak awan, akses komuniti, 10 backend widget apl (3 daripadanya dengan AI) dan 100,000 kredit AI semasa mendaftar. Membuka lencana memberi lebih banyak kredit percuma sambil anda membina. Lite ($9.99/bulan) dan Elite ($69.99/bulan) menambah kredit bulanan, lebih banyak backend dan rupa premium. Lihat Pelan untuk perbandingan penuh.",
         },
       ],
     },
     cta: {
-      title: 'Bina widget pertama anda dalam minit berikutnya',
-      subtitle: 'Pratonton langsung dan percuma untuk dicuba. Tiada pendaftaran, tiada persediaan — hanya terangkan apa yang anda ingin lihat.',
+      title: 'Bina widget pertama anda dalam seminit',
+      subtitle: 'Buka pratonton, terangkan satu perkara yang berguna, dan letakkannya pada kanvas anda.',
       primary: 'Lancarkan Nexow',
       secondary: 'Teroka ciri-ciri',
     },
@@ -152,6 +161,28 @@ export const ms = {
     meta: {
       title: 'Komuniti — Nexow',
       description: 'Nexow ialah ruang kerja sosial untuk pembuat: siaran interaktif, papan penyelidikan, papan pemuka langsung, pasaran USDC di Solana, dan DAO yang akan membiarkan komuniti mengemudi peta jalan.',
+    },
+    mocks: {
+      feed: {
+        title: 'komuniti · teroka',
+        tag: 'suapan',
+        shared: 'berkongsi widget',
+        fork: 'salin',
+        typing: 'sedang menaip balasan',
+        live: 'langsung',
+        theme: 'tema baharu di pasaran',
+        install: 'pasang',
+      },
+      board: {
+        title: 'papan · meja penyelidikan',
+        live: 'langsung',
+        board: 'Papan',
+        tiles: ['widget · peta haba', 'yt · ringkasan', 'media · klip', 'hantaran · disemat'],
+        dashboard: 'papan pemuka',
+        open: 'buka pada kanvas',
+        streaming: 'penstriman · 4 widget langsung',
+      },
+      rail: 'USDC · Solana · pindahan terus antara dompet',
     },
     hero: {
       badge: 'Komuniti',
@@ -176,7 +207,7 @@ export const ms = {
         {
           icon: 'sparkles',
           title: 'Siaran widget interaktif',
-          body: 'Lampirkan widget langsung pada siaran. Penonton pratontonnya dalam suapan, kemudian tambah terus ke pustaka — dengan keturunan yang mengkredit kerja anda.',
+          body: 'Lampirkan widget langsung pada siaran. Penonton pratontonnya dalam suapan, kemudian tambah terus ke pustaka — dengan salasilah yang mengkredit kerja anda.',
         },
         {
           icon: 'chat',
@@ -225,17 +256,17 @@ export const ms = {
     grow: {
       eyebrow: 'Tumbuhkan rangkaian',
       title: 'Reputasi yang mengikuti kerja yang anda kongsi.',
-      subtitle: 'Membina, menghantar dan membantu orang lain mendapat mata, pingat dan tahap pada profil awam anda — permukaan reputasi yang sama merentasi Free dan pelan berbayar.',
+      subtitle: 'Membina, menghantar dan membantu orang lain memberi anda mata, pingat dan tahap — serta kredit percuma bagi setiap lencana yang anda buka. Permukaan reputasi yang sama merentasi Free dan pelan berbayar.',
       items: [
         {
           icon: 'trophy',
-          title: 'Mata, pingat & tahap',
-          body: 'Peroleh reputasi untuk widget, bot, kongsi dan aktiviti sosial. Buka pencapaian berperingkat dan pingat jarang yang ditunjukkan pada profil anda.',
+          title: 'Mata, pingat & kredit percuma',
+          body: 'Peroleh reputasi untuk widget, bot, perkongsian dan aktiviti sosial. Buka pencapaian berperingkat dan pingat jarang — setiap peringkat lencana membayar kredit sebenar ke dalam baki anda.',
         },
         {
           icon: 'signal',
           title: 'Temui & ikut',
-          body: 'Layari suapan Discover, tapis mengikut widget, imej atau video, cari orang dan siaran, dan ikut pembuat yang kerja mereka anda mahu dalam strim anda.',
+          body: 'Layari suapan Teroka, tapis mengikut widget, imej atau video, cari orang dan siaran, dan ikut pembuat yang kerja mereka anda mahu dalam strim anda.',
         },
         {
           icon: 'award',
@@ -254,12 +285,12 @@ export const ms = {
       badge: 'Tidak lama lagi',
       title: 'Kembangkan rangkaian. Dapatkan ganjaran bila ia berkompaun.',
       subtitle: 'Jemput pembuat yang menghantar hasil — dan dapat ganjaran bila pengikut baharu masuk orbit anda.',
-      body: 'Ganjaran rujukan dan bonus pengikut ialah langkah seterusnya pada landasan komuniti. Tuntut @handle sekarang supaya anda bersedia bila lejar live.',
+      body: 'Ganjaran rujukan dan bonus pengikut ialah langkah seterusnya pada landasan komuniti. Tuntut @handle sekarang supaya anda bersedia apabila lejar mula beroperasi.',
       pillars: [
         {
           icon: 'gift',
           title: 'Dapat ganjaran dari rujukan',
-          body: 'Kongsi jemputan anda. Bila seseorang yang anda bawa bina, hantar atau naik taraf, anda dapat bahagian upside.',
+          body: 'Kongsi jemputan anda. Bila seseorang yang anda bawa bina, hantar atau naik taraf, anda mendapat sebahagian daripada keuntungannya.',
         },
         {
           icon: 'users',
@@ -276,7 +307,7 @@ export const ms = {
     },
     marketplace: {
       eyebrow: 'Pasaran',
-      title: 'Terbitkan sekali. Jual dalam USDC. Kekalkan keturunan.',
+      title: 'Terbitkan sekali. Jual dalam USDC. Kekalkan salasilah.',
       subtitle: 'Satu dialog kongsi meliputi widget, skrin, ruang kerja, bot, ejen dan tema — percuma dipasang, atau berharga dalam USDC dan diselesaikan di Solana.',
       intro: 'Nexow tidak pernah menjaga wang. Jualan ialah pemindahan token SPL terus dari dompet pembeli kepada anda. Platform mengesahkan rantaian, membuka aset, dan hanya menyimpan perakaunan yang kedua-dua pihak perlukan untuk mempercayai hasilnya.',
       pillars: [
@@ -287,18 +318,18 @@ export const ms = {
         },
         {
           icon: 'history',
-          title: 'Keturunan pada setiap remake',
-          body: 'Jika anda menerbitkan remake, dialog menamakan kerja siapa ia berasal sebelum apa-apa dihantar. Kredit bukan sesuatu yang anda temui kemudian.',
+          title: 'Salasilah pada setiap ciptaan semula',
+          body: 'Jika anda menerbitkan ciptaan semula, dialog menamakan kerja siapa ia berasal sebelum apa-apa dihantar. Kredit bukan sesuatu yang anda temui kemudian.',
         },
         {
           icon: 'shield',
-          title: 'Tiada escrow, tiada potongan platform',
-          body: 'Phantom menandatangani pemindahan USDC. Nexow tidak memegang dana dan tidak mengambil potongan — hanya mengesahkan resit on-chain sebelum membuka pemasangan.',
+          title: 'Tiada eskrow, tiada potongan platform',
+          body: 'Phantom menandatangani pemindahan USDC. Nexow tidak memegang dana dan tidak mengambil potongan — hanya mengesahkan resit dalam rantaian sebelum membuka pemasangan.',
         },
         {
           icon: 'check',
           title: 'Kemas kini kekal dengan pembeli',
-          body: 'Membeli mana-mana versi memberi anda hak kepada versi kemudian daripada pengarang yang sama. Remake orang lain ialah produk berasingan dengan harganya sendiri.',
+          body: 'Membeli mana-mana versi memberi anda hak kepada versi kemudian daripada pengarang yang sama. Ciptaan semula orang lain ialah produk berasingan dengan harganya sendiri.',
         },
       ],
       railTitle: 'Bagaimana pembelian USDC berfungsi',
@@ -307,17 +338,17 @@ export const ms = {
         {
           n: '01',
           title: 'Cipta pesanan',
-          body: 'Checkout bertanya kepada pelayan untuk harga dan dompet penjual — klien tidak pernah mencipta jumlah.',
+          body: 'Halaman pembayaran meminta harga dan dompet penjual daripada pelayan — aplikasi klien tidak pernah menetapkan jumlahnya sendiri.',
         },
         {
           n: '02',
           title: 'Bayar dengan Phantom',
-          body: 'Dompet anda menandatangani pemindahan USDC dengan id pesanan dalam memo dan menyiarkannya di Solana.',
+          body: 'Dompet anda menandatangani pemindahan USDC dengan ID pesanan dalam medan memo dan menyiarkannya di Solana.',
         },
         {
           n: '03',
-          title: 'Sahkan on-chain',
-          body: 'Nexow membaca semula transaksi: disahkan, memo sepadan, baki USDC penjual naik sekurang-kurangnya jumlah disebut, mint betul.',
+          title: 'Sahkan dalam rantaian',
+          body: 'Nexow membaca semula transaksi: disahkan, memo sepadan, baki USDC penjual naik sebanyak jumlah yang disebut harga, token yang betul.',
         },
         {
           n: '04',
@@ -328,13 +359,13 @@ export const ms = {
       railNotes: [
         'Resit disimpan secara setempat sebaik sahaja dompet mengembalikan tandatangan — jika tab ditutup semasa pengesahan, «Selesaikan pembelian» menyambung tanpa membayar dua kali.',
         'Bot yang dipasang tiba dijeda; ejen tidak dilancarkan; tema tidak pernah digunakan secara automatik. Larian pertama sentiasa pilihan anda.',
-        'Bahagian peribadi tidak bergerak: arahan, sejarah sembang, id sambungan, alamat dompet dan memori ejen kekal dengan pengarang.',
+        'Bahagian peribadi tidak bergerak: arahan, sejarah sembang, ID sambungan, alamat dompet dan memori ejen kekal dengan pengarang.',
       ],
       kindsTitle: 'Apa yang boleh anda terbitkan',
       kinds: [
         {
           label: 'Widget',
-          body: 'Kod versi aktif — bersandbox dan boleh dibuat semula.',
+          body: 'Kod versi aktif — berjalan dalam kotak pasir dan boleh dicipta semula.',
         },
         {
           label: 'Skrin & ruang kerja',
@@ -355,31 +386,32 @@ export const ms = {
       ],
     },
     dao: {
-      eyebrow: 'Tadbir urus',
-      badge: 'Tidak lama lagi',
-      title: 'Miliki peta jalan dengan Nexow DAO.',
-      subtitle: 'NXW ialah token tadbir urus. Perolehnya dengan membina dan menghantar; belanjakannya dengan mencadang, mengundi dan mengemudi perbendaharaan bersama.',
-      body: 'Tab DAO sudah ada dalam panel komuniti sebagai teaser — undian sebenar, perbendaharaan dan ganjaran pencipta datang seterusnya. Sementara itu reputasi dan pingat sudah langsung supaya pembuat awal bermula di hadapan.',
+      eyebrow: 'DAO',
+      badge: 'Di rangkaian ujian',
+      title: 'Gunakan Nexow dengannya. Kemudi Nexow dengannya.',
+      subtitle: 'NXW ialah token utiliti dan tadbir urus Nexow di Solana. Belanjakannya untuk kredit AI, barangan dan perkhidmatan; pegangnya untuk mencadang dan mengundi tentang peta jalan dan perbendaharaan.',
+      body: 'NXW telah dicipta di rangkaian ujian Solana pada 14 Ogos 2026, dan DAO sedang diuji di sana sekarang. Rangkaian utama belum ada tarikh; undian, perbendaharaan dan ganjaran NXW diaktifkan bersamanya. Had maksimum 20 juta. Perolehnya dengan membina: reputasi dan pingat sudah langsung, jadi pembuat awal bermula di hadapan.',
+      cta: 'Buka tab DAO',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: 'Cadang',
-          body: 'Cadangkan ciri, penyambung dan peraturan. Sesiapa yang memegang NXW boleh meletakkan idea pada undian.',
+          icon: 'store',
+          title: 'Barangan & perkhidmatan',
+          body: 'Bayar untuk barangan dan perkhidmatan di seluruh Nexow. NXW utiliti dicipta apabila anda memperolehnya dan dibakar apabila anda membelanjakannya.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'Kredit AI',
+          body: 'Tukar NXW dengan kredit yang sama yang menjana dan memperhalus widget anda.',
         },
         {
           icon: 'vote',
-          title: 'Undi',
-          body: 'Undian awam dan telus memutuskan apa yang dibina seterusnya dan dalam urutan apa.',
+          title: 'Cadang & undi',
+          body: 'Pegang NXW untuk meletakkan ciri, penyambung dan peraturan pada undian, kemudian undi secara terbuka.',
         },
         {
           icon: 'vault',
           title: 'Perbendaharaan',
-          body: 'Perbendaharaan bersama membiayai baunti dan geran yang komuniti undi.',
-        },
-        {
-          icon: 'gift',
-          title: 'Ganjaran pencipta',
-          body: 'Pembina mendapat bahagian apabila DAO menghantar dan mempromosikan kerja mereka.',
+          body: 'Undian menentukan apa yang dibiayai oleh perbendaharaan bersama: ganjaran tugasan, geran dan kumpulan dana pencipta.',
         },
       ],
       previewTitle: 'Undian pertama',
@@ -388,7 +420,7 @@ export const ms = {
       votesLabel: '{n} undi',
       proposals: [
         {
-          title: 'Biayai program baunti widget komuniti',
+          title: 'Biayai program ganjaran tugasan widget komuniti',
           tag: 'Perbendaharaan',
           pct: 72,
           votes: 341,
@@ -400,7 +432,7 @@ export const ms = {
           votes: 512,
         },
         {
-          title: 'Sumber terbuka runtime widget',
+          title: 'Jadikan masa jalan widget sumber terbuka',
           tag: 'Peta jalan',
           pct: 64,
           votes: 289,
@@ -412,8 +444,8 @@ export const ms = {
           votes: 203,
         },
         {
-          title: 'Potong yuran pasaran Solana kepada 2.5%',
-          tag: 'Yuran',
+          title: 'Biayai kumpulan geran pencipta daripada perbendaharaan',
+          tag: 'Perbendaharaan',
           pct: 81,
           votes: 456,
         },
@@ -424,7 +456,7 @@ export const ms = {
           votes: 318,
         },
       ],
-      footer: 'Dibentuk secara terbuka dengan komuniti — butiran mendarat dahulu dalam tab DAO.',
+      footer: 'Dibentuk secara terbuka — butiran mendarat dahulu dalam tab DAO. NXW ialah token utiliti: ia bukan saham dalam Nexow dan tidak membayar dividen.',
     },
     cta: {
       title: 'Tuntut @handle anda dan hantar sesuatu.',
@@ -771,7 +803,7 @@ export const ms = {
       },
       {
         q: "Bila ganjaran kredit dan token tiba?",
-        a: "Lencana dan mata sudah hidup hari ini. Menukarkannya kepada kredit dan token tadbir urus NXW datang bersama Nexow DAO; undian pertama meratifikasi jadual akhir. Nombor pada halaman ini ialah cadangan yang kami komitmenkan.",
+        a: "Ganjaran kredit lencana sudah aktif hari ini — setiap peringkat dan pingat membayar kredit prabayar ke dalam baki anda sebaik sahaja aplikasi mengesahkan pembukaan. Pembayaran NXW dan bonus naik tahap tiba bersama Nexow DAO. NXW kini berada di devnet Solana (dicipta pada 14 Ogos 2026); tarikh mainnet akan diumumkan. Bekalan: 10 juta utiliti (dicipta apabila diperoleh, dibakar apabila dibelanjakan untuk barangan & perkhidmatan) serta 10 juta mint terbuka pada 1 USDC setiap satu.",
       },
     ],
     matrix: {
@@ -1279,15 +1311,15 @@ export const ms = {
   rewards: {
     eyebrow: 'Reputasi & ganjaran',
     title: 'Membina di Nexow memberi anda sesuatu',
-    subtitle: 'Setiap siaran, widget, bot dan penerbitan menyumbang kepada satu skor. Skor membuka lencana, lencana membuka tahap — dan apabila DAO dibuka, kedua-duanya membayar dalam kredit dan token tadbir urus.',
+    subtitle: 'Setiap siaran, widget, bot dan penerbitan menyumbang kepada satu skor. Skor membuka lencana, setiap peringkat lencana membayar kredit percuma ke dalam baki anda, dan apabila DAO dibuka, tangga yang sama membayar NXW, token utiliti dan tadbir urus Nexow.',
     live: 'Aktif dalam aplikasi',
     planned: 'Dirancang',
-    plannedNote: 'Mata, lencana, tahap dan ganjaran kredit percuma sudah aktif dalam aplikasi hari ini. Pembayaran NXW dan bonus tahap tiba bersama Nexow DAO — NXW menjalani dry mint pada 14 Ogos 2026.',
+    plannedNote: 'Mata, lencana, tahap dan ganjaran kredit percuma sudah aktif dalam aplikasi hari ini. Pembayaran NXW dan bonus tahap tiba bersama Nexow DAO — NXW kini berada di devnet Solana; tarikh mainnet akan diumumkan.',
     teaser: {
       badges: 'Pingat untuk apa yang anda bina dan hantar',
       levels: 'Pangkat yang dibuka oleh mata reputasi',
       credits: 'Penjanaan AI yang boleh dibelanjakan daripada pembukaan',
-      tokens: 'NXW — tadbir urus, perbendaharaan, kredit & banyak lagi',
+      tokens: 'NXW — token utiliti dan tadbir urus',
     },
     points: {
       title: 'Mata hanyalah kerja anda, dikira',
@@ -1451,9 +1483,9 @@ export const ms = {
     },
     ledger: {
       title: 'Tangga ganjaran',
-      body: 'Setiap pembukaan membayar dua kali: kredit AI yang boleh dibelanjakan, dan NXW — token utiliti Solana untuk tadbir urus, perbendaharaan, kredit dan ganjaran rawak. Jadual yang sama untuk semua, pada setiap pelan.',
+      body: 'Setiap pembukaan lencana membayar kredit AI yang boleh dibelanjakan hari ini. NXW — token utiliti dan tadbir urus Nexow di Solana, untuk kredit, barangan dan perkhidmatan, undian dan perbendaharaan — tiba bersama DAO. Jadual kredit yang sama untuk semua, pada setiap pelan.',
       tokenName: 'NXW',
-      tokenNote: 'NXW tangga datang daripada kolam utiliti 10 juta: dicipta dan dibakar apabila dibelanjakan untuk barangan dan perkhidmatan.',
+      tokenNote: 'NXW tangga datang daripada kolam utiliti 10 juta: dicipta apabila diperoleh, dibakar apabila dibelanjakan untuk barangan dan perkhidmatan.',
       colUnlock: 'Pembukaan',
       colCount: 'Tersedia',
       colPoints: 'Mata',
@@ -1479,7 +1511,7 @@ export const ms = {
       months: '= {n} bulan penjanaan bertaraf Elite, diperoleh',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Satu token. Lima tugas. Dua puluh juta maksimum.',
+        title: 'Satu token. Dua peranan. Dua puluh juta maksimum.',
         body: 'NXW ialah cara DAO benar-benar berjalan — bukan pelekat pada slaid pelan hala tuju. Undi, biayai, peroleh, belanja, dapat kejutan. Peraturannya tidak boleh diubah. Tokennya boleh dipindahkan. Ia didagangkan.',
         traits: [
           'Tidak boleh diubah',
@@ -1488,19 +1520,19 @@ export const ms = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Mint devnet',
             value: '14 Ogos 2026',
-            note: 'NXW mula beroperasi di Solana. Tandakan harinya.',
+            note: 'Dicipta di devnet Solana untuk ujian. Tarikh mainnet akan diumumkan.',
           },
           {
             label: 'Kolam utiliti',
             value: '10 juta NXW',
-            note: 'Dicipta dan dibakar apabila ditukar dengan barangan & perkhidmatan.',
+            note: 'Dicipta apabila diperoleh, dibakar apabila dibelanjakan untuk barangan & perkhidmatan.',
           },
           {
             label: 'Mint terbuka',
             value: '10 juta · 1 USDC',
-            note: 'Sesiapa sahaja boleh mint dalam DAO pada hari dry mint — satu USDC setiap satu.',
+            note: 'Sesiapa sahaja boleh mint dalam DAO semasa pelancaran mainnet — satu USDC setiap satu.',
           },
           {
             label: 'Had maksimum',
@@ -1535,7 +1567,7 @@ export const ms = {
     },
     dao: {
       title: 'Bukan misi sampingan',
-      body: 'NXW ialah token utiliti Solana yang menentukan pelan hala tuju, menggerakkan perbendaharaan, membeli kredit dan memberi ganjaran rawak. Perolehnya dengan membina. Gunakannya dengan bersungguh-sungguh.',
+      body: 'NXW ialah token utiliti dan tadbir urus Nexow di Solana: ia membeli kredit, barangan dan perkhidmatan, menentukan pelan hala tuju dan menggerakkan perbendaharaan. Perolehnya dengan membina. Gunakannya dengan bersungguh-sungguh.',
       cards: [
         {
           icon: 'vote',
@@ -1576,6 +1608,8 @@ export const ms = {
       packCta: 'Buka aplikasi',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,

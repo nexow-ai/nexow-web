@@ -4,11 +4,14 @@
  * hoverable step nodes. Illustrative (aria-hidden).
  */
 import Icon from './Icon.astro';
+import { useContent } from '../i18n/content';
+import { getLangFromUrl } from '../i18n/utils';
 
 interface Props {
   steps: { n: string; title: string }[];
 }
 const { steps } = Astro.props;
+const rail = useContent(getLangFromUrl(Astro.url)).communityPage.mocks!.rail;
 ---
 
 <div class="mkt-flow relative mx-auto w-full max-w-2xl" aria-hidden="true" data-motion="rise">
@@ -97,7 +100,7 @@ const { steps } = Astro.props;
 
   <div class="mkt-badge mt-8 flex items-center justify-center gap-2 rounded-full border border-brand-200/70 bg-gradient-to-r from-brand-50 via-white to-accent-50/60 px-4 py-2.5 font-mono text-xs text-brand-800 shadow-sm">
     <Icon name="bolt" class="size-3.5 text-brand-600 mkt-bolt" />
-    USDC · Solana · direct wallet transfer
+    {rail}
   </div>
 </div>
 

@@ -35,7 +35,8 @@ for (const file of files) {
   if (wanted.size && !wanted.has(slug)) continue;
   const input = join(SRC, file);
   const phone = slug.endsWith('-phone');
-  const scale = phone ? 'scale=720:-2' : 'scale=1280:-2';
+  // Downscale only: a smaller capture keeps its size rather than growing the file.
+  const scale = `scale='min(${phone ? 720 : 1280},iw)':-2`;
   const vf = `fps=30,${scale}`;
 
   // Raise the CRF until each file fits the budget.
