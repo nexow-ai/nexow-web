@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { zh as legal } from '../legal/zh';
+import { zh as product } from '../product/zh';
 
 export const zh: SiteContent = {
   nav: {
@@ -34,6 +35,7 @@ export const zh: SiteContent = {
     mobileNav: '移动端',
     onThisPage: '本页目录',
     skipToContent: '跳到正文',
+    video: { play: '播放', pause: '暂停', soundOn: '开启声音', soundOff: '关闭声音', soon: '录屏即将上线' },
   },
   footer: {
     tagline: '描述你需要什么，Nexow 就把它变成画布上的组件。',
@@ -50,6 +52,9 @@ export const zh: SiteContent = {
           { label: '面向交易者', href: '/for/traders' },
           { label: '面向创始人', href: '/for/founders' },
           { label: '面向开发者', href: '/for/builders' },
+          { label: '网页应用', href: '/web' },
+          { label: '桌面应用', href: '/desktop' },
+          { label: '移动应用', href: '/mobile' },
         ],
       },
       {
@@ -108,42 +113,46 @@ export const zh: SiteContent = {
       subtitle: "关于 Nexow 是什么、如何运作以及费用的直接说明。",
       items: [
         {
-          q: "Nexow 是什么？",
-          a: "Nexow 是一个小组件画布。用自然语言描述你需要的东西，它就会生成可运行的小组件——情绪板、习惯计划、小游戏、社交工具、数据库、行情面板或自定义工作流——你可以自由排布、用对话编辑，并在不同工作区复用。",
+          q: 'Nexow 是什么？',
+          a: 'Nexow 把平实的语言变成实时组件、完整仪表盘和 AI 智能体，放在一块由你掌控的画布上。描述你需要的东西——行情台、习惯追踪器、项目看板、一个游戏——Nexow 就会编写、运行并检查代码，然后让你通过对话继续打磨。',
         },
         {
-          q: "需要会写代码吗？",
-          a: "不需要。自然语言就足以生成和打磨小组件。如果你会读代码，每个小组件的源码、版本与日志都可以查看、回滚或微调。",
+          q: 'Nexow 能在哪些设备上运行？',
+          a: '任何现代浏览器；macOS（Apple Silicon）、Windows 和 Linux 桌面应用；以及支持主屏幕和锁屏组件的原生 iOS 与 Android 应用。同一个工作区在所有设备间同步，MCP 连接器还能把 Nexow 带进 Claude Code、Cursor 和 Codex。',
         },
         {
-          q: "一定要注册账号吗？",
-          a: "可以先试用。免费账号可解锁起步 AI 积分、跨设备云同步、社区、声誉与市场——无需信用卡。更想完全本地？用你自己的 Anthropic 密钥，把生成留在浏览器里。",
+          q: '需要会写代码吗？',
+          a: '不需要。自然语言就足以生成和打磨组件。如果你会读代码，每个组件的源码、版本与日志都可以查看、回滚或微调。',
         },
         {
-          q: "Nexow 如何处理隐私？",
-          a: "生成的小组件在沙箱运行时中执行，连接器凭据仅限于你接入的服务，版本与日志留在你的工作区。云同步的设计目标是让小组件可移植且由你掌控。",
+          q: '一定要注册账号吗？',
+          a: '是的——画布需要登录后使用。注册免费账户只需片刻，即可解锁起步 AI 积分、跨设备云同步、社区、声誉与市场，无需信用卡。不想把数据放在我们的服务器上？开启隐私模式，把工作区存在你的设备上，再用你自己的 Anthropic 密钥，让生成在浏览器中运行。',
         },
         {
-          q: "Nexow 只做交易吗？",
-          a: "不是。交易面板曾是实时小组件的早期压力测试，但平台是通用的：习惯追踪、项目看板、研究信息流、内部工具和自定义工作流都跑在同一块画布上。",
+          q: 'Nexow 如何处理隐私？',
+          a: '生成的组件在沙箱运行时中执行，连接器凭据仅限于你接入的服务，版本与日志留在你的工作区。云同步的设计目标是让组件可移植，并始终由你掌控。',
         },
         {
-          q: "连接器是什么？",
-          a: "连接器把小组件接到实时数据——今天已有 90 个，覆盖数据库、钱包、社交应用、券商、交易所与开放数据。在 CORS 允许时，请求可直接从浏览器发出。许多小组件无需连接器，状态先存本地，直到你选择同步。",
+          q: 'Nexow 只做交易吗？',
+          a: '不是。交易仪表盘曾是实时组件的早期压力测试，但平台是通用的：习惯追踪、项目看板、研究信息流、内部工具和自定义工作流都跑在同一块画布上。',
         },
         {
-          q: "机器人和智能体是什么？",
-          a: "机器人是云端守望者：按计划检查某个数据源，条件成立时发出信号或告警——即使标签页已关闭。智能体是带完整 harness（模型、记忆、技能、工具、知识、触发器）的 AI 工作者，在工具循环中推理并采取行动。Copilot 则帮助你构建和整理工作区本身。",
+          q: '连接器是什么？',
+          a: '连接器把组件接到实时数据：券商、交易所和预测市场、数据库、钱包、社交应用、Gmail 和 Google 日历、AI 模型提供商以及开放数据。在 CORS 允许时，请求直接从你的浏览器发出。许多组件根本不需要连接器，状态保存在本地，直到你选择同步。',
         },
         {
-          q: "费用如何？",
-          a: "Free 包含完整小组件画布、资料库、云同步、10 个机器人、3 个智能体、社区访问，以及注册时的 100,000 AI 积分。Lite 与 Elite 增加每月积分、更高自动化配额与高级外观——付费结算即将上线。完整对比见方案页。",
+          q: '机器人和智能体去哪了？',
+          a: '它们变成了应用组件：拥有自己云端后端的组件。应用组件可以运行定时任务、发出提醒、托管智能体和智能体团队、发布 HTTP API、维护数据库并收款，即使标签页已关闭。Copilot 在此之上工作：最多八个智能体并行，替你搜索、构建组件和操作应用，遇到要紧的事会先问你。',
+        },
+        {
+          q: '费用如何？',
+          a: 'Free 包含完整画布、无限组件、云同步、社区访问、10 个应用组件后端（其中 3 个支持 AI），以及注册时赠送的 100,000 AI 积分。解锁徽章会在你构建的过程中发放更多免费积分。Lite（$9.99/月）和 Elite（$69.99/月）增加每月积分、更多后端和高级外观。完整对比见方案页。',
         },
       ],
     },
     cta: {
       title: '在接下来一分钟内构建你的第一个组件',
-      subtitle: '预览版已上线，可免费试用。无需注册，无需设置——只需描述你想看到什么。',
+      subtitle: '打开预览版，描述一件有用的东西，把它放到你的画布上。',
       primary: '启动 Nexow',
       secondary: '探索功能',
     },
@@ -152,6 +161,28 @@ export const zh: SiteContent = {
     meta: {
       title: '社区 — Nexow',
       description: 'Nexow 是面向创作者的社交工作区：互动帖子、研究看板、实时仪表盘、Solana 上的 USDC 市场，以及即将到来、由社区主导路线图的 DAO。',
+    },
+    mocks: {
+      feed: {
+        title: '社区 · 发现',
+        tag: '动态',
+        shared: '分享了一个组件',
+        fork: '复刻',
+        typing: '正在输入回复',
+        live: '在线',
+        theme: '市场上新了主题',
+        install: '安装',
+      },
+      board: {
+        title: '看板 · 研究台',
+        live: '实时',
+        board: '看板',
+        tiles: ['组件 · 热力图', 'yt · 简报', '媒体 · 片段', '帖子 · 已置顶'],
+        dashboard: '仪表盘',
+        open: '在画布打开',
+        streaming: '直播中 · 4 个组件在线',
+      },
+      rail: 'USDC · Solana · 钱包直接转账',
     },
     hero: {
       badge: '社区',
@@ -186,7 +217,7 @@ export const zh: SiteContent = {
         {
           icon: 'mail',
           title: '实时聊天',
-          body: '一对一与群组私信，含在线状态与反应，可从账户或 Dock 进入 — 好友与联系人一键可达。',
+          body: '一对一与群组私信，含在线状态与反应，可从账户或程序坞进入 — 好友与联系人一键可达。',
         },
         {
           icon: 'users',
@@ -235,7 +266,7 @@ export const zh: SiteContent = {
         {
           icon: 'signal',
           title: '发现与关注',
-          body: '浏览 Discover 动态，按小组件、图片或视频筛选，搜索人物与帖子，关注你想看进信息流的创作者。',
+          body: '浏览“发现”动态，按小组件、图片或视频筛选，搜索人物与帖子，关注你想看进信息流的创作者。',
         },
         {
           icon: 'award',
@@ -312,7 +343,7 @@ export const zh: SiteContent = {
         {
           n: '02',
           title: '用 Phantom 支付',
-          body: '钱包签署带订单 id 备忘录的 USDC 转账，并在 Solana 上广播。',
+          body: '钱包签署带订单 ID 备忘录的 USDC 转账，并在 Solana 上广播。',
         },
         {
           n: '03',
@@ -328,7 +359,7 @@ export const zh: SiteContent = {
       railNotes: [
         '钱包一返回签名，回执即本地保存 — 若确认中途关闭标签页，「完成购买」可续办且不会二次付款。',
         '安装的机器人处于暂停；智能体未部署；主题永不自动应用。第一次运行始终由你决定。',
-        '私密内容不会随行：提示词、聊天记录、连接 id、钱包地址与智能体记忆留在作者侧。',
+        '私密内容不会随行：提示词、聊天记录、连接 ID、钱包地址与智能体记忆留在作者侧。',
       ],
       kindsTitle: '你可以发布什么',
       kinds: [
@@ -355,31 +386,32 @@ export const zh: SiteContent = {
       ],
     },
     dao: {
-      eyebrow: '治理',
-      badge: '即将推出',
-      title: '用 Nexow DAO 拥有路线图。',
-      subtitle: 'NXW 是治理代币。通过构建与发布获得；通过提案、投票与共同金库调度来花费。',
-      body: '社区面板里已有 DAO 标签作为预告 — 真正的投票、金库与创作者奖励随后上线。在此之前，声誉与勋章已上线，让早期创作者抢先一步。',
+      eyebrow: 'DAO',
+      badge: '已在 devnet 上',
+      title: '用它使用 Nexow。用它掌舵 Nexow。',
+      subtitle: 'NXW 是 Nexow 在 Solana 上的实用与治理代币。用它购买 AI 积分、商品与服务；持有它即可就路线图与金库提案和投票。',
+      body: 'NXW 已于 2026 年 8 月 14 日在 Solana devnet 上铸造，DAO 目前正在那里测试。主网尚无日期；投票、金库与 NXW 奖励将随主网一同开启。硬上限 2000 万枚。靠构建赚取：声誉与勋章已上线，让早期创作者抢先一步。',
+      cta: '打开 DAO 标签',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: '提案',
-          body: '提出功能、连接器与规则。持有 NXW 即可把想法放上选票。',
+          icon: 'store',
+          title: '商品与服务',
+          body: '在 Nexow 各处支付商品与服务。实用型 NXW 在你赚取时铸造，在你花费时销毁。',
+        },
+        {
+          icon: 'sparkles',
+          title: 'AI 积分',
+          body: '用 NXW 兑换生成与打磨小组件所用的同一种积分。',
         },
         {
           icon: 'vote',
-          title: '投票',
-          body: '公开透明的投票决定下一步构建什么、以何顺序。',
+          title: '提案与投票',
+          body: '持有 NXW 即可把功能、连接器与规则放上选票，然后公开投票。',
         },
         {
           icon: 'vault',
           title: '金库',
-          body: '共享金库资助社区投票通过的赏金与资助。',
-        },
-        {
-          icon: 'gift',
-          title: '创作者奖励',
-          body: '当 DAO 发布并推广其作品时，构建者获得分成。',
+          body: '投票决定共享金库资助什么：赏金、资助与创作者奖池。',
         },
       ],
       previewTitle: '首批选票',
@@ -412,8 +444,8 @@ export const zh: SiteContent = {
           votes: 203,
         },
         {
-          title: '将 Solana 市场手续费降至 2.5%',
-          tag: '费用',
+          title: '从金库出资设立创作者资助池',
+          tag: '金库',
           pct: 81,
           votes: 456,
         },
@@ -424,7 +456,7 @@ export const zh: SiteContent = {
           votes: 318,
         },
       ],
-      footer: '与社区公开共创 — 细节会先出现在 DAO 标签。',
+      footer: '公开共创 — 细节会先出现在 DAO 标签。NXW 是实用型代币：它不是 Nexow 的股份，也不派发分红。',
     },
     cta: {
       title: '领取你的 @handle，发布点什么。',
@@ -839,22 +871,22 @@ export const zh: SiteContent = {
       },
       {
         q: "积分与代币奖励何时落地？",
-        a: "徽章与积分今天已上线。把它们换成积分与 NXW 治理代币会随 Nexow DAO 推出；首次投票将批准最终时间表。本页数字是我们提交的提案。",
+        a: "徽章积分奖励今天已上线——应用验证解锁后，每个等级与勋章都会把预付积分打入你的余额。NXW 发放与升级奖励将随 Nexow DAO 推出。NXW 现已在 Solana devnet 上（2026 年 8 月 14 日铸造）；主网日期待公布。供应：1000 万实用池（赚取时铸造，用于商品与服务时销毁）加 1000 万公开铸造，每枚 1 USDC。",
       },
     ],
   },
   rewards: {
     eyebrow: '声望与奖励',
     title: '在 Nexow 上创作，会有回报',
-    subtitle: '每一条帖子、每个小组件、每个机器人和每次发布，都会汇入同一个分数。分数解锁徽章，徽章解锁等级——DAO 开放后，两者都会以积分和治理代币结算。',
+    subtitle: '每一条帖子、每个小组件、每个机器人和每次发布，都会汇入同一个分数。分数解锁徽章，每个徽章等级都会把免费积分打入你的余额；DAO 开放后，同一阶梯还会发放 NXW——Nexow 的实用与治理代币。',
     live: '已在应用中上线',
     planned: '规划中',
-    plannedNote: '积分、徽章、等级和免费积分奖励今天已经在应用里运行。NXW 发放与升级奖励将随 Nexow DAO 一起上线——NXW 于 2026 年 8 月 14 日 dry mint。',
+    plannedNote: '积分、徽章、等级和免费积分奖励今天已经在应用里运行。NXW 发放与升级奖励将随 Nexow DAO 一起上线——NXW 现已在 Solana devnet 上；主网日期待公布。',
     teaser: {
       badges: '为你构建与发布的成果颁发勋章',
       levels: '凭声誉积分解锁的等级',
       credits: '解锁后可用于 AI 生成的积分',
-      tokens: '你赚取的 DAO 治理代币',
+      tokens: 'NXW——实用与治理代币',
     },
     points: {
       title: '积分就是你的成果，如实计数',
@@ -1018,9 +1050,9 @@ export const zh: SiteContent = {
     },
     ledger: {
       title: '奖励阶梯',
-      body: '每次解锁都双份结算：可直接消费的 AI 积分，以及 NXW——Nexow DAO 的治理代币。所有人、所有方案，同一套标准。',
+      body: '每次徽章解锁今天就会发放可直接消费的 AI 积分。NXW——Nexow 在 Solana 上的实用与治理代币，用于积分、商品与服务、投票和金库——将随 DAO 推出。所有人、所有方案，同一套积分标准。',
       tokenName: 'NXW',
-      tokenNote: '阶梯 NXW 来自 1000 万枚的实用池——用于购买商品和服务时铸造并销毁。',
+      tokenNote: '阶梯 NXW 来自 1000 万枚的实用池——赚取时铸造，用于商品和服务时销毁。',
       colUnlock: '解锁项',
       colCount: '可获得',
       colPoints: '积分',
@@ -1046,7 +1078,7 @@ export const zh: SiteContent = {
       months: '= 相当于赚到 {n} 个月 Elite 级别的生成量',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: '一个代币。五种用途。上限两千万。',
+        title: '一个代币。两种角色。上限两千万。',
         body: 'NXW 是 DAO 真正的运转方式——不是路线图幻灯片上的一张贴纸。投票、出资、赚取、消费、收获惊喜。规则不可更改，代币可转让，并且可交易。',
         traits: [
           '不可更改',
@@ -1055,19 +1087,19 @@ export const zh: SiteContent = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet 铸造',
             value: '2026 年 8 月 14 日',
-            note: 'NXW 在 Solana 上线。记下这一天。',
+            note: '已在 Solana devnet 上铸造用于测试。主网日期待公布。',
           },
           {
             label: '实用池',
             value: '1000 万 NXW',
-            note: '兑换商品与服务时铸造并销毁。',
+            note: '赚取时铸造，用于商品与服务时销毁。',
           },
           {
             label: '公开铸造',
             value: '1000 万 · 1 USDC',
-            note: 'Dry mint 当天，任何人都可以在 DAO 中铸造——每枚 1 USDC。',
+            note: '主网上线时，任何人都可以在 DAO 中铸造——每枚 1 USDC。',
           },
           {
             label: '硬上限',
@@ -1102,7 +1134,7 @@ export const zh: SiteContent = {
     },
     dao: {
       title: 'DAO 拿它做什么',
-      body: 'NXW 不是支线任务——路线图就是这样决定的。靠创作赚取，靠投票花掉。',
+      body: 'NXW 是 Nexow 在 Solana 上的实用与治理代币：它能购买积分、商品与服务，决定路线图，调度金库。靠创作赚取。认真用起来。',
       cards: [
         {
           icon: 'vote',
@@ -1572,6 +1604,8 @@ export const zh: SiteContent = {
       ctaSecondary: '加入社区',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,

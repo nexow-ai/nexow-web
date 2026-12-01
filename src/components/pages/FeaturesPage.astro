@@ -535,6 +535,10 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
   :global(html:has([data-feature-tour][data-dragging])) {
     scroll-snap-type: none;
   }
+  /* The page arrows would sit on the chapter timeline, so they wait for the tour to end. */
+  :global(html:has([data-feature-tour][data-3d]:not([data-scrolled])) .page-nav) {
+    visibility: hidden;
+  }
   /* While the tour fills the screen, the site chrome steps aside. */
   :global(html:has([data-feature-tour][data-immersive]) :is(#site-header, [data-section-nav], .page-nav, #tour-hud, .dot-field)) {
     opacity: 0;
@@ -920,7 +924,7 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
       top: 4.5rem;
     }
     .feature-tour[data-3d] .tour-title {
-      font-size: 2.1rem;
+      font-size: min(2.1rem, 8vw);
     }
     .feature-tour[data-3d] .tour-card__head {
       top: 4.25rem;
@@ -948,9 +952,52 @@ const sections = [...chapters.map((ch) => ({ id: ch.id, label: ch.title })), { i
       font-size: 0;
       gap: 0;
     }
+    .feature-tour[data-3d] .tour-chip[aria-current] {
+      min-width: max-content;
+    }
     .feature-tour[data-3d] .tour-chip[aria-current] .tour-chip__label {
       font-size: 0.65rem;
       gap: 0.4rem;
+    }
+  }
+
+  /* Landscape phone: one-line titles and a short caption beside its button leave room for the screen. */
+  @media (max-height: 32rem) {
+    .feature-tour[data-3d] .tour-top {
+      top: 0.75rem;
+    }
+    .feature-tour[data-3d] .tour-intro {
+      top: 4.5rem;
+    }
+    .feature-tour[data-3d] .tour-badge,
+    .feature-tour[data-3d] .tour-hint,
+    .feature-tour[data-3d] .tour-step__body {
+      display: none;
+    }
+    .feature-tour[data-3d] .tour-title,
+    .feature-tour[data-3d] .tour-card__title {
+      margin-top: 0.25rem;
+      font-size: 1.5rem;
+    }
+    .feature-tour[data-3d] .tour-card__head {
+      top: 3.5rem;
+    }
+    .feature-tour[data-3d] .tour-card__foot {
+      bottom: 2.75rem;
+      flex-direction: row;
+      align-items: center;
+      gap: 1rem;
+    }
+    .feature-tour[data-3d] .tour-card__body {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      font-size: 0.85rem;
+      line-height: 1.45;
+    }
+    .feature-tour[data-3d] .tour-timeline {
+      bottom: 0.75rem;
     }
   }
 

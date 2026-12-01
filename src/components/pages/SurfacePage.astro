@@ -38,7 +38,7 @@ const frame = FRAME[surface];
 // dashboards it aliases. A slot with neither shows no media rather than a placeholder.
 const shots = Object.fromEntries(
   Object.entries(
-    import.meta.glob<{ default: ImageMetadata }>(['../../assets/stills/*', '../../assets/dashboards/*'], { eager: true }),
+    import.meta.glob<{ default: ImageMetadata }>(['../../assets/stills/*', '../../assets/dashboards/*.{png,jpg,jpeg}'], { eager: true }),
   ).map(([path, m]) => [path.split('/').pop()!.replace(/\.\w+$/, ''), m.default]),
 );
 const ALIAS: Record<string, string> = { 'desktop-hero': 'live-planet', 'desktop-permissions': 'web-copilot' };
@@ -77,7 +77,7 @@ const sections = [
     subtitle={t.hero.subtitle}
   />
 
-  <nav aria-label={t.hero.badge} class="container-page -mt-6 pb-8">
+  <nav aria-label={t.hero.badge} class="container-page relative z-10 -mt-6 pb-8">
     <ul class="mx-auto flex max-w-md justify-center gap-2">
       {
         OTHERS.map((o) => (

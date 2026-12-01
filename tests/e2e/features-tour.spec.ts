@@ -46,3 +46,20 @@ test('turns into a 3D tour that the arrow keys step through', async ({ page }) =
   await expect(items.nth(1)).toHaveAttribute('data-active', '');
   await expect(items.first()).not.toHaveAttribute('data-active');
 });
+
+test.describe('on a light page', () => {
+  test.use({ colorScheme: 'light' });
+
+  test('paints the header for the dark tour behind it', async ({ page }) => {
+    await page.goto('/features', { waitUntil: 'load' });
+    const mounted = await page
+      .waitForFunction(() => document.querySelector('[data-feature-tour]')?.hasAttribute('data-3d'), null, { timeout: 8000 })
+      .then(
+        () => true,
+        () => false,
+      );
+    test.skip(!mounted, 'this browser has no WebGL');
+    await expect(page.locator('html')).not.toHaveClass(/\bdark\b/);
+    await expect(page.locator('#site-nav')).toHaveClass(/chrome-invert/);
+  });
+});

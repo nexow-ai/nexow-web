@@ -40,6 +40,7 @@ export const en: SiteContent = {
     mobileNav: 'Mobile',
     onThisPage: 'On this page',
     skipToContent: 'Skip to content',
+    video: { play: 'Play', pause: 'Pause', soundOn: 'Sound on', soundOff: 'Sound off', soon: 'Recording coming soon' },
   },
   footer: {
     tagline: 'Describe what you need. Nexow turns it into widgets on a canvas.',
@@ -175,7 +176,7 @@ export const en: SiteContent = {
       note: 'Free account · 100K AI credits to start · No card needed',
       platforms: ['Web', 'macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP'],
       stageAlt:
-        'Nexow on the web: a live crypto heatmap, a Fear & Greed gauge, stablecoin supply and a Solana token desk',
+        'A live quant trading dashboard: a trade feed, a neural-network visual of the strategy and running quant metrics',
     },
     build: {
       eyebrow: 'Build',
@@ -203,6 +204,30 @@ export const en: SiteContent = {
           alt: 'A 3D globe of world events since 2000: a search for Israel, a zoom into its events, then the Passover massacre card, its Street View and its Wikipedia summary',
         },
         {
+          id: 'fx-desk',
+          label: 'FX desk',
+          caption: 'OANDA account health, a returns heatmap across FX, metals, energy and indices, currency strength and 3D correlations, all live.',
+          alt: 'An FX desk on OANDA data: account health, a live gold chart, a returns heatmap across FX, metals, energy and indices, a currency strength index, a 3D correlation surface, a watchlist and open positions',
+        },
+        {
+          id: 'quant-desk',
+          label: 'Trading dashboard',
+          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
+          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
+        },
+        {
+          id: 'perp-desk',
+          label: 'Perp desk',
+          caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
+          alt: 'A perpetuals desk: order-book depth with a live tape, Hyperliquid perps with funding and open interest, and a cross-exchange spread chart',
+        },
+        {
+          id: 'crypto-market',
+          label: 'Crypto market',
+          caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
+          alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
+        },
+        {
           id: 'live-planet',
           label: 'Live planet',
           caption: 'Every earthquake in the last 24 hours, the ISS overhead right now and a rain radar you can scrub through.',
@@ -215,18 +240,6 @@ export const en: SiteContent = {
           alt: 'A weather and sky screen: forecast, air quality, aurora oval, golden hour and moon phase widgets',
         },
         {
-          id: 'crypto-market',
-          label: 'Crypto market',
-          caption: 'A live heatmap of the top 50 coins, the Fear & Greed gauge, stablecoin supply and a Solana token desk.',
-          alt: 'A crypto market screen: a heatmap of the top 50 coins, a Fear & Greed gauge, stablecoin supply and a Jupiter token desk',
-        },
-        {
-          id: 'perp-desk',
-          label: 'Perp desk',
-          caption: 'Order-book depth, Hyperliquid perps and the BTC spread across five exchanges.',
-          alt: 'A perpetuals desk: order-book depth with a live tape, Hyperliquid perps with funding and open interest, and a cross-exchange spread chart',
-        },
-        {
           id: 'personal-finance',
           label: 'Personal finance',
           caption: 'Net worth, subscriptions, a loan calculator and a currency converter with alerts.',
@@ -237,12 +250,6 @@ export const en: SiteContent = {
           label: 'Creative studio',
           caption: 'A sketch pad, a 16-step drum machine and a colour palette generator.',
           alt: 'A creative screen: a sketch pad with a rainbow drawing, a drum pad sequencer and a colour palette generator',
-        },
-        {
-          id: 'quant-desk',
-          label: 'Quant desk',
-          caption: 'Order flow, implied volatility, a risk monitor and the economic calendar on one screen.',
-          alt: 'A quant desk: an order-flow footprint chart, a correlation and risk monitor, an implied-volatility panel and an economic calendar',
         },
         {
           id: 'newsroom',
@@ -351,6 +358,28 @@ export const en: SiteContent = {
       title: 'Community — Nexow',
       description:
         'Nexow is a social workspace for makers: interactive posts, research boards, live dashboards, a USDC marketplace on Solana, and a coming DAO that lets the community steer the roadmap.',
+    },
+    mocks: {
+      feed: {
+        title: 'community · discover',
+        tag: 'feed',
+        shared: 'shared a widget',
+        fork: 'fork',
+        typing: 'typing a reply',
+        live: 'live',
+        theme: 'new theme in marketplace',
+        install: 'install',
+      },
+      board: {
+        title: 'board · research desk',
+        live: 'live',
+        board: 'Board',
+        tiles: ['widget · heatmap', 'yt · brief', 'media · clip', 'post · pinned'],
+        dashboard: 'dashboard',
+        open: 'open on canvas',
+        streaming: 'streaming · 4 widgets live',
+      },
+      rail: 'USDC · Solana · direct wallet transfer',
     },
     hero: {
       badge: 'Community',

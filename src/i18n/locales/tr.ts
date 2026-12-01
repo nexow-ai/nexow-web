@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { tr as legal } from '../legal/tr';
+import { tr as product } from '../product/tr';
 
 export const tr = {
   nav: {
@@ -34,6 +35,7 @@ export const tr = {
     mobileNav: 'Mobil',
     onThisPage: 'Bu sayfada',
     skipToContent: 'İçeriğe atla',
+    video: { play: 'Oynat', pause: 'Duraklat', soundOn: 'Sesi aç', soundOff: 'Sesi kapat', soon: 'Kayıt yakında' },
   },
   footer: {
     tagline: 'Neye ihtiyacınız olduğunu anlatın. Nexow onu kanvas üzerinde widget’lara dönüştürür.',
@@ -50,6 +52,9 @@ export const tr = {
           { label: 'Yatırımcılar için', href: '/for/traders' },
           { label: 'Kurucular için', href: '/for/founders' },
           { label: 'Geliştiriciler için', href: '/for/builders' },
+          { label: 'Web uygulaması', href: '/web' },
+          { label: 'Masaüstü uygulaması', href: '/desktop' },
+          { label: 'Mobil uygulama', href: '/mobile' },
         ],
       },
       {
@@ -109,41 +114,45 @@ export const tr = {
       items: [
         {
           q: "Nexow nedir?",
-          a: "Nexow bir widget tuvalidir. İhtiyacınızı sade dille anlatın; çalışan bir widget üretir — moodboard’lar, planlayıcılar, oyunlar, sosyal araçlar, veritabanları, piyasa panelleri veya özel iş akışları — düzenleyebilir, konuşmayla düzenleyebilir ve çalışma alanları arasında yeniden kullanabilirsiniz.",
+          a: "Nexow gündelik dili, kontrolü sizde olan bir kanvas üzerinde canlı widget’lara, eksiksiz panellere ve yapay zekâ ajanlarına dönüştürür. İhtiyacınızı anlatın — bir piyasa masası, bir alışkanlık takipçisi, bir proje panosu, bir oyun — Nexow kodu yazar, çalıştırır ve kontrol eder; ardından sohbet ederek geliştirmenize izin verir.",
+        },
+        {
+          q: "Nexow hangi cihazlarda çalışır?",
+          a: "Tüm modern tarayıcılarda; macOS (Apple Silicon), Windows ve Linux için masaüstü uygulamasında; ana ekran ve kilit ekranı widget’larıyla yerel iOS ve Android uygulamalarında. Aynı çalışma alanı hepsinde senkronize olur; bir MCP bağlayıcısı da Nexow’u Claude Code, Cursor ve Codex’e taşır.",
         },
         {
           q: "Kod bilmem gerekir mi?",
-          a: "Hayır. Widget üretmek ve rafine etmek için doğal dil yeter. Kod okuyorsanız her widget’ın kaynağı, sürümleri ve günlükleri inceleme, geri alma veya ayarlama için hazırdır.",
+          a: "Hayır. Widget üretmek ve geliştirmek için doğal dil yeter. Kod okuyorsanız her widget’ın kaynağı, sürümleri ve günlükleri incelemeniz, geri almanız ya da ince ayar yapmanız için hazırdır.",
         },
         {
           q: "Hesap gerekir mi?",
-          a: "Olmadan da deneyebilirsiniz. Ücretsiz hesap başlangıç AI kredileri, cihazlar arası bulut senkronu, topluluk, itibar ve pazaryerini açar — kredi kartı gerekmez. Tamamen yerel mi istersiniz? Kendi Anthropic anahtarınızla üretimi tarayıcıda tutun.",
+          a: "Evet — kanvas oturum açmanın arkasında. Ücretsiz hesap bir dakikada açılır ve başlangıç yapay zekâ kredilerini, cihazlar arası bulut senkronizasyonunu, topluluğu, itibarı ve pazaryerini açar; kredi kartı gerekmez. Verilerinizin sunucularımızda durmamasını mı tercih edersiniz? Çalışma alanını cihazınızda saklamak için gizlilik modunu açın ve üretimin tarayıcıda çalışması için kendi Anthropic anahtarınızı kullanın.",
         },
         {
           q: "Nexow gizliliği nasıl ele alır?",
-          a: "Üretilen widget’lar kum sandbox çalışma zamanında çalışır, bağlayıcı kimlik bilgileri bağladığınız hizmetlerle sınırlıdır, sürümler ve günlükler çalışma alanınızda kalır. Bulut senkronu, widget’larınızın taşınabilir ve sizin kontrolünüzde kalması için tasarlanmıştır.",
+          a: "Üretilen widget’lar yalıtılmış bir çalışma zamanında çalışır, bağlayıcı kimlik bilgileri bağladığınız hizmetlerle sınırlıdır, sürümler ve günlükler de çalışma alanınızda kalır. Bulut senkronizasyonu, widget’larınız taşınabilir ve sizin kontrolünüzde kalacak şekilde tasarlanmıştır.",
         },
         {
           q: "Nexow yalnızca trading için mi?",
-          a: "Hayır. Trading panelleri canlı widget’lar için erken bir stres testiydi ama platform genel amaçlıdır: alışkanlık takipçileri, proje panoları, araştırma akışları, iç araçlar ve özel iş akışları aynı tuvalde çalışır.",
+          a: "Hayır. Trading panelleri canlı widget’lar için erken bir stres testiydi ama platform genel amaçlıdır: alışkanlık takipçileri, proje panoları, araştırma akışları, şirket içi araçlar ve özel iş akışları aynı kanvasta çalışır.",
         },
         {
           q: "Bağlayıcılar nedir?",
-          a: "Bağlayıcılar widget’ları canlı verilere bağlar — bugün veritabanları, cüzdanlar, sosyal uygulamalar, brokerlar, borsalar ve açık veri arasında 90. CORS izin verdiğinde çağrılar doğrudan tarayıcıdan gider. Birçok widget bağlayıcıya ihtiyaç duymaz ve senkronlayana kadar durumu yerelde tutar.",
+          a: "Bağlayıcılar widget’ları canlı verilere bağlar: aracı kurumlar, borsalar ve tahmin piyasaları, veritabanları, cüzdanlar, sosyal uygulamalar, Gmail ve Google Calendar, yapay zekâ model sağlayıcıları ve açık veri. CORS izin verdiğinde çağrılar doğrudan tarayıcınızdan yapılır. Birçok widget hiç bağlayıcıya ihtiyaç duymaz ve siz senkronize etmeyi seçene kadar durumunu yerelde tutar.",
         },
         {
-          q: "Botlar ve ajanlar nedir?",
-          a: "Botlar bulut gözcüleridir: bir kaynağı programa göre kontrol eder ve koşul doğru olduğunda sinyal veya uyarı yollar — sekme kapalı olsa bile. Ajanlar tam harness’li (model, bellek, beceriler, araçlar, bilgi, tetikleyiciler) AI işçileridir; araç döngüsünde akıl yürütür ve harekete geçer. Copilot çalışma alanının kendisini kurmanıza ve düzenlemenize yardım eder.",
+          q: "Botlara ve ajanlara ne oldu?",
+          a: "Uygulama widget’larına dönüştüler: kendi bulut backend’i olan widget’lar. Bir uygulama widget’ı zamanlanmış görevler çalıştırabilir, uyarı gönderebilir, ajanları ve ajan ekiplerini barındırabilir, bir HTTP API yayınlayabilir, veritabanı tutabilir ve ödeme alabilir; sekmeniz kapalıyken bile. Copilot bunların üzerinde çalışır: arama yapan, widget oluşturan, uygulamayı sizin yerinize kullanan ve önemli olan her şeyden önce size soran, paralel çalışan sekize kadar ajan.",
         },
         {
           q: "Ne kadar tutar?",
-          a: "Free tam widget tuvalini, kütüphaneyi, bulut senkronunu, 10 botu, 3 ajanı, topluluk erişimini ve kayıtta 100.000 AI kredisini içerir. Lite ve Elite aylık kredi, daha yüksek otomasyon kotası ve premium görünüm ekler — ödeme yakında. Tam karşılaştırma için Planlar’a bakın.",
+          a: "Free; eksiksiz kanvası, sınırsız widget’ı, bulut senkronizasyonunu, topluluk erişimini, 10 uygulama widget’ı backend’ini (3’ü yapay zekâlı) ve kayıtta 100.000 yapay zekâ kredisini içerir. Siz ürettikçe açtığınız rozetler ek ücretsiz kredi kazandırır. Lite ($9.99/ay) ve Elite ($69.99/ay) aylık kredi, daha fazla backend ve premium görünüm ekler. Tam karşılaştırma için Planlar’a bakın.",
         },
       ],
     },
     cta: {
-      title: 'Sonraki Dakika İçinde İlk Widget\'inizi Yapın',
-      subtitle: 'Ön izleme canlı ve ücretsiz deneyin. Kayıt yok, kurulum yok — sadece görmek istediğinizi açıklayın.',
+      title: 'İlk widget’ınızı bir dakika içinde oluşturun',
+      subtitle: 'Önizlemeyi açın, işe yarar bir şey anlatın ve onu kanvasınıza yerleştirin.',
       primary: 'Nexow\'u Başlat',
       secondary: 'Özellikleri Keşfet',
     },
@@ -152,6 +161,28 @@ export const tr = {
     meta: {
       title: 'Topluluk — Nexow',
       description: 'Nexow, üreticiler için sosyal bir çalışma alanıdır: etkileşimli gönderiler, araştırma panoları, canlı paneller, Solana üzerinde USDC pazaryeri ve yol haritasını topluluğun yöneteceği bir DAO.',
+    },
+    mocks: {
+      feed: {
+        title: 'topluluk · keşfet',
+        tag: 'akış',
+        shared: 'bir widget paylaştı',
+        fork: 'çatalla',
+        typing: 'yanıt yazıyor',
+        live: 'canlı',
+        theme: 'pazaryerinde yeni tema',
+        install: 'yükle',
+      },
+      board: {
+        title: 'pano · araştırma masası',
+        live: 'canlı',
+        board: 'Pano',
+        tiles: ['widget · ısı haritası', 'yt · özet', 'medya · klip', 'gönderi · sabitlendi'],
+        dashboard: 'panel',
+        open: 'kanvasta aç',
+        streaming: 'yayında · 4 widget canlı',
+      },
+      rail: 'USDC · Solana · doğrudan cüzdan transferi',
     },
     hero: {
       badge: 'Topluluk',
@@ -203,21 +234,21 @@ export const tr = {
         {
           icon: 'library',
           title: 'Profil panoları',
-          body: 'Üreticiler için moodboard’lar: widget bırakın, medya yükleyin, akıştan gönderi sabitleyin ve TikTok, YouTube, makaleler ve her yerden bağlantı kaydedin.',
+          body: 'Üreticiler için ilham panoları: widget bırakın, medya yükleyin, akıştan gönderi sabitleyin ve TikTok, YouTube, makaleler ve her yerden bağlantı kaydedin.',
         },
         {
           icon: 'link',
           title: 'Nexow’a paylaş',
-          body: 'PWA’yı kurun veya paylaşım hedefini kullanın — bir URL önizlemeli olarak panoya iner, tuvalinizde açılmaya hazır.',
+          body: 'PWA’yı kurun veya paylaşım hedefini kullanın — bir URL önizlemeli olarak panoya iner, kanvasınızda açılmaya hazır.',
         },
         {
           icon: 'layers',
           title: 'Paneller, ekranlar & çalışma alanları',
-          body: 'Canlı widget’ları serbest bir tuvalde düzenleyin, ekran ve çalışma alanlarında gruplayın ve sıfırdan yeniden kurmadan kurulum değiştirin.',
+          body: 'Canlı widget’ları serbest bir kanvasta düzenleyin, ekran ve çalışma alanlarında gruplayın ve sıfırdan yeniden kurmadan kurulum değiştirin.',
         },
         {
           icon: 'bolt',
-          title: 'Panoyu tuvalde aç',
+          title: 'Panoyu kanvasta aç',
           body: 'Kayıtlı bağlantıları tek hareketle panelde canlı gömülere dönüştürün — araştırma, onu kullanan araçlara bağlı kalır.',
         },
       ],
@@ -225,17 +256,17 @@ export const tr = {
     grow: {
       eyebrow: 'Ağı büyütün',
       title: 'Paylaştığınız işi takip eden itibar.',
-      subtitle: 'İnşa etmek, yayınlamak ve başkalarına yardım etmek kamu profilinizde puan, madalya ve seviyeler kazandırır — Free ve ücretli planlarda aynı itibar yüzeyi.',
+      subtitle: 'İnşa etmek, yayınlamak ve başkalarına yardım etmek puan, madalya ve seviye kazandırır — açtığınız her rozet için de ücretsiz kredi. Free ve ücretli planlarda aynı itibar yüzeyi.',
       items: [
         {
           icon: 'trophy',
-          title: 'Puanlar, madalyalar & seviyeler',
-          body: 'Widget’lar, botlar, paylaşımlar ve sosyal etkinlik için itibar kazanın. Profilinizde görünen kademeli başarılar ve nadir madalyalar açın.',
+          title: 'Puanlar, madalyalar & ücretsiz krediler',
+          body: 'Widget’lar, botlar, paylaşımlar ve sosyal etkinlik için itibar kazanın. Kademeli başarılar ve nadir madalyalar açın — her rozet kademesi bakiyenize gerçek kredi yatırır.',
         },
         {
           icon: 'signal',
           title: 'Keşfet & takip et',
-          body: 'Discover akışına göz atın, widget, görsel veya videoya göre filtreleyin, kişi ve gönderi arayın ve akışınıza istediğiniz üreticileri takip edin.',
+          body: 'Keşfet akışına göz atın, widget, görsel veya videoya göre filtreleyin, kişi ve gönderi arayın ve akışınıza istediğiniz üreticileri takip edin.',
         },
         {
           icon: 'award',
@@ -253,13 +284,13 @@ export const tr = {
       eyebrow: 'Referanslar',
       badge: 'Yakında',
       title: 'Ağı büyütün. Bileşik kazanın.',
-      subtitle: 'Üreten maker’ları davet edin — ve yeni takipçiler yörüngenize girince kazanın.',
-      body: 'Referans ödülleri ve takipçi bonusları community yolunun sıradaki adımı. Ledger canlı olduğunda hazır olmak için şimdi @handle’ınızı alın.',
+      subtitle: 'İş çıkaran üreticileri davet edin — ve yeni takipçiler yörüngenize katıldıkça kazanın.',
+      body: 'Referans ödülleri ve takipçi bonusları, topluluk yol haritasında sıradaki adım. Kayıt defteri devreye girdiğinde hazır olmak için @handle’ınızı şimdi alın.',
       pillars: [
         {
           icon: 'gift',
           title: 'Referanslardan kazanın',
-          body: 'Davetinizi paylaşın. Getirdiğiniz biri inşa eder, yayınlar veya yükseltirse upside’ın bir payını alırsınız.',
+          body: 'Davetinizi paylaşın. Getirdiğiniz biri inşa eder, yayınlar veya planını yükseltirse elde edilen kazançtan pay alırsınız.',
         },
         {
           icon: 'users',
@@ -287,8 +318,8 @@ export const tr = {
         },
         {
           icon: 'history',
-          title: 'Her remake’te soyağacı',
-          body: 'Bir remake yayınlarsanız diyalog, herhangi bir şey çıkmadan önce kimin işinden geldiğini adlandırır. Kredi sonradan keşfettiğiniz bir şey değildir.',
+          title: 'Her yeniden yapımda soyağacı',
+          body: 'Bir yeniden yapım yayınlarsanız diyalog, herhangi bir şey çıkmadan önce kimin işinden geldiğini adlandırır. Kredi sonradan keşfettiğiniz bir şey değildir.',
         },
         {
           icon: 'shield',
@@ -298,7 +329,7 @@ export const tr = {
         {
           icon: 'check',
           title: 'Güncellemeler alıcıda kalır',
-          body: 'Herhangi bir sürümü almak, aynı yazarın sonraki sürümlerine hak kazandırır. Başkasının remake’i kendi fiyatıyla ayrı bir üründür.',
+          body: 'Herhangi bir sürümü almak, aynı yazarın sonraki sürümlerine hak kazandırır. Başkasının yeniden yapımı kendi fiyatıyla ayrı bir üründür.',
         },
       ],
       railTitle: 'USDC satın alma nasıl çalışır',
@@ -307,17 +338,17 @@ export const tr = {
         {
           n: '01',
           title: 'Sipariş oluştur',
-          body: 'Ödeme, sunucuya fiyatı ve satıcı cüzdanını sorar — istemci tutarı asla uydurmaz.',
+          body: 'Ödeme ekranı fiyatı ve satıcı cüzdanını sunucudan ister — istemci tutarı asla kendisi belirlemez.',
         },
         {
           n: '02',
           title: 'Phantom ile öde',
-          body: 'Cüzdanınız, memo’da sipariş kimliği olan bir USDC transferini imzalar ve Solana’da yayınlar.',
+          body: 'Cüzdanınız, not alanında sipariş kimliği bulunan bir USDC transferini imzalar ve Solana’da yayınlar.',
         },
         {
           n: '03',
           title: 'Zincirde doğrula',
-          body: 'Nexow işlemi geri okur: onaylı, eşleşen memo, satıcı USDC bakiyesi en az kota kadar artmış, doğru mint.',
+          body: 'Nexow işlemi geri okur: onaylanmış, not eşleşiyor, satıcının USDC bakiyesi kotelenen tutar kadar artmış, token doğru.',
         },
         {
           n: '04',
@@ -334,7 +365,7 @@ export const tr = {
       kinds: [
         {
           label: 'Widget’lar',
-          body: 'Etkin sürümün kodu — kum sandıklı ve yeniden yapılabilir.',
+          body: 'Etkin sürümün kodu — yalıtılmış ortamda çalışır ve yeniden yapıma açıktır.',
         },
         {
           label: 'Ekranlar & çalışma alanları',
@@ -355,31 +386,32 @@ export const tr = {
       ],
     },
     dao: {
-      eyebrow: 'Yönetişim',
-      badge: 'Yakında',
-      title: 'Nexow DAO ile yol haritasına sahip olun.',
-      subtitle: 'NXW yönetişim token’ıdır. İnşa edip yayınlayarak kazanın; önererek, oy vererek ve ortak hazinede yön vererek harcayın.',
-      body: 'DAO sekmesi zaten topluluk panelinde bir teaser olarak var — gerçek oylamalar, hazine ve üretici ödülleri sonra gelir. O zamana kadar itibar ve madalyalar canlıdır; erken üreticiler önde başlar.',
+      eyebrow: 'DAO',
+      badge: 'Test ağında',
+      title: 'Nexow’u onunla kullanın. Nexow’a onunla yön verin.',
+      subtitle: 'NXW, Nexow’un Solana üzerindeki fayda ve yönetişim token’ıdır. Onu yapay zekâ kredilerine, mal ve hizmetlere harcayın; yol haritası ve hazine üzerine önerip oy vermek için elinizde tutun.',
+      body: 'NXW, 14 Ağustos 2026’da Solana test ağında basıldı ve DAO şu anda orada test ediliyor. Ana ağa geçişin henüz bir tarihi yok; oylamalar, hazine ve NXW ödülleri onunla birlikte açılır. Kesin üst sınır 20 milyon. İnşa ederek kazanın: itibar ve madalyalar zaten canlı, böylece erken üreticiler önde başlar.',
+      cta: 'DAO sekmesini açın',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: 'Öner',
-          body: 'Özellikler, bağlayıcılar ve kurallar önerin. NXW tutan herkes bir fikri oylamaya koyabilir.',
+          icon: 'store',
+          title: 'Mal ve hizmetler',
+          body: 'Nexow genelinde mal ve hizmetler için ödeme yapın. Fayda NXW’si kazandığınızda basılır, harcadığınızda yakılır.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'Yapay zekâ kredileri',
+          body: 'NXW’yi widget’larınızı üreten ve iyileştiren kredilerin aynısıyla takas edin.',
         },
         {
           icon: 'vote',
-          title: 'Oy ver',
-          body: 'Kamuya açık, şeffaf oylar sırada neyin hangi sırayla yapılacağına karar verir.',
+          title: 'Öner ve oy ver',
+          body: 'Özellikleri, bağlayıcıları ve kuralları oylamaya koymak için NXW tutun, ardından açıkça oy verin.',
         },
         {
           icon: 'vault',
           title: 'Hazine',
-          body: 'Ortak bir hazine, topluluğun oyladığı ödülleri ve hibeleri finanse eder.',
-        },
-        {
-          icon: 'gift',
-          title: 'Üretici ödülleri',
-          body: 'DAO işlerini yayınlayıp tanıttığında üreticiler pay alır.',
+          body: 'Ortak hazinenin neyi finanse edeceğine oylamalar karar verir: ödüller, hibeler ve üretici havuzları.',
         },
       ],
       previewTitle: 'İlk oylamalar',
@@ -412,8 +444,8 @@ export const tr = {
           votes: 203,
         },
         {
-          title: 'Solana pazaryeri ücretlerini %2,5’e indir',
-          tag: 'Ücretler',
+          title: 'Hazineden bir üretici hibe havuzunu finanse et',
+          tag: 'Hazine',
           pct: 81,
           votes: 456,
         },
@@ -424,7 +456,7 @@ export const tr = {
           votes: 318,
         },
       ],
-      footer: 'Toplulukla açıkça şekillenir — ayrıntılar önce DAO sekmesine iner.',
+      footer: 'Açıkça şekillenir — ayrıntılar önce DAO sekmesine iner. NXW bir fayda token’ıdır: Nexow’da bir hisse değildir ve temettü ödemez.',
     },
     cta: {
       title: '@handle’ınızı alın ve bir şey yayınlayın.',
@@ -771,7 +803,7 @@ export const tr = {
       },
       {
         q: "Kredi ve token ödülleri ne zaman gelir?",
-        a: "Rozetler ve puanlar bugün canlı. Bunları kredilere ve NXW yönetişim token’larına dönüştürmek Nexow DAO ile gelir; ilk oylama nihai takvimi onaylar. Bu sayfadaki sayılar sunduğumuz öneridir.",
+        a: "Rozet kredi ödülleri bugün canlı — uygulama açılışı doğruladığında her kademe ve madalya bakiyenize ön ödemeli kredi yatırır. NXW ödemeleri ve seviye bonusları Nexow DAO ile gelir. NXW şu anda Solana devnet’te (14 Ağustos 2026’da basıldı); mainnet tarihi daha sonra duyurulacak. Arz: 10M fayda (kazanıldığında basılır, mal ve hizmetlere harcandığında yakılır) artı tanesi 1 USDC’den 10M açık mint.",
       },
     ],
     matrix: {
@@ -1279,15 +1311,15 @@ export const tr = {
   rewards: {
     eyebrow: 'İtibar ve ödüller',
     title: 'Nexow’da üretmek size bir şey kazandırır',
-    subtitle: 'Her gönderi, widget, bot ve yayın tek bir puanı besler. Puan rozetleri açar, rozetler seviyeleri açar — ve DAO açıldığında ikisi de kredi ve yönetişim tokenı olarak ödeme yapar.',
+    subtitle: 'Her gönderi, widget, bot ve yayın tek bir puanı besler. Puan rozetleri açar, her rozet kademesi bakiyenize ücretsiz kredi yatırır ve DAO açıldığında aynı merdiven, Nexow’un fayda ve yönetişim tokenı olan NXW ile ödeme yapar.',
     live: 'Uygulamada aktif',
     planned: 'Planlanan',
-    plannedNote: 'Puanlar, rozetler, seviyeler ve ücretsiz kredi ödülleri bugün uygulamada aktif. NXW ödemeleri ve seviye bonusları Nexow DAO ile geliyor — NXW 14 Ağustos 2026’da dry mint yapıyor.',
+    plannedNote: 'Puanlar, rozetler, seviyeler ve ücretsiz kredi ödülleri bugün uygulamada aktif. NXW ödemeleri ve seviye bonusları Nexow DAO ile geliyor — NXW şu anda Solana devnet’te; mainnet tarihi daha sonra duyurulacak.',
     teaser: {
       badges: 'Ürettikleriniz ve yayınladıklarınız için madalyalar',
       levels: 'İtibar puanlarıyla açılan rütbeler',
       credits: 'Açılışlardan gelen, harcanabilir yapay zekâ üretimi',
-      tokens: 'NXW — yönetişim, hazine, kredi ve dahası',
+      tokens: 'NXW — fayda ve yönetişim tokenı',
     },
     points: {
       title: 'Puanlar yalnızca sizin emeğinizin sayılmış hâli',
@@ -1451,9 +1483,9 @@ export const tr = {
     },
     ledger: {
       title: 'Ödül merdiveni',
-      body: 'Her açılış iki kez öder: harcanabilir yapay zekâ kredisi ve NXW — yönetişim, hazine, kredi ve rastgele ödüller için Solana fayda tokenı. Herkes için, her planda aynı takvim.',
+      body: 'Her rozet açılışı bugün harcanabilir yapay zekâ kredisi öder. NXW — Nexow’un Solana üzerindeki fayda ve yönetişim tokenı; krediler, mal ve hizmetler, oylamalar ve hazine için — DAO ile gelir. Herkes için, her planda aynı kredi takvimi.',
       tokenName: 'NXW',
-      tokenNote: 'Merdiven NXW’si 10M’lik fayda havuzundan gelir: mal ve hizmetlere harcandığında basılır ve yakılır.',
+      tokenNote: 'Merdiven NXW’si 10M’lik fayda havuzundan gelir: kazanıldığında basılır, mal ve hizmetlere harcandığında yakılır.',
       colUnlock: 'Açılış',
       colCount: 'Mevcut',
       colPoints: 'Puan',
@@ -1479,7 +1511,7 @@ export const tr = {
       months: '= kazanılmış {n} aylık Elite seviyesinde üretim',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Tek token. Beş görev. En fazla yirmi milyon.',
+        title: 'Tek token. İki rol. En fazla yirmi milyon.',
         body: 'NXW, DAO’nun gerçekte nasıl işlediğidir — yol haritası slaydına yapıştırılmış bir çıkartma değil. Oylayın, fonlayın, kazanın, harcayın, sürprizlerle karşılaşın. Kurallar değiştirilemez. Token devredilebilir. Ve işlem görür.',
         traits: [
           'Değiştirilemez',
@@ -1488,19 +1520,19 @@ export const tr = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet mint',
             value: '14 Ağustos 2026',
-            note: 'NXW Solana’da yayına giriyor. Günü işaretleyin.',
+            note: 'Test için Solana devnet’te basıldı. Mainnet tarihi daha sonra duyurulacak.',
           },
           {
             label: 'Fayda havuzu',
             value: '10M NXW',
-            note: 'Mal ve hizmetlerle takas edildiğinde basılır ve yakılır.',
+            note: 'Kazanıldığında basılır, mal ve hizmetlere harcandığında yakılır.',
           },
           {
             label: 'Açık mint',
             value: '10M · 1 USDC',
-            note: 'Dry mint gününde DAO içinde herkes mint edebilir — tanesi bir USDC.',
+            note: 'Mainnet lansmanında DAO içinde herkes mint edebilir — tanesi bir USDC.',
           },
           {
             label: 'Sert tavan',
@@ -1535,7 +1567,7 @@ export const tr = {
     },
     dao: {
       title: 'Yan görev değil',
-      body: 'NXW, yol haritasına karar veren, hazineyi hareket ettiren, kredi satın alan ve rastgele ödüller dağıtan Solana fayda tokenıdır. Üreterek kazanın. Ciddiyetle kullanın.',
+      body: 'NXW, Nexow’un Solana üzerindeki fayda ve yönetişim tokenıdır: kredi, mal ve hizmet satın alır, yol haritasına karar verir ve hazineyi hareket ettirir. Üreterek kazanın. Ciddiyetle kullanın.',
       cards: [
         {
           icon: 'vote',
@@ -1576,6 +1608,8 @@ export const tr = {
       packCta: 'Uygulamayı aç',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,

@@ -37,7 +37,7 @@ const sections = [
 // dashboards it aliases. A slot with neither shows no media rather than a placeholder.
 const shots = Object.fromEntries(
   Object.entries(
-    import.meta.glob<{ default: ImageMetadata }>(['../../assets/stills/*', '../../assets/dashboards/*'], { eager: true }),
+    import.meta.glob<{ default: ImageMetadata }>(['../../assets/stills/*', '../../assets/dashboards/*.{png,jpg,jpeg}'], { eager: true }),
   ).map(([path, m]) => [path.split('/').pop()!.replace(/\.\w+$/, ''), m.default]),
 );
 const ALIAS: Record<string, string> = { 'for-traders': 'perp-desk' };

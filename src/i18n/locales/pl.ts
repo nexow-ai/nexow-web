@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { pl as legal } from '../legal/pl';
+import { pl as product } from '../product/pl';
 
 export const pl = {
   nav: {
@@ -34,9 +35,11 @@ export const pl = {
     mobileNav: 'Mobilna',
     onThisPage: 'Na tej stronie',
     skipToContent: 'Przejdź do treści',
+    video: { play: 'Odtwórz', pause: 'Pauza', soundOn: 'Włącz dźwięk', soundOff: 'Wycisz', soon: 'Nagranie wkrótce' },
   },
   footer: {
     tagline: 'Opisz, czego potrzebujesz. Nexow zamieni to w widżety na kanwie.',
+    socialLabel: 'Media społecznościowe',
     columns: [
       {
         title: 'Produkt',
@@ -49,6 +52,9 @@ export const pl = {
           { label: 'Dla traderów', href: '/for/traders' },
           { label: 'Dla founderów', href: '/for/founders' },
           { label: 'Dla twórców', href: '/for/builders' },
+          { label: 'Aplikacja webowa', href: '/web' },
+          { label: 'Aplikacja desktopowa', href: '/desktop' },
+          { label: 'Aplikacja mobilna', href: '/mobile' },
         ],
       },
       {
@@ -108,7 +114,11 @@ export const pl = {
       items: [
         {
           q: 'Czym jest Nexow?',
-          a: 'Nexow to kanwa widżetów. Opisz zwykłym językiem, czego potrzebujesz, a wygeneruje działający widżet — moodboard, planer, grę, narzędzie społecznościowe, bazę danych, pulpit rynkowy lub własny przepływ pracy — który możesz układać, edytować w rozmowie i używać ponownie w różnych przestrzeniach roboczych.',
+          a: 'Nexow zamienia zwykły język w widżety na żywo, całe dashboardy i agentów AI na kanwie, nad którą masz pełną kontrolę. Opisz, czego potrzebujesz — panel rynkowy, tracker nawyków, tablicę projektu, grę — a Nexow napisze, uruchomi i sprawdzi kod, a potem pozwoli Ci go dopracować w rozmowie.',
+        },
+        {
+          q: 'Na jakich urządzeniach działa Nexow?',
+          a: 'W każdej nowoczesnej przeglądarce, w aplikacji desktopowej na macOS (Apple Silicon), Windows i Linux oraz w natywnych aplikacjach na iOS i Androida z widżetami na ekranie głównym i ekranie blokady. Ta sama przestrzeń robocza synchronizuje się na wszystkich urządzeniach, a konektor MCP wprowadza Nexow do Claude Code, Cursor i Codex.',
         },
         {
           q: 'Czy muszę umieć programować?',
@@ -128,15 +138,15 @@ export const pl = {
         },
         {
           q: 'Czym są konektory?',
-          a: 'Konektory podłączają widżety do danych na żywo — dziś to 90 integracji z bazami danych, portfelami, aplikacjami społecznościowymi, brokerami, giełdami i otwartymi danymi. Tam, gdzie pozwala CORS, zapytania mogą iść prosto z Twojej przeglądarki. Wiele widżetów w ogóle nie potrzebuje konektora i trzyma stan lokalnie, dopóki nie zdecydujesz się go zsynchronizować.',
+          a: 'Konektory podłączają widżety do danych na żywo: brokerów, giełd i rynków predykcyjnych, baz danych, portfeli, aplikacji społecznościowych, Gmaila i Kalendarza Google, dostawców modeli AI oraz otwartych danych. Tam, gdzie pozwala CORS, zapytania idą prosto z Twojej przeglądarki. Wiele widżetów w ogóle nie potrzebuje konektora i trzyma stan lokalnie, dopóki nie zdecydujesz się go zsynchronizować.',
         },
         {
-          q: 'Czym są boty i agenci?',
-          a: 'Boty to obserwatorzy w chmurze: sprawdzają źródło według harmonogramu i wysyłają sygnały lub alerty, gdy warunek jest spełniony — nawet przy zamkniętej karcie. Agenci to pracownicy AI z pełnym harnessem (model, pamięć, umiejętności, narzędzia, wiedza, wyzwalacze), którzy wnioskują w pętli narzędzi i działają na podstawie tego, co znajdą. Copilot pomaga budować i porządkować samą przestrzeń roboczą.',
+          q: 'Co się stało z botami i agentami?',
+          a: 'Stały się widżetami aplikacyjnymi, czyli widżetami z własnym backendem w chmurze. Widżet aplikacyjny może uruchamiać zaplanowane zadania, wysyłać alerty, hostować agentów i całe ich zespoły, publikować HTTP API, prowadzić bazę danych i przyjmować płatności — nawet przy zamkniętej karcie. Nad tym wszystkim działa Copilot: do ośmiu agentów równolegle, którzy szukają, budują widżety i obsługują aplikację za Ciebie, a o wszystko, co ważne, najpierw pytają.',
         },
         {
           q: 'Ile to kosztuje?',
-          a: 'Plan Free obejmuje pełną kanwę widżetów, bibliotekę, synchronizację w chmurze, 10 botów, 3 agentów, dostęp do społeczności i 100 000 kredytów AI przy rejestracji. Odblokowane odznaki dopisują kolejne darmowe kredyty w miarę tworzenia. Lite i Elite dodają comiesięczne kredyty, wyższe limity automatyzacji i wygląd premium — płatności już wkrótce. Pełne porównanie znajdziesz w sekcji Plany.',
+          a: 'Plan Free obejmuje pełną kanwę, nielimitowane widżety, synchronizację w chmurze, dostęp do społeczności, 10 backendów widżetów aplikacyjnych (3 z nich z AI) i 100 000 kredytów AI przy rejestracji. Odblokowane odznaki dopisują kolejne darmowe kredyty w miarę tworzenia. Lite ($9.99/mies.) i Elite ($69.99/mies.) dodają comiesięczne kredyty, więcej backendów i wygląd premium. Pełne porównanie znajdziesz w sekcji Plany.',
         },
       ],
     },
@@ -150,14 +160,36 @@ export const pl = {
   communityPage: {
     meta: {
       title: 'Społeczność — Nexow',
-      description: 'Nexow to społecznościowa przestrzeń robocza dla twórców: interaktywne posty, tablice researchu, dashboardy na żywo, marketplace w USDC na Solanie i nadchodzące DAO, dzięki któremu społeczność współtworzy roadmapę.',
+      description: 'Nexow to społecznościowa przestrzeń robocza dla twórców: interaktywne posty, tablice do analiz, dashboardy na żywo, marketplace w USDC na Solanie i nadchodzące DAO, dzięki któremu społeczność współtworzy plan rozwoju.',
+    },
+    mocks: {
+      feed: {
+        title: 'społeczność · odkrywaj',
+        tag: 'aktualności',
+        shared: 'udostępnił widżet',
+        fork: 'forkuj',
+        typing: 'pisze odpowiedź',
+        live: 'na żywo',
+        theme: 'nowy motyw w marketplace',
+        install: 'zainstaluj',
+      },
+      board: {
+        title: 'tablica · analizy',
+        live: 'na żywo',
+        board: 'Tablica',
+        tiles: ['widżet · mapa cieplna', 'yt · skrót', 'media · klip', 'post · przypięty'],
+        dashboard: 'dashboard',
+        open: 'otwórz na kanwie',
+        streaming: 'transmisja · 4 widżety na żywo',
+      },
+      rail: 'USDC · Solana · bezpośredni przelew między portfelami',
     },
     hero: {
       badge: 'Społeczność',
       titleLead: 'Aplikacja społecznościowa dla',
       titleGradient: 'twórców, którzy dowożą',
       titleTail: 'prawdziwą robotę.',
-      subtitle: 'Udostępniaj interaktywne widżety, research i dashboardy. Obserwuj twórców, czatuj w czasie rzeczywistym, publikuj na marketplace rozliczanym w USDC na Solanie — i buduj społeczność, która rośnie z każdym dniem.',
+      subtitle: 'Udostępniaj interaktywne widżety, analizy i dashboardy. Obserwuj twórców, czatuj w czasie rzeczywistym, publikuj na marketplace rozliczanym w USDC na Solanie — i buduj społeczność, która rośnie z każdym dniem.',
       ctaPrimary: 'Dołącz do społeczności',
       ctaSecondary: 'Przeglądaj marketplace',
       chips: [
@@ -170,7 +202,7 @@ export const pl = {
     social: {
       eyebrow: 'Feed społecznościowy',
       title: 'Posty, które naprawdę działają — nie tylko zrzuty ekranu.',
-      subtitle: 'Feed społeczności powstał z myślą o twórcach. Udostępnij widżet, obraz, wideo albo notatkę z researchu — inni mogą polubić, skomentować, przerobić i zainstalować to, co wypuszczasz.',
+      subtitle: 'Feed społeczności powstał z myślą o twórcach. Udostępnij widżet, obraz, wideo albo notatkę z analizy — inni mogą polubić, skomentować, przerobić i zainstalować to, co wypuszczasz.',
       items: [
         {
           icon: 'sparkles',
@@ -180,12 +212,12 @@ export const pl = {
         {
           icon: 'chat',
           title: 'Polubienia, komentarze i wzmianki',
-          body: 'Odpowiedzi w wątkach, reakcje i skrzynka wzmianek sprawiają, że rozmowa zostaje pod postem — zamiast rozpraszać się po DM-ach.',
+          body: 'Odpowiedzi w wątkach, reakcje i skrzynka wzmianek sprawiają, że rozmowa zostaje pod postem — zamiast rozpraszać się po prywatnych wiadomościach.',
         },
         {
           icon: 'mail',
           title: 'Czaty w czasie rzeczywistym',
-          body: 'DM-y 1:1 i grupowe ze statusem obecności i reakcjami, dostępne z Konta lub docka — znajomi i kontakty zawsze o jedno kliknięcie.',
+          body: 'Prywatne wiadomości 1:1 i grupowe ze statusem obecności i reakcjami, dostępne z Konta lub docka — znajomi i kontakty zawsze o jedno kliknięcie.',
         },
         {
           icon: 'users',
@@ -195,9 +227,9 @@ export const pl = {
       ],
     },
     research: {
-      eyebrow: 'Research i dashboardy',
+      eyebrow: 'Analizy i dashboardy',
       title: 'Zbieraj źródła. Buduj stanowisko. Utrzymuj je na żywo.',
-      subtitle: 'Tablice przechowują ślad researchu — linki, media i widżety. Dashboardy i ekrany zamieniają go w działające stanowisko, które możesz udostępnić lub przerobić.',
+      subtitle: 'Tablice przechowują cały ślad analizy — linki, media i widżety. Dashboardy i ekrany zamieniają go w działające stanowisko, które możesz udostępnić lub przerobić.',
       items: [
         {
           icon: 'library',
@@ -207,24 +239,24 @@ export const pl = {
         {
           icon: 'link',
           title: 'Udostępnij do Nexow',
-          body: 'Zainstaluj PWA lub użyj celu udostępniania — URL trafia na tablicę z podglądem, gotowy do otwarcia na Twoim canvasie.',
+          body: 'Zainstaluj PWA lub wybierz Nexow w systemowym menu „Udostępnij” — link trafia na tablicę z podglądem, gotowy do otwarcia na Twojej kanwie.',
         },
         {
           icon: 'layers',
           title: 'Dashboardy, ekrany i przestrzenie robocze',
-          body: 'Układaj widżety na żywo na swobodnym canvasie, grupuj je w ekrany i przestrzenie robocze i przełączaj konfiguracje bez budowania wszystkiego od zera.',
+          body: 'Układaj widżety na żywo na swobodnej kanwie, grupuj je w ekrany i przestrzenie robocze i przełączaj konfiguracje bez budowania wszystkiego od zera.',
         },
         {
           icon: 'bolt',
-          title: 'Otwórz tablicę na canvasie',
-          body: 'Jednym ruchem zamień zapisane linki w osadzenia na żywo na dashboardzie — research pozostaje połączony z narzędziami, które z niego korzystają.',
+          title: 'Otwórz tablicę na kanwie',
+          body: 'Jednym ruchem zamień zapisane linki w osadzone elementy na żywo na dashboardzie — analiza pozostaje połączona z narzędziami, które z niej korzystają.',
         },
       ],
     },
     grow: {
       eyebrow: 'Rozwijaj sieć',
       title: 'Reputacja, która podąża za Twoją pracą.',
-      subtitle: 'Budowanie, publikowanie i pomaganie innym daje punkty, medale, poziomy — i darmowe kredyty za każdą odblokowaną odznakę. Ta sama reputacja w planie Free i planach płatnych.',
+      subtitle: 'Budowanie, publikowanie i pomaganie innym daje punkty, medale, poziomy — i darmowe kredyty za każdą odblokowaną odznakę. Ta sama reputacja w darmowym i płatnych planach.',
       items: [
         {
           icon: 'trophy',
@@ -234,7 +266,7 @@ export const pl = {
         {
           icon: 'signal',
           title: 'Odkrywaj i obserwuj',
-          body: 'Przeglądaj feed Discover, filtruj po widżetach, obrazach lub wideo, wyszukuj ludzi i posty i obserwuj twórców, których pracę chcesz mieć w swoim strumieniu.',
+          body: 'Przeglądaj feed „Odkrywaj”, filtruj po widżetach, obrazach lub wideo, wyszukuj ludzi i posty i obserwuj twórców, których pracę chcesz mieć w swoim strumieniu.',
         },
         {
           icon: 'award',
@@ -253,12 +285,12 @@ export const pl = {
       badge: 'Wkrótce',
       title: 'Rozwijaj sieć. Zarabiaj, gdy procentuje.',
       subtitle: 'Zapraszaj twórców, którzy dowożą — i zarabiaj, gdy do Twojej orbity dołączają nowi obserwujący.',
-      body: 'Nagrody za polecenia i bonusy za obserwujących to kolejny krok na ścieżce społeczności. Zajmij swój handle już teraz, by być gotowym, gdy ruszy księga nagród.',
+      body: 'Nagrody za polecenia i bonusy za obserwujących to kolejny krok na ścieżce społeczności. Zajmij swój @handle już teraz, by być gotowym, gdy ruszy księga nagród.',
       pillars: [
         {
           icon: 'gift',
           title: 'Zarabiaj na poleceniach',
-          body: 'Udostępnij zaproszenie. Gdy osoba, którą przyprowadzisz, buduje, publikuje lub przechodzi na wyższy plan, dostajesz swoją część.',
+          body: 'Udostępnij zaproszenie. Gdy osoba, którą przyprowadzisz, buduje, publikuje lub przechodzi na wyższy plan, dostajesz część zysków.',
         },
         {
           icon: 'users',
@@ -271,7 +303,7 @@ export const pl = {
           body: 'Wczesne nagrody trafiają jako kredyty; bonusy powiązane z NXW odblokują się wraz z DAO. Ta sama reputacja, nowe sposoby zarabiania.',
         },
       ],
-      cta: 'Zajmij swój handle',
+      cta: 'Zajmij swój @handle',
     },
     marketplace: {
       eyebrow: 'Marketplace',
@@ -292,7 +324,7 @@ export const pl = {
         {
           icon: 'shield',
           title: 'Bez escrow, bez prowizji platformy',
-          body: 'Phantom podpisuje transfer USDC. Nexow nie przechowuje środków i nie pobiera prowizji — jedynie weryfikuje potwierdzenie on-chain przed odblokowaniem instalacji.',
+          body: 'Phantom podpisuje transfer USDC. Nexow nie przechowuje środków i nie pobiera prowizji — jedynie weryfikuje potwierdzenie w blockchainie przed odblokowaniem instalacji.',
         },
         {
           icon: 'check',
@@ -306,17 +338,17 @@ export const pl = {
         {
           n: '01',
           title: 'Utwórz zamówienie',
-          body: 'Checkout pyta serwer o cenę i portfel sprzedawcy — klient nigdy sam nie wymyśla kwoty.',
+          body: 'Kasa pobiera z serwera cenę i portfel sprzedawcy — klient nigdy sam nie wymyśla kwoty.',
         },
         {
           n: '02',
           title: 'Zapłać przez Phantom',
-          body: 'Twój portfel podpisuje transfer USDC z ID zamówienia w memo i rozgłasza go w sieci Solana.',
+          body: 'Twój portfel podpisuje transfer USDC z ID zamówienia w polu notatki (memo) i rozgłasza go w sieci Solana.',
         },
         {
           n: '03',
-          title: 'Weryfikacja on-chain',
-          body: 'Nexow odczytuje transakcję: potwierdzona, zgodne memo, saldo USDC sprzedawcy wzrosło o podaną kwotę, właściwy mint.',
+          title: 'Weryfikacja w blockchainie',
+          body: 'Nexow odczytuje transakcję: potwierdzona, zgodna notatka, saldo USDC sprzedawcy wzrosło o podaną kwotę, właściwy adres tokena.',
         },
         {
           n: '04',
@@ -354,31 +386,32 @@ export const pl = {
       ],
     },
     dao: {
-      eyebrow: 'Zarządzanie',
-      badge: 'Wkrótce',
-      title: 'Współtwórz roadmapę z Nexow DAO.',
-      subtitle: 'NXW to token użytkowy na Solanie do głosowań, skarbca, zakupu kredytów i losowych nagród. Dry mint 14 sierpnia 2026 — twardy limit 20M.',
-      body: 'Zakładka DAO jest już w panelu społeczności jako zapowiedź — prawdziwe głosowania, skarbiec i nagrody dla twórców pojawią się wkrótce. Do tego czasu działają reputacja i medale, więc wcześni twórcy startują z przewagą.',
+      eyebrow: 'DAO',
+      badge: 'Na devnecie',
+      title: 'Z NXW korzystasz z Nexow. Z NXW wyznaczasz jego kurs.',
+      subtitle: 'NXW to token użytkowy i zarządczy Nexow na Solanie. Wydawaj go na kredyty AI, towary i usługi; trzymaj go, by proponować i głosować w sprawie planu rozwoju i skarbca.',
+      body: 'NXW został wybity na devnecie Solany 14 sierpnia 2026, a DAO jest tam teraz testowane. Mainnet nie ma jeszcze daty; głosowania, skarbiec i nagrody w NXW ruszą razem z nim. Twardy limit to 20 mln. Zdobywaj go, budując: reputacja i medale już działają, więc wcześni twórcy startują z przewagą.',
+      cta: 'Otwórz zakładkę DAO',
       pillars: [
         {
+          icon: 'store',
+          title: 'Towary i usługi',
+          body: 'Płać za towary i usługi w całym Nexow. Użytkowy NXW jest emitowany, gdy go zdobywasz, i spalany, gdy go wydajesz.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'Kredyty AI',
+          body: 'Wymieniaj NXW na te same kredyty, które generują i dopracowują Twoje widżety.',
+        },
+        {
           icon: 'vote',
-          title: 'Zarządzanie',
-          body: 'Proponuj funkcje i głosuj publicznie. To NXW decyduje o roadmapie — nie prezentacja za zamkniętymi drzwiami.',
+          title: 'Propozycje i głosowanie',
+          body: 'Trzymaj NXW, by zgłaszać funkcje, konektory i zasady pod głosowanie, a potem głosuj publicznie.',
         },
         {
           icon: 'vault',
           title: 'Skarbiec',
-          body: 'Współkieruj wspólnym skarbcem: bounty, granty i wszystko, co sfinansują kolejne głosowania.',
-        },
-        {
-          icon: 'store',
-          title: 'Towary i usługi',
-          body: 'Użytkowy NXW jest mintowany i spalany, gdy wydajesz go na towary i usługi w Nexow.',
-        },
-        {
-          icon: 'sparkles',
-          title: 'Kredyty i dropy',
-          body: 'Wydawaj NXW na kredyty AI albo łap losowe nagrody, gdy DAO jest hojne.',
+          body: 'Głosowania decydują, co finansuje wspólny skarbiec: nagrody za zadania, granty i pule dla twórców.',
         },
       ],
       previewTitle: 'Pierwsze głosowania',
@@ -387,7 +420,7 @@ export const pl = {
       votesLabel: '{n} głosów',
       proposals: [
         {
-          title: 'Sfinansuj program bounty na widżety społeczności',
+          title: 'Sfinansuj program nagród za widżety społeczności',
           tag: 'Skarbiec',
           pct: 72,
           votes: 341,
@@ -400,7 +433,7 @@ export const pl = {
         },
         {
           title: 'Otwórz kod środowiska uruchomieniowego widżetów',
-          tag: 'Roadmapa',
+          tag: 'Plan rozwoju',
           pct: 64,
           votes: 289,
         },
@@ -411,19 +444,19 @@ export const pl = {
           votes: 203,
         },
         {
-          title: 'Obniż opłaty marketplace na Solanie do 2,5%',
-          tag: 'Opłaty',
+          title: 'Sfinansuj ze skarbca pulę grantów dla twórców',
+          tag: 'Skarbiec',
           pct: 81,
           votes: 456,
         },
         {
-          title: 'Wybierz moderatorów tablic researchu społeczności',
+          title: 'Wybierz moderatorów społecznościowych tablic do analiz',
           tag: 'Moderacja',
           pct: 69,
           votes: 318,
         },
       ],
-      footer: 'Kształtowane jawnie razem ze społecznością — szczegóły najpierw trafiają do zakładki DAO.',
+      footer: 'Kształtowane jawnie — szczegóły najpierw trafiają do zakładki DAO. NXW to token użytkowy: nie jest udziałem w Nexow i nie wypłaca dywidend.',
     },
     cta: {
       title: 'Zajmij swój @handle i opublikuj coś.',
@@ -770,7 +803,7 @@ export const pl = {
       },
       {
         q: 'Kiedy pojawią się nagrody w kredytach i tokenach?',
-        a: 'Nagrody w kredytach za odznaki działają już dziś — każdy poziom i medal zasila Twoje saldo przedpłaconymi kredytami, gdy aplikacja zweryfikuje odblokowanie. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO. Dry mint NXW na Solanie nastąpi 14 sierpnia 2026 — 10M użytkowych (mint/burn za towary i usługi) plus 10M w otwartym mincie po 1 USDC za sztukę.',
+        a: 'Nagrody w kredytach za odznaki działają już dziś — każdy poziom i medal zasila Twoje saldo przedpłaconymi kredytami, gdy aplikacja zweryfikuje odblokowanie. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO. NXW działa już na devnecie Solany (wybity 14 sierpnia 2026); data uruchomienia mainnetu zostanie ogłoszona. Podaż: 10M użytkowych (emitowanych przy zdobyciu, spalanych przy wydaniu na towary i usługi) plus 10M w otwartym mincie po 1 USDC za sztukę.',
       },
     ],
     matrix: {
@@ -1278,15 +1311,15 @@ export const pl = {
   rewards: {
     eyebrow: 'Reputacja i nagrody',
     title: 'Budowanie w Nexow się opłaca',
-    subtitle: 'Każdy wpis, widget, bot i publikacja zasila jeden wynik. Wynik odblokowuje odznaki, każdy poziom odznaki wypłaca darmowe kredyty na Twoje saldo, a gdy wystartuje DAO, ta sama drabina wypłaci tokeny zarządcze NXW.',
+    subtitle: 'Każdy wpis, widget, bot i publikacja zasila jeden wynik. Wynik odblokowuje odznaki, każdy poziom odznaki wypłaca darmowe kredyty na Twoje saldo, a gdy wystartuje DAO, ta sama drabina wypłaci NXW — token użytkowy i zarządczy Nexow.',
     live: 'Działa w aplikacji',
     planned: 'W planach',
-    plannedNote: 'Punkty, odznaki, poziomy i nagrody w darmowych kredytach działają w aplikacji już dziś. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO — dry mint NXW 14 sierpnia 2026.',
+    plannedNote: 'Punkty, odznaki, poziomy i nagrody w darmowych kredytach działają w aplikacji już dziś. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO — NXW działa już na devnecie Solany; data uruchomienia mainnetu zostanie ogłoszona.',
     teaser: {
       badges: 'Medale za to, co budujesz i wdrażasz',
       levels: 'Rangi odblokowywane punktami reputacji',
       credits: 'Darmowe kredyty AI za odblokowanie odznaki',
-      tokens: 'NXW — zarządzanie, skarbiec, kredyty i więcej',
+      tokens: 'NXW — token użytkowy i zarządczy',
     },
     points: {
       title: 'Punkty to po prostu policzona Twoja praca',
@@ -1450,9 +1483,9 @@ export const pl = {
     },
     ledger: {
       title: 'Drabina nagród',
-      body: 'Każde odblokowanie odznaki już dziś wypłaca kredyty AI do wykorzystania. NXW — token użytkowy Solana do zarządzania, skarbca, kredytów i losowych nagród — pojawi się wraz z DAO. Ten sam harmonogram kredytów dla wszystkich, w każdym planie.',
+      body: 'Każde odblokowanie odznaki już dziś wypłaca kredyty AI do wykorzystania. NXW — token użytkowy i zarządczy Nexow na Solanie, na kredyty, towary i usługi, głosowania i skarbiec — pojawi się wraz z DAO. Ten sam harmonogram kredytów dla wszystkich, w każdym planie.',
       tokenName: 'NXW',
-      tokenNote: 'NXW z drabiny pochodzi z puli użytkowej 10M — jest emitowany i spalany, gdy zostaje wydany na towary i usługi.',
+      tokenNote: 'NXW z drabiny pochodzi z puli użytkowej 10M — jest emitowany, gdy zostaje zdobyty, i spalany, gdy zostaje wydany na towary i usługi.',
       colUnlock: 'Odblokowanie',
       colCount: 'Dostępne',
       colPoints: 'Punkty',
@@ -1478,7 +1511,7 @@ export const pl = {
       months: '= {n} mies. generowania na poziomie Elite, zarobione',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Jeden token. Pięć zadań. Maksymalnie dwadzieścia milionów.',
+        title: 'Jeden token. Dwie role. Maksymalnie dwadzieścia milionów.',
         body: 'NXW to realny mechanizm działania DAO — a nie naklejka na slajdzie z roadmapą. Głosuj, finansuj, zarabiaj, wydawaj, daj się zaskoczyć. Zasady są niezmienne. Token jest zbywalny. I jest przedmiotem obrotu.',
         traits: [
           'Niezmienny',
@@ -1487,19 +1520,19 @@ export const pl = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Mint na devnecie',
             value: '14 sierpnia 2026',
-            note: 'NXW startuje na Solanie. Zaznacz ten dzień.',
+            note: 'Wybity na devnecie Solany do testów. Data uruchomienia mainnetu zostanie ogłoszona.',
           },
           {
             label: 'Pula użytkowa',
             value: '10M NXW',
-            note: 'Emitowane i spalane przy wymianie na towary i usługi.',
+            note: 'Emitowane przy zdobyciu, spalane przy wydaniu na towary i usługi.',
           },
           {
             label: 'Otwarty mint',
             value: '10M · 1 USDC',
-            note: 'W dniu dry mintu każdy może wybić token w DAO — po jednym USDC za sztukę.',
+            note: 'Przy starcie mainnetu każdy może wybić token w DAO — po jednym USDC za sztukę.',
           },
           {
             label: 'Twardy limit',
@@ -1534,7 +1567,7 @@ export const pl = {
     },
     dao: {
       title: 'To nie poboczna misja',
-      body: 'NXW to token użytkowy Solana, który decyduje o roadmapie, zarządza skarbcem, kupuje kredyty i rozdaje losowe nagrody. Zdobywaj go, budując. Używaj go na serio.',
+      body: 'NXW to token użytkowy i zarządczy Nexow na Solanie: kupuje kredyty, towary i usługi, decyduje o roadmapie i zarządza skarbcem. Zdobywaj go, budując. Używaj go na serio.',
       cards: [
         {
           icon: 'vote',
@@ -1575,6 +1608,8 @@ export const pl = {
       packCta: 'Otwórz aplikację',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,

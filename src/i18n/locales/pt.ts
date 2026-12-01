@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { pt as legal } from '../legal/pt';
+import { pt as product } from '../product/pt';
 
 export const pt: SiteContent = {
   nav: {
@@ -34,6 +35,7 @@ export const pt: SiteContent = {
     mobileNav: 'Telemóvel',
     onThisPage: 'Nesta página',
     skipToContent: 'Saltar para o conteúdo',
+    video: { play: 'Reproduzir', pause: 'Pausa', soundOn: 'Ativar som', soundOff: 'Desativar som', soon: 'Gravação em breve' },
   },
   footer: {
     tagline: 'Descreva o que precisa. A Nexow transforma isso em widgets num canvas.',
@@ -50,6 +52,9 @@ export const pt: SiteContent = {
           { label: 'Para traders', href: '/for/traders' },
           { label: 'Para fundadores', href: '/for/founders' },
           { label: 'Para criadores', href: '/for/builders' },
+          { label: 'App web', href: '/web' },
+          { label: 'App para computador', href: '/desktop' },
+          { label: 'App móvel', href: '/mobile' },
         ],
       },
       {
@@ -109,7 +114,11 @@ export const pt: SiteContent = {
       items: [
         {
           q: "O que é o Nexow?",
-          a: "Nexow é um canvas de widgets. Descreva o que precisa em linguagem natural e ele gera um widget que funciona — moodboards, planeadores, jogos, ferramentas sociais, bases de dados, dashboards de mercado ou fluxos à medida — que pode organizar, editar por conversa e reutilizar entre workspaces.",
+          a: "O Nexow transforma linguagem natural em widgets em direto, dashboards completos e agentes de IA num canvas controlado por si. Descreva o que precisa — uma mesa de mercados, um tracker de hábitos, um board de projeto, um jogo — e o Nexow escreve, executa e verifica o código, deixando-o depois afiná-lo em conversa.",
+        },
+        {
+          q: "Em que dispositivos funciona o Nexow?",
+          a: "Em qualquer browser moderno, numa app para computador em macOS (Apple Silicon), Windows e Linux, e em apps nativas para iOS e Android com widgets no ecrã principal e no ecrã de bloqueio. O mesmo workspace sincroniza entre todos, e um conector MCP leva o Nexow para o Claude Code, o Cursor e o Codex.",
         },
         {
           q: "Preciso de saber programar?",
@@ -117,7 +126,7 @@ export const pt: SiteContent = {
         },
         {
           q: "Preciso de uma conta?",
-          a: "Pode experimentar o Nexow sem uma. Uma conta grátis desbloqueia créditos de IA iniciais, sync na cloud entre dispositivos, comunidade, reputação e marketplace — sem cartão. Prefere tudo local? Use a sua chave Anthropic e mantenha a geração no browser.",
+          a: "Sim — o canvas exige início de sessão. Criar uma conta grátis demora um instante e desbloqueia créditos de IA iniciais, sync na cloud entre dispositivos, comunidade, reputação e marketplace, sem cartão. Prefere manter tudo fora dos nossos servidores? Ative o modo de privacidade para guardar o workspace no seu dispositivo e use a sua própria chave Anthropic para que a geração corra no browser.",
         },
         {
           q: "Como o Nexow trata a privacidade?",
@@ -129,21 +138,21 @@ export const pt: SiteContent = {
         },
         {
           q: "O que são conectores?",
-          a: "Os conectores ligam widgets a dados em direto — 90 hoje entre bases de dados, wallets, apps sociais, brokers, exchanges e open data. Onde o CORS permite, as chamadas podem ir direto do browser. Muitos widgets não precisam de conector e guardam o estado localmente até sincronizar.",
+          a: "Os conectores ligam os widgets a dados em direto: brokers, exchanges e mercados de previsão, bases de dados, carteiras, apps sociais, Gmail e Google Calendar, fornecedores de modelos de IA e dados abertos. Onde o CORS permite, as chamadas saem diretamente do seu browser. Muitos widgets não precisam de nenhum conector e guardam o estado localmente até decidir sincronizar.",
         },
         {
-          q: "O que são bots e agents?",
-          a: "Os bots são vigilantes na cloud: verificam uma fonte com uma cadência e disparam sinais ou alertas quando uma condição é verdadeira — mesmo com o separador fechado. Os agents são workers de IA com harness completo (modelo, memória, skills, ferramentas, conhecimento, triggers) que raciocinam num loop de ferramentas e agem. O Copilot ajuda a construir e organizar o próprio workspace.",
+          q: "O que aconteceu aos bots e aos agentes?",
+          a: "Tornaram-se widgets de app: widgets com o seu próprio backend na cloud. Um widget de app pode correr tarefas agendadas, disparar alertas, alojar agentes e equipas de agentes, publicar uma API HTTP, manter uma base de dados e aceitar pagamentos, mesmo com o separador fechado. Por cima trabalha o Copilot: até oito agentes em paralelo que pesquisam, constroem widgets e operam a app por si, e perguntam antes de tudo o que importa.",
         },
         {
           q: "Quanto custa?",
-          a: "Free inclui o canvas completo de widgets, biblioteca, sync na cloud, 10 bots, 3 agents, acesso à comunidade e 100.000 créditos de IA no registo. Lite e Elite acrescentam créditos mensais, mais automação e aspeto premium — o pagamento chega em breve. Veja Planos para a comparação completa.",
+          a: "O Free inclui o canvas completo, widgets ilimitados, sync na cloud, acesso à comunidade, 10 backends de widgets de app (3 deles com IA) e 100 000 créditos de IA no registo. Cada medalha que desbloqueia rende mais créditos grátis à medida que constrói. O Lite (9,99 €/mês) e o Elite (69,99 €/mês) acrescentam créditos mensais, mais backends e aspeto premium. Veja Planos para a comparação completa.",
         },
       ],
     },
     cta: {
       title: 'Construa o seu primeiro widget no próximo minuto',
-      subtitle: 'A pré-visualização está disponível e é grátis para experimentar. Sem registo, sem configuração — basta descrever o que quer ver.',
+      subtitle: 'Abra a pré-visualização, descreva algo útil e coloque-o no seu canvas.',
       primary: 'Abrir o Nexow',
       secondary: 'Explorar funcionalidades',
     },
@@ -151,16 +160,38 @@ export const pt: SiteContent = {
   communityPage: {
     meta: {
       title: 'Comunidade — Nexow',
-      description: 'Nexow é um espaço social para makers: posts interativos, boards de research, dashboards ao vivo, um marketplace em USDC na Solana e uma DAO que deixará a comunidade dirigir o roadmap.',
+      description: 'O Nexow é um espaço social para criadores: posts interativos, boards de pesquisa, dashboards ao vivo, um marketplace em USDC na Solana e uma futura DAO que vai deixar a comunidade definir o roteiro.',
+    },
+    mocks: {
+      feed: {
+        title: 'comunidade · descobrir',
+        tag: 'novidades',
+        shared: 'partilhou um widget',
+        fork: 'duplicar',
+        typing: 'a escrever uma resposta',
+        live: 'ao vivo',
+        theme: 'novo tema no marketplace',
+        install: 'instalar',
+      },
+      board: {
+        title: 'board · mesa de pesquisa',
+        live: 'ao vivo',
+        board: 'Board',
+        tiles: ['widget · mapa de calor', 'yt · resumo', 'média · clip', 'post · fixado'],
+        dashboard: 'dashboard',
+        open: 'abrir no canvas',
+        streaming: 'em direto · 4 widgets ativos',
+      },
+      rail: 'USDC · Solana · transferência direta entre carteiras',
     },
     hero: {
       badge: 'Comunidade',
       titleLead: 'Uma app social para',
-      titleGradient: 'makers que publicam',
-      titleTail: 'trabalho real.',
-      subtitle: 'Partilhe widgets interativos, research e dashboards. Siga makers, converse em tempo real, publique num marketplace liquidado em USDC na Solana — e faça crescer uma comunidade que se multiplica.',
+      titleGradient: 'criadores que publicam',
+      titleTail: 'trabalho a sério.',
+      subtitle: 'Partilhe widgets interativos, pesquisa e dashboards. Siga outros criadores, converse em tempo real, publique num marketplace liquidado em USDC na Solana — e faça crescer uma comunidade que se multiplica.',
       ctaPrimary: 'Juntar-se à comunidade',
-      ctaSecondary: 'Explorar marketplace',
+      ctaSecondary: 'Explorar o marketplace',
       chips: [
         'Feed ao vivo',
         'Boards e dashboards',
@@ -170,96 +201,96 @@ export const pt: SiteContent = {
     },
     social: {
       eyebrow: 'Feed social',
-      title: 'Posts que realmente correm — não só capturas.',
-      subtitle: 'O feed é feito para builders. Partilhe um widget, uma imagem, um vídeo ou uma nota de research; outros podem gostar, comentar, remakear e instalar o que publica.',
+      title: 'Posts que funcionam mesmo — não são só capturas de ecrã.',
+      subtitle: 'O feed da comunidade foi feito para quem constrói. Partilhe um widget, uma imagem, um vídeo ou uma nota de pesquisa; os outros podem gostar, comentar, refazer e instalar o que publica.',
       items: [
         {
           icon: 'sparkles',
           title: 'Posts com widgets interativos',
-          body: 'Anexe um widget ao vivo a um post. Quem vê pré-visualiza no feed e adiciona à biblioteca — com linhagem que credita o seu trabalho.',
+          body: 'Anexe um widget ao vivo a um post. Quem o vê pré-visualiza-o no feed e adiciona-o diretamente à biblioteca — com um registo de autoria que lhe dá o crédito.',
         },
         {
           icon: 'chat',
           title: 'Gostos, comentários e menções',
-          body: 'Respostas em fio, reações e uma caixa de menções para a conversa ficar no post — não espalhada pelos DMs.',
+          body: 'Respostas em fio, reações e uma caixa de menções para a conversa ficar no post — e não se perder em mensagens privadas.',
         },
         {
           icon: 'mail',
           title: 'Chats em tempo real',
-          body: 'DMs 1:1 e de grupo com presença e reações, a partir de Conta ou do dock — amigos e contactos a um clique.',
+          body: 'Mensagens diretas individuais e de grupo com presença e reações, a partir de Conta ou do dock — amigos e contactos à distância de um clique.',
         },
         {
           icon: 'users',
-          title: 'Perfis públicos de maker',
-          body: 'Reivindique o seu @handle, fixe posts, mostre os boards e deixe as pessoas seguir o que publica.',
+          title: 'Perfis públicos de criador',
+          body: 'Reserve o seu @handle, fixe posts, mostre os seus boards e deixe que as pessoas sigam o que publica.',
         },
       ],
     },
     research: {
-      eyebrow: 'Research e dashboards',
+      eyebrow: 'Pesquisa e dashboards',
       title: 'Reúna fontes. Monte a secretária. Mantenha-a viva.',
-      subtitle: 'Os boards guardam o rasto de research — links, media e widgets. Dashboards e ecrãs transformam isso numa secretária de trabalho que pode partilhar ou remakear.',
+      subtitle: 'Os boards guardam o rasto da pesquisa — links, imagens, vídeos e widgets. Dashboards e ecrãs transformam isso numa secretária de trabalho que pode partilhar ou refazer.',
       items: [
         {
           icon: 'library',
           title: 'Boards de perfil',
-          body: 'Moodboards para makers: solte widgets, carregue media, fixe posts do feed e guarde links do TikTok, YouTube, artigos e de qualquer sítio.',
+          body: 'Quadros de inspiração para criadores: arraste widgets, carregue imagens e vídeos, fixe posts do feed e guarde links do TikTok, do YouTube, de artigos e de qualquer outro sítio.',
         },
         {
           icon: 'link',
           title: 'Partilhar para o Nexow',
-          body: 'Instale a PWA ou use o share target — um URL aterra num board com pré-visualização, pronto para o canvas.',
+          body: 'Instale a PWA ou use o menu Partilhar do sistema — o URL chega a um board com pré-visualização, pronto a abrir no canvas.',
         },
         {
           icon: 'layers',
           title: 'Dashboards, ecrãs e workspaces',
-          body: 'Organize widgets ao vivo num canvas livre, agrupe-os em ecrãs e workspaces e mude de setup sem reconstruir do zero.',
+          body: 'Organize widgets ao vivo num canvas livre, agrupe-os em ecrãs e workspaces e mude de configuração sem recomeçar do zero.',
         },
         {
           icon: 'bolt',
           title: 'Abrir um board no canvas',
-          body: 'Transforme links guardados em embeds ao vivo no dashboard num gesto — o research fica ligado às ferramentas que o usam.',
+          body: 'Transforme links guardados em conteúdos incorporados ao vivo no dashboard, com um só gesto — a pesquisa fica ligada às ferramentas que a usam.',
         },
       ],
     },
     grow: {
       eyebrow: 'Fazer crescer a rede',
       title: 'Reputação que segue o trabalho que partilha.',
-      subtitle: 'Construir, publicar e ajudar outros rende pontos, medalhas e níveis no perfil público — a mesma superfície de reputação no Free e nos planos pagos.',
+      subtitle: 'Construir, publicar e ajudar os outros rende pontos, medalhas, níveis — e créditos grátis por cada distintivo que desbloqueia. A mesma camada de reputação no plano Free e nos planos pagos.',
       items: [
         {
           icon: 'trophy',
-          title: 'Pontos, medalhas e níveis',
-          body: 'Ganhe reputação por widgets, bots, partilhas e atividade social. Desbloqueie conquistas em níveis e medalhas raras no perfil.',
+          title: 'Pontos, medalhas e créditos grátis',
+          body: 'Ganhe reputação por widgets, bots, partilhas e atividade social. Desbloqueie conquistas por níveis e medalhas raras — cada nível de distintivo acrescenta créditos reais ao seu saldo.',
         },
         {
           icon: 'signal',
           title: 'Descobrir e seguir',
-          body: 'Explore o feed Discover, filtre por widgets, imagens ou vídeo, procure pessoas e posts e siga makers cujo trabalho quer no stream.',
+          body: 'Explore o feed Descobrir, filtre por widgets, imagens ou vídeo, procure pessoas e posts e siga os criadores cujo trabalho quer ver no seu feed.',
         },
         {
           icon: 'award',
           title: 'Contactos que se multiplicam',
-          body: 'Follows mútuos tornam-se contactos. Chats de grupo, menções e uma rede partilhada fazem a colaboração parecer produto — não um canal à parte.',
+          body: 'Quem se segue mutuamente passa a ser contacto. Chats de grupo, menções e uma rede partilhada tornam a colaboração parte do produto — e não um canal à parte.',
         },
         {
           icon: 'globe',
           title: 'Uma conta grátis abre tudo',
-          body: 'Sync na cloud, créditos iniciais, feed, marketplace e reputação vêm com uma conta grátis. Sem cartão para começar.',
+          body: 'Sincronização na cloud, créditos iniciais, o feed, o marketplace e a camada de reputação vêm com uma conta grátis. Sem cartão para começar.',
         },
       ],
     },
     referrals: {
-      eyebrow: 'Referências',
+      eyebrow: 'Convites',
       badge: 'Em breve',
-      title: 'Faça a rede crescer. Ganhe quando ela compõe.',
-      subtitle: 'Convide makers que publicam — e ganhe quando novos seguidores entram na sua órbita.',
-      body: 'Recompensas por referência e bónus de seguidores são o próximo na pista community. Reivindique o seu handle agora para estar pronto quando o ledger for live.',
+      title: 'Faça a rede crescer. Ganhe à medida que ela se multiplica.',
+      subtitle: 'Convide criadores que publicam a sério — e ganhe quando novos seguidores entram na sua órbita.',
+      body: 'As recompensas por convites e os bónus por seguidores são o próximo passo no roteiro da comunidade. Reserve já o seu @handle para estar pronto quando o registo de recompensas for ativado.',
       pillars: [
         {
           icon: 'gift',
-          title: 'Ganhe com referências',
-          body: 'Partilhe o seu convite. Quando alguém que traz constrói, publica ou faz upgrade, recebe uma parte do upside.',
+          title: 'Ganhe com convites',
+          body: 'Partilhe o seu convite. Quando alguém que trouxe constrói, publica ou muda para um plano superior, recebe uma parte dos ganhos.',
         },
         {
           icon: 'users',
@@ -269,72 +300,72 @@ export const pt: SiteContent = {
         {
           icon: 'sparkles',
           title: 'Créditos e depois NXW',
-          body: 'As primeiras recompensas chegam como créditos; bónus ligados a NXW abrem com a DAO. A mesma reputação, novas formas de ganhar.',
+          body: 'As primeiras recompensas chegam como créditos; os bónus ligados a NXW desbloqueiam-se com a DAO. A mesma reputação, novas formas de ganhar.',
         },
       ],
-      cta: 'Reivindique o seu handle',
+      cta: 'Reserve o seu @handle',
     },
     marketplace: {
       eyebrow: 'Marketplace',
-      title: 'Publique uma vez. Venda em USDC. Mantenha a linhagem.',
-      subtitle: 'Um único diálogo de partilha cobre widgets, ecrãs, workspaces, bots, agents e temas — grátis para instalar, ou com preço em USDC liquidado na Solana.',
-      intro: 'O Nexow nunca custodia o dinheiro. Uma venda é uma transferência SPL direta da carteira do comprador para a sua. A plataforma verifica a chain, desbloqueia o ativo e guarda só a contabilidade de que ambos os lados precisam para confiar no resultado.',
+      title: 'Publique uma vez. Venda em USDC. Mantenha a autoria.',
+      subtitle: 'Um único diálogo de partilha serve para widgets, ecrãs, workspaces, bots, agentes e temas — grátis para instalar, ou com preço em USDC liquidado na Solana.',
+      intro: 'O Nexow nunca tem a custódia do dinheiro. Uma venda é uma transferência direta de tokens SPL da carteira do comprador para a sua. A plataforma verifica a blockchain, desbloqueia o ativo e guarda só a contabilidade de que ambos os lados precisam para confiar no resultado.',
       pillars: [
         {
           icon: 'store',
           title: 'Um diálogo, seis tipos',
-          body: 'Partilhe a partir de Biblioteca, Bots, Agents ou Temas. Escolha grátis ou um preço em USDC, adicione descrição e tags e, opcionalmente, anuncie no feed.',
+          body: 'Partilhe a partir de Biblioteca, Bots, Agentes ou Temas. Escolha grátis ou um preço em USDC, adicione descrição e etiquetas e, se quiser, anuncie no feed da comunidade.',
         },
         {
           icon: 'history',
-          title: 'Linhagem em cada remake',
-          body: 'Se publicar um remake, o diálogo nomeia de quem o trabalho descende antes de sair. O crédito nunca é algo que descobre depois.',
+          title: 'Autoria em cada versão',
+          body: 'Se publicar uma versão baseada no trabalho de outra pessoa, o diálogo indica de quem ela descende antes de qualquer publicação. O crédito nunca é algo que descobre depois.',
         },
         {
           icon: 'shield',
-          title: 'Sem escrow, sem comissão',
-          body: 'A Phantom assina a transferência USDC. O Nexow não retém fundos nem fica com uma cut — só verifica o recibo on-chain antes de desbloquear a instalação.',
+          title: 'Sem custódia, sem comissão',
+          body: 'A Phantom assina a transferência em USDC. O Nexow não retém fundos nem cobra comissão — só verifica o recibo na blockchain antes de desbloquear a instalação.',
         },
         {
           icon: 'check',
           title: 'As atualizações ficam com o comprador',
-          body: 'Comprar qualquer versão dá-lhe direito a versões posteriores do mesmo autor. O remake de outra pessoa é um produto separado, com o seu preço.',
+          body: 'Comprar qualquer versão dá-lhe direito às versões posteriores do mesmo autor. A versão feita por outra pessoa é um produto à parte, com o seu próprio preço.',
         },
       ],
       railTitle: 'Como funciona uma compra em USDC',
-      railBody: 'Os preços são cotados em USDC na Solana. O servidor cria a encomenda; a sua carteira paga; a chain tem de concordar antes de desbloquear o ativo.',
+      railBody: 'Os preços são cotados em USDC na Solana. O servidor cria a encomenda; a sua carteira paga; a blockchain tem de confirmar antes de o ativo ser desbloqueado.',
       railSteps: [
         {
           n: '01',
           title: 'Criar a encomenda',
-          body: 'O checkout pede ao servidor o preço e a carteira do vendedor — o cliente nunca inventa o montante.',
+          body: 'O pagamento pede ao servidor o preço e a carteira do vendedor — a app nunca inventa o montante.',
         },
         {
           n: '02',
           title: 'Pagar com Phantom',
-          body: 'A carteira assina uma transferência USDC com o id da encomenda no memo e transmite-a na Solana.',
+          body: 'A carteira assina uma transferência em USDC com o ID da encomenda no campo memo e transmite-a na Solana.',
         },
         {
           n: '03',
-          title: 'Verificar on-chain',
-          body: 'O Nexow lê a transação: confirmada, memo correspondente, saldo USDC do vendedor aumentado pelo montante cotado, mint correto.',
+          title: 'Verificar na blockchain',
+          body: 'O Nexow volta a ler a transação: confirmada, memo correspondente, saldo em USDC do vendedor aumentado no montante cotado e token correto.',
         },
         {
           n: '04',
           title: 'Instalar o que comprou',
-          body: 'O direito desbloqueia. Instale o widget, tema, bot ou agent — pré-visualizações pagas ficam bloqueadas até ao settlement.',
+          body: 'O acesso é desbloqueado. Instale o widget, o tema, o bot ou o agente — as pré-visualizações pagas ficam bloqueadas até à liquidação.',
         },
       ],
       railNotes: [
-        'Os recibos guardam-se localmente no instante em que a carteira devolve a assinatura — se o separador fechar a meio, «Concluir compra» retoma sem pagar duas vezes.',
-        'Bots instalados chegam em pausa; agents sem deploy; temas nunca se aplicam sozinhos. A primeira execução é sempre a sua escolha.',
-        'O privado não viaja: prompts, histórico de chat, ids de ligação, endereços de carteira e memória do agent ficam com o autor.',
+        'Os recibos são guardados no dispositivo no instante em que a carteira devolve a assinatura — se o separador fechar a meio, «Concluir compra» retoma sem pagar duas vezes.',
+        'Os bots instalados chegam em pausa; os agentes, por implementar; os temas nunca se aplicam sozinhos. A primeira execução é sempre escolha sua.',
+        'O que é privado não viaja: prompts, histórico de chat, IDs de ligação, endereços de carteira e memória do agente ficam com o autor.',
       ],
       kindsTitle: 'O que pode publicar',
       kinds: [
         {
           label: 'Widgets',
-          body: 'O código da versão ativa — isolado e remakeável.',
+          body: 'O código da versão ativa — num ambiente isolado e pronto a refazer.',
         },
         {
           label: 'Ecrãs e workspaces',
@@ -342,66 +373,67 @@ export const pt: SiteContent = {
         },
         {
           label: 'Bots',
-          body: 'Processor, params e schedule — chega em pausa para o comprador.',
+          body: 'Processador, parâmetros e agendamento — chega em pausa ao comprador.',
         },
         {
-          label: 'Agents',
-          body: 'Modelo, skills, grants de ferramentas e cadência — sem deploy até ligarem os deles.',
+          label: 'Agentes',
+          body: 'Modelo, skills, permissões de ferramentas e cadência — por implementar até o comprador ligar as suas.',
         },
         {
           label: 'Temas',
-          body: 'Cores, tipos de letra, radius e densidade — na biblioteca, nunca forçados.',
+          body: 'Cores, tipos de letra, arredondamento e densidade — vão para a biblioteca, nunca são impostos.',
         },
       ],
     },
     dao: {
-      eyebrow: 'Governação',
-      badge: 'Em breve',
-      title: 'Seja dono do roadmap com a Nexow DAO.',
-      subtitle: 'NXW é o token de governação. Ganhe-o a construir e publicar; gaste-o a propor, votar e dirigir um tesouro partilhado.',
-      body: 'O separador DAO já está no painel da comunidade como teaser — urnas reais, tesouro e recompensas a creators chegam a seguir. Até lá, reputação e medalhas estão ao vivo para makers cedo começarem à frente.',
+      eyebrow: 'DAO',
+      badge: 'Na devnet',
+      title: 'Use o Nexow com ele. Oriente o Nexow com ele.',
+      subtitle: 'NXW é o token de utilidade e governação do Nexow na Solana. Gaste-o em créditos de IA, bens e serviços; detenha-o para propor e votar no roteiro e no tesouro.',
+      body: 'O NXW foi cunhado na devnet da Solana a 14 de agosto de 2026, e a DAO está a ser testada lá agora. A mainnet ainda não tem data; as votações, o tesouro e as recompensas em NXW ativam-se com ela. Limite máximo de 20M. Ganhe-o a construir: a reputação e as medalhas já estão ativas, por isso quem chega cedo parte à frente.',
+      cta: 'Abrir o separador DAO',
       pillars: [
         {
-          icon: 'lightbulb',
-          title: 'Propor',
-          body: 'Proponha funcionalidades, conectores e regras. Quem tiver NXW pode pôr uma ideia na urna.',
+          icon: 'store',
+          title: 'Bens e serviços',
+          body: 'Pague bens e serviços em todo o Nexow. O NXW de utilidade é cunhado quando o ganha e queimado quando o gasta.',
+        },
+        {
+          icon: 'sparkles',
+          title: 'Créditos de IA',
+          body: 'Troque NXW pelos mesmos créditos que geram e refinam os seus widgets.',
         },
         {
           icon: 'vote',
-          title: 'Votar',
-          body: 'Votos públicos e transparentes decidem o que se constrói a seguir e em que ordem.',
+          title: 'Propor e votar',
+          body: 'Detenha NXW para submeter funcionalidades, conectores e regras a votação e depois vote em público.',
         },
         {
           icon: 'vault',
           title: 'Tesouro',
-          body: 'Um tesouro partilhado financia bounties e grants que a comunidade vota.',
-        },
-        {
-          icon: 'gift',
-          title: 'Recompensas a creators',
-          body: 'Builders ganham uma parte quando a DAO publica e promove o seu trabalho.',
+          body: 'As votações decidem o que o tesouro partilhado financia: recompensas, subsídios e fundos para criadores.',
         },
       ],
-      previewTitle: 'Primeiras urnas',
+      previewTitle: 'Primeiras votações',
       previewBadge: 'Pré-visualização',
       forLabel: '{pct}% a favor',
       votesLabel: '{n} votos',
       proposals: [
         {
-          title: 'Financiar um programa de bounties de widgets',
+          title: 'Financiar um programa comunitário de recompensas por widgets',
           tag: 'Tesouro',
           pct: 72,
           votes: 341,
         },
         {
-          title: 'Partilha de receita para creators do marketplace',
+          title: 'Partilha de receitas com os criadores do marketplace',
           tag: 'Recompensas',
           pct: 87,
           votes: 512,
         },
         {
-          title: 'Open-source do runtime de widgets',
-          tag: 'Roadmap',
+          title: 'Abrir o código do motor de execução de widgets',
+          tag: 'Roteiro',
           pct: 64,
           votes: 289,
         },
@@ -412,24 +444,24 @@ export const pt: SiteContent = {
           votes: 203,
         },
         {
-          title: 'Cortar fees do marketplace Solana para 2,5%',
-          tag: 'Fees',
+          title: 'Financiar com o tesouro um fundo de subsídios para criadores',
+          tag: 'Tesouro',
           pct: 81,
           votes: 456,
         },
         {
-          title: 'Eleger moderadores de research boards',
+          title: 'Eleger moderadores para os boards de pesquisa da comunidade',
           tag: 'Moderação',
           pct: 69,
           votes: 318,
         },
       ],
-      footer: 'Moldada em aberto com a comunidade — os detalhes aterraram primeiro no separador DAO.',
+      footer: 'Construída às claras — os detalhes chegam primeiro ao separador DAO. O NXW é um token de utilidade: não é uma participação no Nexow e não paga dividendos.',
     },
     cta: {
-      title: 'Reivindique o seu @handle e publique algo.',
-      subtitle: 'Conta grátis. Feed ao vivo. Marketplace com USDC. A DAO é o próximo.',
-      primary: 'Abrir Nexow',
+      title: 'Reserve o seu @handle e publique algo.',
+      subtitle: 'Conta grátis. Feed ao vivo. Marketplace com USDC. A seguir, a DAO.',
+      primary: 'Abrir o Nexow',
       secondary: 'Ver todas as funcionalidades',
     },
   },
@@ -843,22 +875,22 @@ export const pt: SiteContent = {
       },
       {
         q: "Quando chegam as recompensas em créditos e tokens?",
-        a: "Badges e pontos já estão ativos. Convertê-los em créditos e tokens de governação NXW chega com a Nexow DAO; a primeira votação ratifica o calendário final. Os números nesta página são a proposta a que nos comprometemos.",
+        a: "As recompensas em créditos dos badges já estão ativas — cada nível e medalha paga créditos pré-pagos no seu saldo assim que a app verifica o desbloqueio. Os pagamentos em NXW e os bónus de nível chegam com a Nexow DAO. O NXW já está na devnet da Solana (cunhado a 14 de agosto de 2026); a data da mainnet será anunciada. Oferta: 10M de utilidade (cunhados quando ganhos, queimados quando gastos em bens e serviços) mais 10M de mint aberto a 1 USDC cada.",
       },
     ],
   },
   rewards: {
     eyebrow: 'Reputação e recompensas',
     title: 'Construir no Nexow dá-te algo em troca',
-    subtitle: 'Cada post, widget, bot e publicação alimenta uma mesma pontuação. A pontuação desbloqueia distintivos, os distintivos desbloqueiam níveis — e quando a DAO abrir, ambos pagam em créditos e tokens de governação.',
+    subtitle: 'Cada post, widget, bot e publicação alimenta uma mesma pontuação. A pontuação desbloqueia distintivos, cada nível de distintivo paga créditos grátis no teu saldo e, quando a DAO abrir, a mesma escada paga NXW, o token de utilidade e governação do Nexow.',
     live: 'Ativo na app',
     planned: 'Planeado',
-    plannedNote: 'Pontos, distintivos, níveis e créditos de recompensa já funcionam na app. Os pagamentos em NXW e os bónus de nível chegam com a Nexow DAO — NXW faz dry mint a 14 de agosto de 2026.',
+    plannedNote: 'Pontos, distintivos, níveis e créditos de recompensa já funcionam na app. Os pagamentos em NXW e os bónus de nível chegam com a Nexow DAO — o NXW já está na devnet da Solana; a data da mainnet será anunciada.',
     teaser: {
       badges: 'Medalhas pelo que constróis e publicas',
       levels: 'Níveis desbloqueados pela reputação',
       credits: 'Geração de IA gastável nos unlocks',
-      tokens: 'Tokens de governação da DAO',
+      tokens: 'NXW — token de utilidade e governação',
     },
     points: {
       title: 'Os pontos são o teu trabalho, contado',
@@ -1022,9 +1054,9 @@ export const pt: SiteContent = {
     },
     ledger: {
       title: 'A escada de recompensas',
-      body: 'Cada desbloqueio paga duas vezes: créditos de IA para gastar e NXW — o token de governação da Nexow DAO. A mesma tabela para todos, em qualquer plano.',
+      body: 'Cada desbloqueio de distintivo paga hoje créditos de IA para gastar. O NXW — o token de utilidade e governação do Nexow na Solana, para créditos, bens e serviços, votações e a tesouraria — chega com a DAO. A mesma tabela de créditos para todos, em qualquer plano.',
       tokenName: 'NXW',
-      tokenNote: 'O NXW da escada vem do pool de utilidade de 10M: cunhado e queimado quando é gasto em bens e serviços.',
+      tokenNote: 'O NXW da escada vem do pool de utilidade de 10M: cunhado quando ganho, queimado quando gasto em bens e serviços.',
       colUnlock: 'Desbloqueio',
       colCount: 'Disponíveis',
       colPoints: 'Pontos',
@@ -1050,7 +1082,7 @@ export const pt: SiteContent = {
       months: '= {n} meses de geração ao nível Elite, ganhos',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Um token. Cinco funções. Vinte milhões no máximo.',
+        title: 'Um token. Duas funções. Vinte milhões no máximo.',
         body: 'O NXW é como a DAO funciona de facto — não um autocolante num slide de roteiro. Vote, financie, ganhe, gaste, deixe-se surpreender. As regras são imutáveis. O token é transferível. E é negociado.',
         traits: [
           'Imutável',
@@ -1059,19 +1091,19 @@ export const pt: SiteContent = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Mint na devnet',
             value: '14 ago 2026',
-            note: 'O NXW entra em funcionamento na Solana. Marque o dia.',
+            note: 'Cunhado na devnet da Solana para testes. Data da mainnet a anunciar.',
           },
           {
             label: 'Pool de utilidade',
             value: '10M NXW',
-            note: 'Cunhado e queimado quando trocado por bens e serviços.',
+            note: 'Cunhado quando ganho, queimado quando gasto em bens e serviços.',
           },
           {
             label: 'Mint aberto',
             value: '10M · 1 USDC',
-            note: 'No dia do dry mint qualquer pessoa pode cunhar na DAO — um USDC cada.',
+            note: 'Qualquer pessoa pode cunhar na DAO no lançamento da mainnet — um USDC cada.',
           },
           {
             label: 'Limite máximo',
@@ -1106,7 +1138,7 @@ export const pt: SiteContent = {
     },
     dao: {
       title: 'O que a DAO faz com isso',
-      body: 'NXW não é uma missão secundária — é como o roteiro é decidido. Ganha-se a construir, gasta-se a votar.',
+      body: 'O NXW é o token de utilidade e governação do Nexow na Solana: compra créditos, bens e serviços, decide o roteiro e move a tesouraria. Ganhe-o a construir. Use-o a sério.',
       cards: [
         {
           icon: 'vote',
@@ -1576,6 +1608,8 @@ export const pt: SiteContent = {
       ctaSecondary: 'Juntar-se à comunidade',
     },
   },
+  landing: product.landing,
+  features: product.features,
   privacyPage: legal.privacyPage,
   termsPage: legal.termsPage,
   cookiesPage: legal.cookiesPage,

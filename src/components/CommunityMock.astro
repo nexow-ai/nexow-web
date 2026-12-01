@@ -3,6 +3,10 @@
  * Decorative community feed mock with soft idle motion and hover accents.
  */
 import Icon from './Icon.astro';
+import { useContent } from '../i18n/content';
+import { getLangFromUrl } from '../i18n/utils';
+
+const m = useContent(getLangFromUrl(Astro.url)).communityPage.mocks!.feed;
 ---
 
 <div
@@ -31,10 +35,10 @@ import Icon from './Icon.astro';
 
   <div class="relative flex items-center gap-2 border-b border-ink-900/8 dark:border-white/8 px-4 py-3">
     <Icon name="users" class="size-4 text-sky-600" />
-    <span class="font-mono text-xs text-ink-500 dark:text-ink-400">community · discover</span>
+    <span class="font-mono text-xs text-ink-500 dark:text-ink-400">{m.title}</span>
     <span class="ml-auto inline-flex items-center gap-1.5 rounded-full bg-sky-50 px-2 py-0.5 font-mono text-[0.65rem] text-sky-700">
       <span class="size-1.5 rounded-full bg-sky-500 community-mock-pulse"></span>
-      feed
+      {m.tag}
     </span>
   </div>
 
@@ -44,7 +48,7 @@ import Icon from './Icon.astro';
         <span class="inline-flex size-8 items-center justify-center rounded-full bg-gradient-to-br from-brand-500 to-accent-500 font-display text-xs font-bold text-white shadow-md shadow-brand-500/30">Q</span>
         <div class="min-w-0 leading-tight">
           <p class="font-mono text-xs text-ink-900 dark:text-white">@quanta</p>
-          <p class="font-mono text-[0.6rem] text-ink-500 dark:text-ink-400">shared a widget</p>
+          <p class="font-mono text-[0.6rem] text-ink-500 dark:text-ink-400">{m.shared}</p>
         </div>
         <span class="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-white dark:bg-white/[0.04] px-2 py-0.5 font-mono text-[0.6rem] text-ink-600 dark:text-ink-300 ring-1 ring-ink-900/10 dark:ring-white/10">
           <Icon name="store" class="size-3 text-brand-700" /> $12
@@ -68,7 +72,7 @@ import Icon from './Icon.astro';
       <div class="mt-3 flex items-center gap-4 font-mono text-[0.65rem] text-ink-500">
         <span class="inline-flex items-center gap-1.5 text-rose-500"><Icon name="check" class="size-3.5" /> 128</span>
         <span class="inline-flex items-center gap-1.5"><Icon name="chat" class="size-3.5" /> 24</span>
-        <span class="inline-flex items-center gap-1.5"><Icon name="arrow" class="size-3.5 community-mock-fork" /> fork</span>
+        <span class="inline-flex items-center gap-1.5"><Icon name="arrow" class="size-3.5 community-mock-fork" /> {m.fork}</span>
       </div>
     </div>
 
@@ -80,18 +84,18 @@ import Icon from './Icon.astro';
       <div class="min-w-0 leading-tight">
         <p class="font-mono text-xs text-ink-900 dark:text-white">@ada</p>
         <p class="truncate font-mono text-[0.6rem] text-ink-500 dark:text-ink-400">
-          typing a reply<span class="community-mock-dots">…</span>
+          {m.typing}<span class="community-mock-dots">…</span>
         </p>
       </div>
       <span class="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-brand-50 dark:bg-brand-400/12 px-2 py-0.5 font-mono text-[0.6rem] text-brand-700 dark:text-brand-300 ring-1 ring-brand-200/80 dark:ring-brand-400/25">
-        <Icon name="mail" class="size-3" /> live
+        <Icon name="mail" class="size-3" /> {m.live}
       </span>
     </div>
 
     <div class="community-mock-card flex items-center gap-2.5 rounded-xl border border-sky-200 bg-gradient-to-r from-sky-50 to-brand-50/40 px-3 py-2.5 transition-transform duration-300 hover:-translate-y-0.5" style="--d:0.22s">
       <Icon name="store" class="size-4 shrink-0 text-sky-700" />
-      <span class="min-w-0 truncate font-mono text-xs text-ink-700 dark:text-ink-200">new theme in marketplace</span>
-      <span class="ml-auto shrink-0 font-mono text-[0.65rem] font-medium text-brand-700">install</span>
+      <span class="min-w-0 truncate font-mono text-xs text-ink-700 dark:text-ink-200">{m.theme}</span>
+      <span class="ml-auto shrink-0 font-mono text-[0.65rem] font-medium text-brand-700">{m.install}</span>
     </div>
   </div>
 </div>
