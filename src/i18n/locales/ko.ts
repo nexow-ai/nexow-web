@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { ko as legal } from '../legal/ko';
+import { ko as product } from '../product/ko';
 
 export const ko: SiteContent = {
   nav: {
@@ -1581,3 +1582,5 @@ export const ko: SiteContent = {
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
+  landing: product.landing,
+  features: product.features,

@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { he as legal } from '../legal/he';
+import { he as product } from '../product/he';
 
 export const he: SiteContent = {
   nav: {
@@ -1581,3 +1582,5 @@ export const he: SiteContent = {
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
+  landing: product.landing,
+  features: product.features,

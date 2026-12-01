@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { zh as legal } from '../legal/zh';
+import { zh as product } from '../product/zh';
 
 export const zh: SiteContent = {
   nav: {
@@ -1579,3 +1580,5 @@ export const zh: SiteContent = {
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 };
+  landing: product.landing,
+  features: product.features,

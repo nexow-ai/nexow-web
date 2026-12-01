@@ -1,5 +1,6 @@
 import type { SiteContent } from '../content';
 import { tr as legal } from '../legal/tr';
+import { tr as product } from '../product/tr';
 
 export const tr = {
   nav: {
@@ -1583,3 +1584,5 @@ export const tr = {
   legalPage: legal.legalPage,
   acceptableUsePage: legal.acceptableUsePage,
 } as unknown as SiteContent;
+  landing: product.landing,
+  features: product.features,
