@@ -871,22 +871,22 @@ export const zh: SiteContent = {
       },
       {
         q: "积分与代币奖励何时落地？",
-        a: "徽章与积分今天已上线。把它们换成积分与 NXW 治理代币会随 Nexow DAO 推出；首次投票将批准最终时间表。本页数字是我们提交的提案。",
+        a: "徽章积分奖励今天已上线——应用验证解锁后，每个等级与勋章都会把预付积分打入你的余额。NXW 发放与升级奖励将随 Nexow DAO 推出。NXW 现已在 Solana devnet 上（2026 年 8 月 14 日铸造）；主网日期待公布。供应：1000 万实用池（赚取时铸造，用于商品与服务时销毁）加 1000 万公开铸造，每枚 1 USDC。",
       },
     ],
   },
   rewards: {
     eyebrow: '声望与奖励',
     title: '在 Nexow 上创作，会有回报',
-    subtitle: '每一条帖子、每个小组件、每个机器人和每次发布，都会汇入同一个分数。分数解锁徽章，徽章解锁等级——DAO 开放后，两者都会以积分和治理代币结算。',
+    subtitle: '每一条帖子、每个小组件、每个机器人和每次发布，都会汇入同一个分数。分数解锁徽章，每个徽章等级都会把免费积分打入你的余额；DAO 开放后，同一阶梯还会发放 NXW——Nexow 的实用与治理代币。',
     live: '已在应用中上线',
     planned: '规划中',
-    plannedNote: '积分、徽章、等级和免费积分奖励今天已经在应用里运行。NXW 发放与升级奖励将随 Nexow DAO 一起上线——NXW 于 2026 年 8 月 14 日 dry mint。',
+    plannedNote: '积分、徽章、等级和免费积分奖励今天已经在应用里运行。NXW 发放与升级奖励将随 Nexow DAO 一起上线——NXW 现已在 Solana devnet 上；主网日期待公布。',
     teaser: {
       badges: '为你构建与发布的成果颁发勋章',
       levels: '凭声誉积分解锁的等级',
       credits: '解锁后可用于 AI 生成的积分',
-      tokens: '你赚取的 DAO 治理代币',
+      tokens: 'NXW——实用与治理代币',
     },
     points: {
       title: '积分就是你的成果，如实计数',
@@ -1050,9 +1050,9 @@ export const zh: SiteContent = {
     },
     ledger: {
       title: '奖励阶梯',
-      body: '每次解锁都双份结算：可直接消费的 AI 积分，以及 NXW——Nexow DAO 的治理代币。所有人、所有方案，同一套标准。',
+      body: '每次徽章解锁今天就会发放可直接消费的 AI 积分。NXW——Nexow 在 Solana 上的实用与治理代币，用于积分、商品与服务、投票和金库——将随 DAO 推出。所有人、所有方案，同一套积分标准。',
       tokenName: 'NXW',
-      tokenNote: '阶梯 NXW 来自 1000 万枚的实用池——用于购买商品和服务时铸造并销毁。',
+      tokenNote: '阶梯 NXW 来自 1000 万枚的实用池——赚取时铸造，用于商品和服务时销毁。',
       colUnlock: '解锁项',
       colCount: '可获得',
       colPoints: '积分',
@@ -1078,7 +1078,7 @@ export const zh: SiteContent = {
       months: '= 相当于赚到 {n} 个月 Elite 级别的生成量',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: '一个代币。五种用途。上限两千万。',
+        title: '一个代币。两种角色。上限两千万。',
         body: 'NXW 是 DAO 真正的运转方式——不是路线图幻灯片上的一张贴纸。投票、出资、赚取、消费、收获惊喜。规则不可更改，代币可转让，并且可交易。',
         traits: [
           '不可更改',
@@ -1087,19 +1087,19 @@ export const zh: SiteContent = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet 铸造',
             value: '2026 年 8 月 14 日',
-            note: 'NXW 在 Solana 上线。记下这一天。',
+            note: '已在 Solana devnet 上铸造用于测试。主网日期待公布。',
           },
           {
             label: '实用池',
             value: '1000 万 NXW',
-            note: '兑换商品与服务时铸造并销毁。',
+            note: '赚取时铸造，用于商品与服务时销毁。',
           },
           {
             label: '公开铸造',
             value: '1000 万 · 1 USDC',
-            note: 'Dry mint 当天，任何人都可以在 DAO 中铸造——每枚 1 USDC。',
+            note: '主网上线时，任何人都可以在 DAO 中铸造——每枚 1 USDC。',
           },
           {
             label: '硬上限',
@@ -1134,7 +1134,7 @@ export const zh: SiteContent = {
     },
     dao: {
       title: 'DAO 拿它做什么',
-      body: 'NXW 不是支线任务——路线图就是这样决定的。靠创作赚取，靠投票花掉。',
+      body: 'NXW 是 Nexow 在 Solana 上的实用与治理代币：它能购买积分、商品与服务，决定路线图，调度金库。靠创作赚取。认真用起来。',
       cards: [
         {
           icon: 'vote',

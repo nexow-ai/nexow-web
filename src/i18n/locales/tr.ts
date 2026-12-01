@@ -803,7 +803,7 @@ export const tr = {
       },
       {
         q: "Kredi ve token ödülleri ne zaman gelir?",
-        a: "Rozetler ve puanlar bugün canlı. Bunları kredilere ve NXW yönetişim token’larına dönüştürmek Nexow DAO ile gelir; ilk oylama nihai takvimi onaylar. Bu sayfadaki sayılar sunduğumuz öneridir.",
+        a: "Rozet kredi ödülleri bugün canlı — uygulama açılışı doğruladığında her kademe ve madalya bakiyenize ön ödemeli kredi yatırır. NXW ödemeleri ve seviye bonusları Nexow DAO ile gelir. NXW şu anda Solana devnet’te (14 Ağustos 2026’da basıldı); mainnet tarihi daha sonra duyurulacak. Arz: 10M fayda (kazanıldığında basılır, mal ve hizmetlere harcandığında yakılır) artı tanesi 1 USDC’den 10M açık mint.",
       },
     ],
     matrix: {
@@ -1311,15 +1311,15 @@ export const tr = {
   rewards: {
     eyebrow: 'İtibar ve ödüller',
     title: 'Nexow’da üretmek size bir şey kazandırır',
-    subtitle: 'Her gönderi, widget, bot ve yayın tek bir puanı besler. Puan rozetleri açar, rozetler seviyeleri açar — ve DAO açıldığında ikisi de kredi ve yönetişim tokenı olarak ödeme yapar.',
+    subtitle: 'Her gönderi, widget, bot ve yayın tek bir puanı besler. Puan rozetleri açar, her rozet kademesi bakiyenize ücretsiz kredi yatırır ve DAO açıldığında aynı merdiven, Nexow’un fayda ve yönetişim tokenı olan NXW ile ödeme yapar.',
     live: 'Uygulamada aktif',
     planned: 'Planlanan',
-    plannedNote: 'Puanlar, rozetler, seviyeler ve ücretsiz kredi ödülleri bugün uygulamada aktif. NXW ödemeleri ve seviye bonusları Nexow DAO ile geliyor — NXW 14 Ağustos 2026’da dry mint yapıyor.',
+    plannedNote: 'Puanlar, rozetler, seviyeler ve ücretsiz kredi ödülleri bugün uygulamada aktif. NXW ödemeleri ve seviye bonusları Nexow DAO ile geliyor — NXW şu anda Solana devnet’te; mainnet tarihi daha sonra duyurulacak.',
     teaser: {
       badges: 'Ürettikleriniz ve yayınladıklarınız için madalyalar',
       levels: 'İtibar puanlarıyla açılan rütbeler',
       credits: 'Açılışlardan gelen, harcanabilir yapay zekâ üretimi',
-      tokens: 'NXW — yönetişim, hazine, kredi ve dahası',
+      tokens: 'NXW — fayda ve yönetişim tokenı',
     },
     points: {
       title: 'Puanlar yalnızca sizin emeğinizin sayılmış hâli',
@@ -1483,9 +1483,9 @@ export const tr = {
     },
     ledger: {
       title: 'Ödül merdiveni',
-      body: 'Her açılış iki kez öder: harcanabilir yapay zekâ kredisi ve NXW — yönetişim, hazine, kredi ve rastgele ödüller için Solana fayda tokenı. Herkes için, her planda aynı takvim.',
+      body: 'Her rozet açılışı bugün harcanabilir yapay zekâ kredisi öder. NXW — Nexow’un Solana üzerindeki fayda ve yönetişim tokenı; krediler, mal ve hizmetler, oylamalar ve hazine için — DAO ile gelir. Herkes için, her planda aynı kredi takvimi.',
       tokenName: 'NXW',
-      tokenNote: 'Merdiven NXW’si 10M’lik fayda havuzundan gelir: mal ve hizmetlere harcandığında basılır ve yakılır.',
+      tokenNote: 'Merdiven NXW’si 10M’lik fayda havuzundan gelir: kazanıldığında basılır, mal ve hizmetlere harcandığında yakılır.',
       colUnlock: 'Açılış',
       colCount: 'Mevcut',
       colPoints: 'Puan',
@@ -1511,7 +1511,7 @@ export const tr = {
       months: '= kazanılmış {n} aylık Elite seviyesinde üretim',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Tek token. Beş görev. En fazla yirmi milyon.',
+        title: 'Tek token. İki rol. En fazla yirmi milyon.',
         body: 'NXW, DAO’nun gerçekte nasıl işlediğidir — yol haritası slaydına yapıştırılmış bir çıkartma değil. Oylayın, fonlayın, kazanın, harcayın, sürprizlerle karşılaşın. Kurallar değiştirilemez. Token devredilebilir. Ve işlem görür.',
         traits: [
           'Değiştirilemez',
@@ -1520,19 +1520,19 @@ export const tr = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet mint',
             value: '14 Ağustos 2026',
-            note: 'NXW Solana’da yayına giriyor. Günü işaretleyin.',
+            note: 'Test için Solana devnet’te basıldı. Mainnet tarihi daha sonra duyurulacak.',
           },
           {
             label: 'Fayda havuzu',
             value: '10M NXW',
-            note: 'Mal ve hizmetlerle takas edildiğinde basılır ve yakılır.',
+            note: 'Kazanıldığında basılır, mal ve hizmetlere harcandığında yakılır.',
           },
           {
             label: 'Açık mint',
             value: '10M · 1 USDC',
-            note: 'Dry mint gününde DAO içinde herkes mint edebilir — tanesi bir USDC.',
+            note: 'Mainnet lansmanında DAO içinde herkes mint edebilir — tanesi bir USDC.',
           },
           {
             label: 'Sert tavan',
@@ -1567,7 +1567,7 @@ export const tr = {
     },
     dao: {
       title: 'Yan görev değil',
-      body: 'NXW, yol haritasına karar veren, hazineyi hareket ettiren, kredi satın alan ve rastgele ödüller dağıtan Solana fayda tokenıdır. Üreterek kazanın. Ciddiyetle kullanın.',
+      body: 'NXW, Nexow’un Solana üzerindeki fayda ve yönetişim tokenıdır: kredi, mal ve hizmet satın alır, yol haritasına karar verir ve hazineyi hareket ettirir. Üreterek kazanın. Ciddiyetle kullanın.',
       cards: [
         {
           icon: 'vote',

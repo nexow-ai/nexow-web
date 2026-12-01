@@ -803,7 +803,7 @@ export const ms = {
       },
       {
         q: "Bila ganjaran kredit dan token tiba?",
-        a: "Lencana dan mata sudah hidup hari ini. Menukarkannya kepada kredit dan token tadbir urus NXW datang bersama Nexow DAO; undian pertama meratifikasi jadual akhir. Nombor pada halaman ini ialah cadangan yang kami komitmenkan.",
+        a: "Ganjaran kredit lencana sudah aktif hari ini — setiap peringkat dan pingat membayar kredit prabayar ke dalam baki anda sebaik sahaja aplikasi mengesahkan pembukaan. Pembayaran NXW dan bonus naik tahap tiba bersama Nexow DAO. NXW kini berada di devnet Solana (dicipta pada 14 Ogos 2026); tarikh mainnet akan diumumkan. Bekalan: 10 juta utiliti (dicipta apabila diperoleh, dibakar apabila dibelanjakan untuk barangan & perkhidmatan) serta 10 juta mint terbuka pada 1 USDC setiap satu.",
       },
     ],
     matrix: {
@@ -1311,15 +1311,15 @@ export const ms = {
   rewards: {
     eyebrow: 'Reputasi & ganjaran',
     title: 'Membina di Nexow memberi anda sesuatu',
-    subtitle: 'Setiap siaran, widget, bot dan penerbitan menyumbang kepada satu skor. Skor membuka lencana, lencana membuka tahap — dan apabila DAO dibuka, kedua-duanya membayar dalam kredit dan token tadbir urus.',
+    subtitle: 'Setiap siaran, widget, bot dan penerbitan menyumbang kepada satu skor. Skor membuka lencana, setiap peringkat lencana membayar kredit percuma ke dalam baki anda, dan apabila DAO dibuka, tangga yang sama membayar NXW, token utiliti dan tadbir urus Nexow.',
     live: 'Aktif dalam aplikasi',
     planned: 'Dirancang',
-    plannedNote: 'Mata, lencana, tahap dan ganjaran kredit percuma sudah aktif dalam aplikasi hari ini. Pembayaran NXW dan bonus tahap tiba bersama Nexow DAO — NXW menjalani dry mint pada 14 Ogos 2026.',
+    plannedNote: 'Mata, lencana, tahap dan ganjaran kredit percuma sudah aktif dalam aplikasi hari ini. Pembayaran NXW dan bonus tahap tiba bersama Nexow DAO — NXW kini berada di devnet Solana; tarikh mainnet akan diumumkan.',
     teaser: {
       badges: 'Pingat untuk apa yang anda bina dan hantar',
       levels: 'Pangkat yang dibuka oleh mata reputasi',
       credits: 'Penjanaan AI yang boleh dibelanjakan daripada pembukaan',
-      tokens: 'NXW — tadbir urus, perbendaharaan, kredit & banyak lagi',
+      tokens: 'NXW — token utiliti dan tadbir urus',
     },
     points: {
       title: 'Mata hanyalah kerja anda, dikira',
@@ -1483,9 +1483,9 @@ export const ms = {
     },
     ledger: {
       title: 'Tangga ganjaran',
-      body: 'Setiap pembukaan membayar dua kali: kredit AI yang boleh dibelanjakan, dan NXW — token utiliti Solana untuk tadbir urus, perbendaharaan, kredit dan ganjaran rawak. Jadual yang sama untuk semua, pada setiap pelan.',
+      body: 'Setiap pembukaan lencana membayar kredit AI yang boleh dibelanjakan hari ini. NXW — token utiliti dan tadbir urus Nexow di Solana, untuk kredit, barangan dan perkhidmatan, undian dan perbendaharaan — tiba bersama DAO. Jadual kredit yang sama untuk semua, pada setiap pelan.',
       tokenName: 'NXW',
-      tokenNote: 'NXW tangga datang daripada kolam utiliti 10 juta: dicipta dan dibakar apabila dibelanjakan untuk barangan dan perkhidmatan.',
+      tokenNote: 'NXW tangga datang daripada kolam utiliti 10 juta: dicipta apabila diperoleh, dibakar apabila dibelanjakan untuk barangan dan perkhidmatan.',
       colUnlock: 'Pembukaan',
       colCount: 'Tersedia',
       colPoints: 'Mata',
@@ -1511,7 +1511,7 @@ export const ms = {
       months: '= {n} bulan penjanaan bertaraf Elite, diperoleh',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Satu token. Lima tugas. Dua puluh juta maksimum.',
+        title: 'Satu token. Dua peranan. Dua puluh juta maksimum.',
         body: 'NXW ialah cara DAO benar-benar berjalan — bukan pelekat pada slaid pelan hala tuju. Undi, biayai, peroleh, belanja, dapat kejutan. Peraturannya tidak boleh diubah. Tokennya boleh dipindahkan. Ia didagangkan.',
         traits: [
           'Tidak boleh diubah',
@@ -1520,19 +1520,19 @@ export const ms = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Mint devnet',
             value: '14 Ogos 2026',
-            note: 'NXW mula beroperasi di Solana. Tandakan harinya.',
+            note: 'Dicipta di devnet Solana untuk ujian. Tarikh mainnet akan diumumkan.',
           },
           {
             label: 'Kolam utiliti',
             value: '10 juta NXW',
-            note: 'Dicipta dan dibakar apabila ditukar dengan barangan & perkhidmatan.',
+            note: 'Dicipta apabila diperoleh, dibakar apabila dibelanjakan untuk barangan & perkhidmatan.',
           },
           {
             label: 'Mint terbuka',
             value: '10 juta · 1 USDC',
-            note: 'Sesiapa sahaja boleh mint dalam DAO pada hari dry mint — satu USDC setiap satu.',
+            note: 'Sesiapa sahaja boleh mint dalam DAO semasa pelancaran mainnet — satu USDC setiap satu.',
           },
           {
             label: 'Had maksimum',
@@ -1567,7 +1567,7 @@ export const ms = {
     },
     dao: {
       title: 'Bukan misi sampingan',
-      body: 'NXW ialah token utiliti Solana yang menentukan pelan hala tuju, menggerakkan perbendaharaan, membeli kredit dan memberi ganjaran rawak. Perolehnya dengan membina. Gunakannya dengan bersungguh-sungguh.',
+      body: 'NXW ialah token utiliti dan tadbir urus Nexow di Solana: ia membeli kredit, barangan dan perkhidmatan, menentukan pelan hala tuju dan menggerakkan perbendaharaan. Perolehnya dengan membina. Gunakannya dengan bersungguh-sungguh.',
       cards: [
         {
           icon: 'vote',

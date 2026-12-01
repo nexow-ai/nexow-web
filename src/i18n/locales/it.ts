@@ -875,22 +875,22 @@ export const it: SiteContent = {
       },
       {
         q: "Quando arrivano le ricompense in crediti e token?",
-        a: "Badge e punti sono già live. Convertirli in crediti e token di governance NXW arriva con la Nexow DAO; la prima votazione ratifica il calendario finale. I numeri in questa pagina sono la proposta a cui ci impegniamo.",
+        a: "Le ricompense in crediti dei badge sono già live — ogni livello e ogni medaglia versa crediti prepagati nel tuo saldo quando l’app verifica lo sblocco. I pagamenti in NXW e i bonus di livello arrivano con la Nexow DAO. NXW è ora sulla devnet di Solana (coniato il 14 agosto 2026); la data della mainnet sarà annunciata. Offerta: 10M di utilità (coniati quando guadagnati, bruciati quando spesi in beni e servizi) più 10M in mint aperto a 1 USDC ciascuno.",
       },
     ],
   },
   rewards: {
     eyebrow: 'Reputazione e ricompense',
     title: 'Costruire su Nexow ti restituisce qualcosa',
-    subtitle: 'Ogni post, widget, bot e pubblicazione alimenta un unico punteggio. Il punteggio sblocca i badge, i badge sbloccano i livelli — e quando aprirà la DAO, entrambi pagheranno in crediti e token di governance.',
+    subtitle: 'Ogni post, widget, bot e pubblicazione alimenta un unico punteggio. Il punteggio sblocca i badge, ogni livello di badge versa crediti gratuiti nel tuo saldo, e quando aprirà la DAO la stessa scala pagherà in NXW, il token di utilità e governance di Nexow.',
     live: 'Attivo nell’app',
     planned: 'Pianificato',
-    plannedNote: 'Punti, badge e livelli sono già attivi nell’app. Punti, badge, livelli e crediti premio sono già attivi nell’app. I pagamenti in NXW e i bonus di livello arrivano con la Nexow DAO — NXW dry-mint il 14 agosto 2026.',
+    plannedNote: 'Punti, badge, livelli e crediti premio gratuiti sono già attivi nell’app. I pagamenti in NXW e i bonus di livello arrivano con la Nexow DAO — NXW è ora sulla devnet di Solana; la data della mainnet sarà annunciata.',
     teaser: {
       badges: 'Medaglie per ciò che costruisci e pubblichi',
       levels: 'Gradi sbloccati con la reputazione',
       credits: 'Generazione AI spendibile dagli unlock',
-      tokens: 'Token di governance della DAO',
+      tokens: 'NXW — token di utilità e governance',
     },
     points: {
       title: 'I punti sono il tuo lavoro, contato',
@@ -1054,9 +1054,9 @@ export const it: SiteContent = {
     },
     ledger: {
       title: 'La scala delle ricompense',
-      body: 'Ogni sblocco paga due volte: crediti AI da spendere e NXW — il token di governance della Nexow DAO. Stessa scala per tutti, su ogni piano.',
+      body: 'Ogni sblocco di badge paga già oggi crediti AI da spendere. NXW — il token di utilità e governance di Nexow su Solana, per crediti, beni e servizi, votazioni e tesoreria — arriva con la DAO. Stesso calendario di crediti per tutti, su ogni piano.',
       tokenName: 'NXW',
-      tokenNote: 'L’NXW della scala proviene dal pool di utilità da 10M: coniato e bruciato quando viene speso in beni e servizi.',
+      tokenNote: 'L’NXW della scala proviene dal pool di utilità da 10M: coniato quando viene guadagnato, bruciato quando viene speso in beni e servizi.',
       colUnlock: 'Sblocco',
       colCount: 'Disponibili',
       colPoints: 'Punti',
@@ -1082,7 +1082,7 @@ export const it: SiteContent = {
       months: '= {n} mesi di generazione da livello Elite, guadagnati',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Un token. Cinque compiti. Venti milioni al massimo.',
+        title: 'Un token. Due ruoli. Venti milioni al massimo.',
         body: 'NXW è il modo in cui la DAO funziona davvero — non un adesivo su una slide di roadmap. Vota, finanzia, guadagna, spendi, lasciati sorprendere. Le regole sono immutabili. Il token è trasferibile. E si scambia.',
         traits: [
           'Immutabile',
@@ -1091,19 +1091,19 @@ export const it: SiteContent = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Mint su devnet',
             value: '14 ago 2026',
-            note: 'NXW arriva su Solana. Segnati la data.',
+            note: 'Coniato sulla devnet di Solana per i test. Data della mainnet da annunciare.',
           },
           {
             label: 'Pool di utilità',
             value: '10M NXW',
-            note: 'Coniato e bruciato quando viene scambiato per beni e servizi.',
+            note: 'Coniato quando viene guadagnato, bruciato quando viene speso in beni e servizi.',
           },
           {
             label: 'Mint aperto',
             value: '10M · 1 USDC',
-            note: 'Nel giorno del dry mint chiunque può coniare nella DAO — un USDC ciascuno.',
+            note: 'Al lancio della mainnet chiunque può coniare nella DAO — un USDC ciascuno.',
           },
           {
             label: 'Tetto massimo',
@@ -1138,7 +1138,7 @@ export const it: SiteContent = {
     },
     dao: {
       title: 'Cosa ne fa la DAO',
-      body: 'NXW non è una missione secondaria — è il modo in cui si decide la roadmap. Lo guadagni costruendo, lo spendi votando.',
+      body: 'NXW è il token di utilità e governance di Nexow su Solana: compra crediti, beni e servizi, decide la roadmap e muove la tesoreria. Lo guadagni costruendo. Usalo sul serio.',
       cards: [
         {
           icon: 'vote',

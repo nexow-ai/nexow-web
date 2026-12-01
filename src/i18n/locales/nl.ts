@@ -875,22 +875,22 @@ export const nl: SiteContent = {
       },
       {
         q: "Wanneer landen credit- en tokenbeloningen?",
-        a: "Badges en punten zijn vandaag live. Ze omzetten in credits en NXW-governance-tokens komt met de Nexow DAO; de eerste stemming bekrachtigt het definitieve schema. De cijfers op deze pagina zijn het voorstel waaraan we ons verbinden.",
+        a: "Creditbeloningen voor badges zijn vandaag live — elk niveau en elke medaille stort prepaid credits op je saldo zodra de app de ontgrendeling verifieert. NXW-uitkeringen en levelbonussen komen met de Nexow DAO. NXW staat nu op Solana devnet (gemint op 14 augustus 2026); de mainnetdatum wordt nog aangekondigd. Aanbod: 10 mln utility (gemint bij verdienen, verbrand bij uitgeven aan goederen en diensten) plus 10 mln open mint à 1 USDC per stuk.",
       },
     ],
   },
   rewards: {
     eyebrow: 'Reputatie en beloningen',
     title: 'Bouwen op Nexow levert je iets op',
-    subtitle: 'Elke post, widget, bot en publicatie voedt één score. De score ontgrendelt badges, badges ontgrendelen levels — en zodra de DAO opengaat, keren beide uit in credits en governance-tokens.',
+    subtitle: 'Elke post, widget, bot en publicatie voedt één score. De score ontgrendelt badges, elk badgeniveau stort gratis credits op je saldo, en zodra de DAO opengaat, keert dezelfde ladder NXW uit, het utility- en governance-token van Nexow.',
     live: 'Live in de app',
     planned: 'Gepland',
-    plannedNote: 'Punten, badges, levels en creditbeloningen zijn vandaag al live in de app. NXW-uitkeringen en levelbonussen komen met de Nexow DAO — NXW dry-mint op 14 augustus 2026.',
+    plannedNote: 'Punten, badges, levels en creditbeloningen zijn vandaag al live in de app. NXW-uitkeringen en levelbonussen komen met de Nexow DAO — NXW staat nu op Solana devnet; de mainnetdatum wordt nog aangekondigd.',
     teaser: {
       badges: 'Medailles voor wat je bouwt en shippt',
       levels: 'Rangen vrijgespeeld met reputatie',
       credits: 'Uitgeefbare AI-generatie via unlocks',
-      tokens: 'DAO-governancetokens die je verdient',
+      tokens: 'NXW — utility- en governance-token',
     },
     points: {
       title: 'Punten zijn gewoon je werk, geteld',
@@ -1054,9 +1054,9 @@ export const nl: SiteContent = {
     },
     ledger: {
       title: 'De beloningsladder',
-      body: 'Elke ontgrendeling betaalt twee keer: AI-credits om uit te geven, en NXW — het governance-token van de Nexow DAO. Dezelfde staffel voor iedereen, op elk plan.',
+      body: 'Elke badge-ontgrendeling betaalt vandaag al AI-credits om uit te geven. NXW — het utility- en governance-token van Nexow op Solana, voor credits, goederen en diensten, stemmingen en de treasury — komt met de DAO. Dezelfde creditstaffel voor iedereen, op elk plan.',
       tokenName: 'NXW',
-      tokenNote: 'De NXW van de ladder komt uit de utility-pool van 10M: gemint en verbrand zodra het aan goederen en diensten wordt besteed.',
+      tokenNote: 'De NXW van de ladder komt uit de utility-pool van 10M: gemint wanneer het wordt verdiend, verbrand wanneer het aan goederen en diensten wordt besteed.',
       colUnlock: 'Ontgrendeling',
       colCount: 'Beschikbaar',
       colPoints: 'Punten',
@@ -1082,7 +1082,7 @@ export const nl: SiteContent = {
       months: '= {n} maanden generatie op Elite-niveau, verdiend',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Eén token. Vijf taken. Maximaal twintig miljoen.',
+        title: 'Eén token. Twee rollen. Maximaal twintig miljoen.',
         body: 'NXW is hoe de DAO echt draait — geen sticker op een roadmapslide. Stem, financier, verdien, geef uit, laat je verrassen. De regels zijn onveranderlijk. Het token is overdraagbaar. Het wordt verhandeld.',
         traits: [
           'Onveranderlijk',
@@ -1091,19 +1091,19 @@ export const nl: SiteContent = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Devnet-mint',
             value: '14 aug. 2026',
-            note: 'NXW gaat live op Solana. Zet de dag in je agenda.',
+            note: 'Gemint op Solana devnet om te testen. De mainnetdatum wordt nog aangekondigd.',
           },
           {
             label: 'Utility-pool',
             value: '10 mln NXW',
-            note: 'Gemint en verbrand zodra het wordt ingewisseld voor goederen en diensten.',
+            note: 'Gemint wanneer het wordt verdiend, verbrand wanneer het aan goederen en diensten wordt besteed.',
           },
           {
             label: 'Open mint',
             value: '10 mln · 1 USDC',
-            note: 'Op de dry-mintdag kan iedereen minten in de DAO — één USDC per stuk.',
+            note: 'Bij de mainnetlancering kan iedereen minten in de DAO — één USDC per stuk.',
           },
           {
             label: 'Harde bovengrens',
@@ -1138,7 +1138,7 @@ export const nl: SiteContent = {
     },
     dao: {
       title: 'Wat de DAO ermee doet',
-      body: 'NXW is geen zijmissie — zo wordt de roadmap bepaald. Je verdient het door te bouwen en geeft het uit door te stemmen.',
+      body: 'NXW is het utility- en governance-token van Nexow op Solana: het koopt credits, goederen en diensten, bepaalt de roadmap en beweegt de treasury. Verdien het door te bouwen. Gebruik het alsof je het meent.',
       cards: [
         {
           icon: 'vote',

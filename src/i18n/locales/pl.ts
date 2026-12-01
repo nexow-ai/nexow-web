@@ -803,7 +803,7 @@ export const pl = {
       },
       {
         q: 'Kiedy pojawią się nagrody w kredytach i tokenach?',
-        a: 'Nagrody w kredytach za odznaki działają już dziś — każdy poziom i medal zasila Twoje saldo przedpłaconymi kredytami, gdy aplikacja zweryfikuje odblokowanie. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO. Dry mint NXW na Solanie nastąpi 14 sierpnia 2026 — 10M użytkowych (mint/burn za towary i usługi) plus 10M w otwartym mincie po 1 USDC za sztukę.',
+        a: 'Nagrody w kredytach za odznaki działają już dziś — każdy poziom i medal zasila Twoje saldo przedpłaconymi kredytami, gdy aplikacja zweryfikuje odblokowanie. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO. NXW działa już na devnecie Solany (wybity 14 sierpnia 2026); data uruchomienia mainnetu zostanie ogłoszona. Podaż: 10M użytkowych (emitowanych przy zdobyciu, spalanych przy wydaniu na towary i usługi) plus 10M w otwartym mincie po 1 USDC za sztukę.',
       },
     ],
     matrix: {
@@ -1311,15 +1311,15 @@ export const pl = {
   rewards: {
     eyebrow: 'Reputacja i nagrody',
     title: 'Budowanie w Nexow się opłaca',
-    subtitle: 'Każdy wpis, widget, bot i publikacja zasila jeden wynik. Wynik odblokowuje odznaki, każdy poziom odznaki wypłaca darmowe kredyty na Twoje saldo, a gdy wystartuje DAO, ta sama drabina wypłaci tokeny zarządcze NXW.',
+    subtitle: 'Każdy wpis, widget, bot i publikacja zasila jeden wynik. Wynik odblokowuje odznaki, każdy poziom odznaki wypłaca darmowe kredyty na Twoje saldo, a gdy wystartuje DAO, ta sama drabina wypłaci NXW — token użytkowy i zarządczy Nexow.',
     live: 'Działa w aplikacji',
     planned: 'W planach',
-    plannedNote: 'Punkty, odznaki, poziomy i nagrody w darmowych kredytach działają w aplikacji już dziś. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO — dry mint NXW 14 sierpnia 2026.',
+    plannedNote: 'Punkty, odznaki, poziomy i nagrody w darmowych kredytach działają w aplikacji już dziś. Wypłaty NXW i bonusy za awans pojawią się wraz z Nexow DAO — NXW działa już na devnecie Solany; data uruchomienia mainnetu zostanie ogłoszona.',
     teaser: {
       badges: 'Medale za to, co budujesz i wdrażasz',
       levels: 'Rangi odblokowywane punktami reputacji',
       credits: 'Darmowe kredyty AI za odblokowanie odznaki',
-      tokens: 'NXW — zarządzanie, skarbiec, kredyty i więcej',
+      tokens: 'NXW — token użytkowy i zarządczy',
     },
     points: {
       title: 'Punkty to po prostu policzona Twoja praca',
@@ -1483,9 +1483,9 @@ export const pl = {
     },
     ledger: {
       title: 'Drabina nagród',
-      body: 'Każde odblokowanie odznaki już dziś wypłaca kredyty AI do wykorzystania. NXW — token użytkowy Solana do zarządzania, skarbca, kredytów i losowych nagród — pojawi się wraz z DAO. Ten sam harmonogram kredytów dla wszystkich, w każdym planie.',
+      body: 'Każde odblokowanie odznaki już dziś wypłaca kredyty AI do wykorzystania. NXW — token użytkowy i zarządczy Nexow na Solanie, na kredyty, towary i usługi, głosowania i skarbiec — pojawi się wraz z DAO. Ten sam harmonogram kredytów dla wszystkich, w każdym planie.',
       tokenName: 'NXW',
-      tokenNote: 'NXW z drabiny pochodzi z puli użytkowej 10M — jest emitowany i spalany, gdy zostaje wydany na towary i usługi.',
+      tokenNote: 'NXW z drabiny pochodzi z puli użytkowej 10M — jest emitowany, gdy zostaje zdobyty, i spalany, gdy zostaje wydany na towary i usługi.',
       colUnlock: 'Odblokowanie',
       colCount: 'Dostępne',
       colPoints: 'Punkty',
@@ -1511,7 +1511,7 @@ export const pl = {
       months: '= {n} mies. generowania na poziomie Elite, zarobione',
       tokenomics: {
         eyebrow: 'NXW · Solana',
-        title: 'Jeden token. Pięć zadań. Maksymalnie dwadzieścia milionów.',
+        title: 'Jeden token. Dwie role. Maksymalnie dwadzieścia milionów.',
         body: 'NXW to realny mechanizm działania DAO — a nie naklejka na slajdzie z roadmapą. Głosuj, finansuj, zarabiaj, wydawaj, daj się zaskoczyć. Zasady są niezmienne. Token jest zbywalny. I jest przedmiotem obrotu.',
         traits: [
           'Niezmienny',
@@ -1520,19 +1520,19 @@ export const pl = {
         ],
         facts: [
           {
-            label: 'Dry mint',
+            label: 'Mint na devnecie',
             value: '14 sierpnia 2026',
-            note: 'NXW startuje na Solanie. Zaznacz ten dzień.',
+            note: 'Wybity na devnecie Solany do testów. Data uruchomienia mainnetu zostanie ogłoszona.',
           },
           {
             label: 'Pula użytkowa',
             value: '10M NXW',
-            note: 'Emitowane i spalane przy wymianie na towary i usługi.',
+            note: 'Emitowane przy zdobyciu, spalane przy wydaniu na towary i usługi.',
           },
           {
             label: 'Otwarty mint',
             value: '10M · 1 USDC',
-            note: 'W dniu dry mintu każdy może wybić token w DAO — po jednym USDC za sztukę.',
+            note: 'Przy starcie mainnetu każdy może wybić token w DAO — po jednym USDC za sztukę.',
           },
           {
             label: 'Twardy limit',
@@ -1567,7 +1567,7 @@ export const pl = {
     },
     dao: {
       title: 'To nie poboczna misja',
-      body: 'NXW to token użytkowy Solana, który decyduje o roadmapie, zarządza skarbcem, kupuje kredyty i rozdaje losowe nagrody. Zdobywaj go, budując. Używaj go na serio.',
+      body: 'NXW to token użytkowy i zarządczy Nexow na Solanie: kupuje kredyty, towary i usługi, decyduje o roadmapie i zarządza skarbcem. Zdobywaj go, budując. Używaj go na serio.',
       cards: [
         {
           icon: 'vote',
