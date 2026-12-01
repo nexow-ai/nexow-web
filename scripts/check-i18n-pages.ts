@@ -8,7 +8,7 @@ import { content } from '../src/i18n/content';
 import { languages, type Lang } from '../src/i18n/config';
 
 // Strings that may stay identical to English: brand names anywhere, loanwords only in Latin-script locales.
-const BRAND = new Set(['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP', 'DAO', 'FAQ', 'NXW', 'Kwami', 'Copilot', 'Nexow', 'x.nexow.ai', '⌘K', 'you@email.com']);
+const BRAND = new Set(['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP', 'DAO', 'FAQ', 'NXW', 'Copilot', 'Nexow', 'x.nexow.ai', '⌘K', 'you@email.com']);
 const LOANWORD = new Set([
   'Web', 'Desktop', 'Widgets', 'Bots', 'Marketplace', 'Community', 'Community — Nexow', '{n} votes', 'Board', 'dashboard',
   'Dashboards', 'Agents', 'Roadmap', 'Governance', 'Feed', 'Chat', 'Chats', 'Live', 'Sandbox', 'Canvas', 'Hub', 'Blog', 'Cookies', 'Newsletter',

@@ -4,7 +4,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Beginnen',
-      badge: 'Nieuw: Kwami met je stem, cloudtelefoons en widgets met een backend',
+      badge: 'Nieuw: Nexow met je stem, cloudtelefoons en widgets met een backend',
       title: 'Beschrijf het.\nNexow bouwt het.',
       subtitle:
         'Live widgets, complete dashboards en AI-agents uit één zin, op een canvas dat met je meegaat van de browser naar je desktop en je telefoon.',
@@ -109,7 +109,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'Agents',
       title: 'Een crew die doorwerkt terwijl jij pauzeert',
       subtitle:
-        'Copilot, Kwami en app-widgets doen het werk: ze zoeken, bouwen, houden in de gaten en handelen, en vragen het eerst als het ertoe doet.',
+        'Copilot, Nexow en app-widgets doen het werk: ze zoeken, bouwen, houden in de gaten en handelen, en vragen het eerst als het ertoe doet.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Copilot draait meerdere agents tegelijk terwijl er een widget op het canvas wordt gebouwd',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, met je stem',
-          body: 'Zeg “Hey Kwami” om de app handsfree te bedienen, vraag wat er in je markten bewoog, of verstuur een bericht zodra je bevestigt.',
-          alt: 'Kwami, de spraakassistent, antwoordt met een live 3D-avatar',
+          title: 'Nexow, met je stem',
+          body: 'Zeg “Hey Nexow” om de app handsfree te bedienen, vraag wat er in je markten bewoog, of verstuur een bericht zodra je bevestigt.',
+          alt: 'Nexow, de spraakassistent, antwoordt met een live 3D-avatar',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS en Android',
-          body: 'Een native app met je widgets op het begin- en vergrendelscherm, de Widget Store, Kwami en berichten.',
+          body: 'Een native app met je widgets op het begin- en vergrendelscherm, de Widget Store, Nexow en berichten.',
           points: ['Widgets op begin- en vergrendelscherm', 'Deel vanuit elke app direct naar een board'],
           cta: 'Bekijk de mobiele app',
           alt: 'De mobiele app van Nexow',
@@ -176,7 +176,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'Widgets op een telefoonscherm, gerangschikt als apps',
         'De Widget Store met beoordelingen en installaties',
-        'Kwami die spreekt, met een live 3D-avatar',
+        'Nexow die spreekt, met een live 3D-avatar',
         'Berichten met groepen en chats',
         'Copilot die het eerst vraagt voordat hij een bericht verstuurt',
       ],
@@ -196,7 +196,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'Functies — Nexow',
       description:
-        'Alle functies van Nexow in één 3D-tour: door AI gebouwde widgets, het live canvas, Copilot en Kwami, bots en agents, verbindingen, community, marketplace en apps voor elk scherm.',
+        'Alle functies van Nexow in één 3D-tour: door AI gebouwde widgets, het live canvas, Copilot en Nexow, bots en agents, verbindingen, community, marketplace en apps voor elk scherm.',
     },
     hero: {
       badge: 'Functies',
@@ -363,7 +363,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'Agents',
-        body: 'Copilot, Kwami, bots en agents die doorwerken nadat je het tabblad sluit.',
+        body: 'Copilot, Nexow, bots en agents die doorwerken nadat je het tabblad sluit.',
         items: [
           {
             id: 'copilot',
@@ -378,15 +378,15 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, met je stem',
-            body: 'Zeg “Hey Kwami” om de app handsfree te bedienen, vraag wat er in je markten bewoog, of verstuur een bericht zodra je bevestigt.',
+            title: 'Nexow, met je stem',
+            body: 'Zeg “Hey Nexow” om de app handsfree te bedienen, vraag wat er in je markten bewoog, of verstuur een bericht zodra je bevestigt.',
             steps: [
-              { title: 'Zeg “Hey Kwami”', body: 'Kwami luistert en antwoordt hardop.', at: [50, 50] },
-              { title: 'Vraag naar je data', body: 'Kwami leest je widgets en verbindingen.', at: [50, 25] },
+              { title: 'Zeg “Hey Nexow”', body: 'Nexow luistert en antwoordt hardop.', at: [50, 50] },
+              { title: 'Vraag naar je data', body: 'Nexow leest je widgets en verbindingen.', at: [50, 25] },
               { title: 'Handsfree bediening', body: 'Open screens en verstuur berichten nadat je bevestigt.', at: [50, 91] },
             ],
           },

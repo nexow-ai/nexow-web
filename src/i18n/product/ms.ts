@@ -4,7 +4,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Mula',
-      badge: 'Baharu: suara Kwami, telefon awan dan widget dengan backend sendiri',
+      badge: 'Baharu: suara Nexow, telefon awan dan widget dengan backend sendiri',
       title: 'Terangkan.\nNexow membinanya.',
       subtitle:
         'Widget langsung, papan pemuka penuh dan ejen AI daripada satu ayat, pada kanvas yang mengikut anda dari pelayar ke desktop dan telefon anda.',
@@ -109,7 +109,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'Ejen',
       title: 'Krew yang bekerja semasa anda berehat',
       subtitle:
-        'Copilot, Kwami dan widget apl membuat kerja: mencari, membina, memerhati dan bertindak, serta bertanya dahulu sebelum apa-apa yang penting.',
+        'Copilot, Nexow dan widget apl membuat kerja: mencari, membina, memerhati dan bertindak, serta bertanya dahulu sebelum apa-apa yang penting.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Copilot menjalankan beberapa ejen serentak sementara widget dibina pada kanvas',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, dengan suara',
-          body: 'Sebut “Hey Kwami” untuk mengendalikan apl tanpa tangan, tanya apa yang bergerak dalam pasaran anda, atau hantar mesej selepas anda mengesahkannya.',
-          alt: 'Kwami, teman suara, menjawab dengan avatar 3D langsung',
+          title: 'Nexow, dengan suara',
+          body: 'Sebut “Hey Nexow” untuk mengendalikan apl tanpa tangan, tanya apa yang bergerak dalam pasaran anda, atau hantar mesej selepas anda mengesahkannya.',
+          alt: 'Nexow, teman suara, menjawab dengan avatar 3D langsung',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS dan Android',
-          body: 'Apl natif dengan widget anda pada skrin utama dan skrin kunci, Kedai Widget, Kwami dan mesej.',
+          body: 'Apl natif dengan widget anda pada skrin utama dan skrin kunci, Kedai Widget, Nexow dan mesej.',
           points: ['Widget skrin utama dan skrin kunci', 'Kongsi dari mana-mana apl terus ke papan'],
           cta: 'Lihat apl mudah alih',
           alt: 'Apl mudah alih Nexow',
@@ -176,7 +176,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'Widget tersusun pada skrin telefon, seperti apl',
         'Kedai Widget dengan penilaian dan jumlah pemasangan',
-        'Kwami bercakap, dengan avatar 3D langsung',
+        'Nexow bercakap, dengan avatar 3D langsung',
         'Mesej dengan kumpulan dan sembang',
         'Copilot bertanya dahulu sebelum menghantar mesej',
       ],
@@ -196,7 +196,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'Ciri-ciri — Nexow',
       description:
-        'Setiap ciri Nexow dalam satu lawatan 3D: widget binaan AI, kanvas langsung, Copilot dan Kwami, bot dan ejen, sambungan, komuniti, pasaran dan apl untuk setiap skrin.',
+        'Setiap ciri Nexow dalam satu lawatan 3D: widget binaan AI, kanvas langsung, Copilot dan Nexow, bot dan ejen, sambungan, komuniti, pasaran dan apl untuk setiap skrin.',
     },
     hero: {
       badge: 'Ciri-ciri',
@@ -363,7 +363,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'Ejen',
-        body: 'Copilot, Kwami, bot dan ejen yang terus bekerja selepas anda menutup tab.',
+        body: 'Copilot, Nexow, bot dan ejen yang terus bekerja selepas anda menutup tab.',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, dengan suara',
-            body: 'Sebut “Hey Kwami” untuk mengendalikan apl tanpa tangan, tanya apa yang bergerak dalam pasaran anda, atau hantar mesej selepas anda mengesahkannya.',
+            title: 'Nexow, dengan suara',
+            body: 'Sebut “Hey Nexow” untuk mengendalikan apl tanpa tangan, tanya apa yang bergerak dalam pasaran anda, atau hantar mesej selepas anda mengesahkannya.',
             steps: [
-              { title: 'Sebut “Hey Kwami”', body: 'Kwami mendengar dan menjawab dengan suara.', at: [50, 50] },
+              { title: 'Sebut “Hey Nexow”', body: 'Nexow mendengar dan menjawab dengan suara.', at: [50, 50] },
               { title: 'Tanya tentang data anda', body: 'Ia membaca widget dan sambungan anda.', at: [50, 25] },
               { title: 'Kawalan tanpa tangan', body: 'Buka skrin dan hantar mesej selepas anda mengesahkan.', at: [50, 91] },
             ],

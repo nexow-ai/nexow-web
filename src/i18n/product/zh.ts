@@ -4,7 +4,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: '开始',
-      badge: '新功能：Kwami 语音、云手机和带后端的组件',
+      badge: '新功能：Nexow 语音、云手机和带后端的组件',
       title: '描述它。\nNexow 来构建。',
       subtitle:
         '一句话，生成实时组件、完整仪表盘和 AI 智能体。画布随你从浏览器到桌面，再到手机。',
@@ -109,7 +109,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: '智能体',
       title: '你休息时，它们照常干活',
       subtitle:
-        'Copilot、Kwami 和应用组件替你干活：搜索、构建、监视、执行，遇到要紧的事先问你。',
+        'Copilot、Nexow 和应用组件替你干活：搜索、构建、监视、执行，遇到要紧的事先问你。',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Copilot 同时运行多个智能体，画布上一个组件正在构建',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami 语音',
-          body: '说一声“Hey Kwami”，就能免手操作应用、询问你的市场有什么异动，或在你确认后发送消息。',
-          alt: '语音伙伴 Kwami 以实时 3D 形象作答',
+          title: 'Nexow 语音',
+          body: '说一声“Hey Nexow”，就能免手操作应用、询问你的市场有什么异动，或在你确认后发送消息。',
+          alt: '语音伙伴 Nexow 以实时 3D 形象作答',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS 和 Android',
-          body: '原生应用：主屏幕和锁屏上的组件、组件商店、Kwami 和消息。',
+          body: '原生应用：主屏幕和锁屏上的组件、组件商店、Nexow 和消息。',
           points: ['主屏幕与锁屏组件', '从任意应用直接分享到看板'],
           cta: '了解移动版',
           alt: 'Nexow 移动版',
@@ -176,7 +176,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         '手机屏幕上像应用一样排列的组件',
         '带评分和安装量的组件商店',
-        'Kwami 正在说话，配有实时 3D 形象',
+        'Nexow 正在说话，配有实时 3D 形象',
         '支持群组和聊天的消息',
         'Copilot 在发送消息前先征求同意',
       ],
@@ -196,7 +196,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: '功能 — Nexow',
       description:
-        '一场 3D 导览看遍 Nexow 的全部功能：AI 构建的组件、实时画布、Copilot 与 Kwami、机器人与智能体、连接、社区、市场，以及适配每块屏幕的应用。',
+        '一场 3D 导览看遍 Nexow 的全部功能：AI 构建的组件、实时画布、Copilot 与 Nexow、机器人与智能体、连接、社区、市场，以及适配每块屏幕的应用。',
     },
     hero: {
       badge: '功能',
@@ -363,7 +363,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: '智能体',
-        body: 'Copilot、Kwami、机器人和智能体，关掉标签页后仍在工作。',
+        body: 'Copilot、Nexow、机器人和智能体，关掉标签页后仍在工作。',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami 语音',
-            body: '说一声“Hey Kwami”，就能免手操作应用、询问你的市场有什么异动，或在你确认后发送消息。',
+            title: 'Nexow 语音',
+            body: '说一声“Hey Nexow”，就能免手操作应用、询问你的市场有什么异动，或在你确认后发送消息。',
             steps: [
-              { title: '说“Hey Kwami”', body: 'Kwami 会倾听，并大声回答。', at: [50, 50] },
+              { title: '说“Hey Nexow”', body: 'Nexow 会倾听，并大声回答。', at: [50, 50] },
               { title: '询问你的数据', body: '它能读取你的组件和连接。', at: [50, 25] },
               { title: '免手操作', body: '在你确认后打开屏幕、发送消息。', at: [50, 91] },
             ],

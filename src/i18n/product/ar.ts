@@ -4,7 +4,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'ابدأ',
-      badge: 'جديد: Kwami بالصوت، وهواتف سحابية، وودجات بواجهة خلفية',
+      badge: 'جديد: Nexow بالصوت، وهواتف سحابية، وودجات بواجهة خلفية',
       title: 'صِفه.\nوNexow يبنيه.',
       subtitle:
         'ودجات حية ولوحات معلومات كاملة ووكلاء ذكاء اصطناعي من جملة واحدة، على لوحة ترافقك من المتصفح إلى حاسوبك وهاتفك.',
@@ -109,7 +109,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'الوكلاء',
       title: 'طاقم يعمل حين لا تعمل أنت',
       subtitle:
-        'Copilot وKwami وودجات التطبيق يتولّون العمل: يبحثون ويبنون ويراقبون وينفّذون، ويستأذنونك قبل أي خطوة مهمة.',
+        'Copilot وNexow وودجات التطبيق يتولّون العمل: يبحثون ويبنون ويراقبون وينفّذون، ويستأذنونك قبل أي خطوة مهمة.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Copilot يشغّل عدة وكلاء معًا بينما يُبنى ودجت على اللوحة',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami، بالصوت',
-          body: 'قل «Hey Kwami» لتدير التطبيق دون استخدام يديك، أو اسأل عمّا تحرّك في أسواقك، أو أرسل رسالة بعد تأكيدك.',
-          alt: 'Kwami، الرفيق الصوتي، يجيب بشخصية رمزية ثلاثية الأبعاد حية',
+          title: 'Nexow، بالصوت',
+          body: 'قل «Hey Nexow» لتدير التطبيق دون استخدام يديك، أو اسأل عمّا تحرّك في أسواقك، أو أرسل رسالة بعد تأكيدك.',
+          alt: 'Nexow، الرفيق الصوتي، يجيب بشخصية رمزية ثلاثية الأبعاد حية',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS وAndroid',
-          body: 'تطبيق أصلي يضع ودجاتك على الشاشة الرئيسية وشاشة القفل، مع متجر الودجات وKwami والرسائل.',
+          body: 'تطبيق أصلي يضع ودجاتك على الشاشة الرئيسية وشاشة القفل، مع متجر الودجات وNexow والرسائل.',
           points: ['ودجات على الشاشة الرئيسية وشاشة القفل', 'شارك من أي تطبيق مباشرة إلى لوحة'],
           cta: 'اكتشف تطبيق الجوال',
           alt: 'تطبيق Nexow للجوال',
@@ -176,7 +176,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'ودجات مرتبة على شاشة الهاتف، مثل التطبيقات',
         'متجر الودجات مع التقييمات وعدد التثبيتات',
-        'Kwami يتحدث بشخصية رمزية ثلاثية الأبعاد حية',
+        'Nexow يتحدث بشخصية رمزية ثلاثية الأبعاد حية',
         'الرسائل مع المجموعات والمحادثات',
         'Copilot يستأذن قبل إرسال رسالة',
       ],
@@ -196,7 +196,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'الميزات — Nexow',
       description:
-        'كل ميزات Nexow في جولة ثلاثية الأبعاد واحدة: ودجات يبنيها الذكاء الاصطناعي، واللوحة الحية، وCopilot وKwami، والبوتات والوكلاء، والاتصالات، والمجتمع، والسوق، وتطبيقات لكل شاشة.',
+        'كل ميزات Nexow في جولة ثلاثية الأبعاد واحدة: ودجات يبنيها الذكاء الاصطناعي، واللوحة الحية، وCopilot وNexow، والبوتات والوكلاء، والاتصالات، والمجتمع، والسوق، وتطبيقات لكل شاشة.',
     },
     hero: {
       badge: 'الميزات',
@@ -363,7 +363,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'الوكلاء',
-        body: 'Copilot وKwami وبوتات ووكلاء يواصلون العمل بعد إغلاق التبويب.',
+        body: 'Copilot وNexow وبوتات ووكلاء يواصلون العمل بعد إغلاق التبويب.',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami، بالصوت',
-            body: 'قل «Hey Kwami» لتدير التطبيق دون استخدام يديك، أو اسأل عمّا تحرّك في أسواقك، أو أرسل رسالة بعد تأكيدك.',
+            title: 'Nexow، بالصوت',
+            body: 'قل «Hey Nexow» لتدير التطبيق دون استخدام يديك، أو اسأل عمّا تحرّك في أسواقك، أو أرسل رسالة بعد تأكيدك.',
             steps: [
-              { title: 'قل «Hey Kwami»', body: 'يستمع Kwami ويجيب بصوت مسموع.', at: [50, 50] },
+              { title: 'قل «Hey Nexow»', body: 'يستمع Nexow ويجيب بصوت مسموع.', at: [50, 50] },
               { title: 'اسأل عن بياناتك', body: 'يقرأ ودجاتك واتصالاتك.', at: [50, 25] },
               { title: 'تحكّم دون يديك', body: 'يفتح الشاشات ويرسل الرسائل بعد تأكيدك.', at: [50, 91] },
             ],

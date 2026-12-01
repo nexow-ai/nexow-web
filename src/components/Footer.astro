@@ -166,6 +166,17 @@ const localize = (href: string) =>
       <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p class="text-xs text-ink-500 dark:text-ink-400">
           © {year} {SITE.legalName}. {t.footer.rights}
+          <span class:list={['mx-2', followTheme ? 'text-ink-300 dark:text-ink-700' : 'text-ink-700']} aria-hidden="true">
+            ·
+          </span>
+          <a
+            href="https://nexow.studio"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={['transition-colors', followTheme ? 'hover:text-ink-950 dark:hover:text-white' : 'hover:text-white']}
+          >
+            Built by nexow.studio
+          </a>
         </p>
         <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
           <time

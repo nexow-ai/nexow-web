@@ -4,7 +4,7 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Einstieg',
-      badge: 'Neu: Kwami per Stimme, Cloud-Smartphones und Widgets mit Backend',
+      badge: 'Neu: Nexow per Stimme, Cloud-Smartphones und Widgets mit Backend',
       title: 'Beschreib es.\nNexow baut es.',
       subtitle:
         'Live-Widgets, ganze Dashboards und KI-Agenten aus einem einzigen Satz – auf einem Canvas, der dich vom Browser auf den Desktop und aufs Smartphone begleitet.',
@@ -109,7 +109,7 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'Agenten',
       title: 'Eine Crew, die arbeitet, während du Pause machst',
       subtitle:
-        'Copilot, Kwami und App-Widgets erledigen die Arbeit: Sie suchen, bauen, beobachten und handeln – und fragen nach, bevor es ernst wird.',
+        'Copilot, Nexow und App-Widgets erledigen die Arbeit: Sie suchen, bauen, beobachten und handeln – und fragen nach, bevor es ernst wird.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'Copilot führt mehrere Agenten gleichzeitig aus, während auf dem Canvas ein Widget entsteht',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, per Stimme',
-          body: 'Sag „Hey Kwami“, um die App freihändig zu steuern, frag, was sich an deinen Märkten bewegt hat, oder verschick eine Nachricht, sobald du bestätigst.',
-          alt: 'Kwami, der Sprachbegleiter, antwortet mit einem Live-3D-Avatar',
+          title: 'Nexow, per Stimme',
+          body: 'Sag „Hey Nexow“, um die App freihändig zu steuern, frag, was sich an deinen Märkten bewegt hat, oder verschick eine Nachricht, sobald du bestätigst.',
+          alt: 'Nexow, der Sprachbegleiter, antwortet mit einem Live-3D-Avatar',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS und Android',
-          body: 'Eine native App mit deinen Widgets auf Home- und Sperrbildschirm, dem Widget Store, Kwami und Nachrichten.',
+          body: 'Eine native App mit deinen Widgets auf Home- und Sperrbildschirm, dem Widget Store, Nexow und Nachrichten.',
           points: ['Widgets auf Home- und Sperrbildschirm', 'Aus jeder App direkt auf ein Board teilen'],
           cta: 'Mobile App ansehen',
           alt: 'Die Nexow-App für Smartphones',
@@ -176,7 +176,7 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'Widgets auf einem Smartphone-Bildschirm, angeordnet wie Apps',
         'Der Widget Store mit Bewertungen und Installationen',
-        'Kwami spricht, mit Live-3D-Avatar',
+        'Nexow spricht, mit Live-3D-Avatar',
         'Nachrichten mit Gruppen und Chats',
         'Copilot fragt nach, bevor es eine Nachricht sendet',
       ],
@@ -196,7 +196,7 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'Funktionen — Nexow',
       description:
-        'Alle Nexow-Funktionen in einer 3D-Tour: KI-gebaute Widgets, der Live-Canvas, Copilot und Kwami, Bots und Agenten, Verbindungen, Community, Marketplace und Apps für jeden Bildschirm.',
+        'Alle Nexow-Funktionen in einer 3D-Tour: KI-gebaute Widgets, der Live-Canvas, Copilot und Nexow, Bots und Agenten, Verbindungen, Community, Marketplace und Apps für jeden Bildschirm.',
     },
     hero: {
       badge: 'Funktionen',
@@ -363,7 +363,7 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'Agenten',
-        body: 'Copilot, Kwami, Bots und Agenten, die weiterarbeiten, wenn du den Tab schließt.',
+        body: 'Copilot, Nexow, Bots und Agenten, die weiterarbeiten, wenn du den Tab schließt.',
         items: [
           {
             id: 'copilot',
@@ -378,15 +378,15 @@ export const de: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, per Stimme',
-            body: 'Sag „Hey Kwami“, um die App freihändig zu steuern, frag, was sich an deinen Märkten bewegt hat, oder verschick eine Nachricht, sobald du bestätigst.',
+            title: 'Nexow, per Stimme',
+            body: 'Sag „Hey Nexow“, um die App freihändig zu steuern, frag, was sich an deinen Märkten bewegt hat, oder verschick eine Nachricht, sobald du bestätigst.',
             steps: [
-              { title: 'Sag „Hey Kwami“', body: 'Kwami hört zu und antwortet laut.', at: [50, 50] },
-              { title: 'Frag nach deinen Daten', body: 'Kwami liest deine Widgets und Verbindungen.', at: [50, 25] },
+              { title: 'Sag „Hey Nexow“', body: 'Nexow hört zu und antwortet laut.', at: [50, 50] },
+              { title: 'Frag nach deinen Daten', body: 'Nexow liest deine Widgets und Verbindungen.', at: [50, 25] },
               { title: 'Freihändig steuern', body: 'Screens öffnen und Nachrichten senden, nachdem du bestätigt hast.', at: [50, 91] },
             ],
           },

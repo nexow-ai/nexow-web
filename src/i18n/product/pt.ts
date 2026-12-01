@@ -4,7 +4,7 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Começar',
-      badge: 'Novo: o Kwami por voz, telemóveis na cloud e widgets com backend',
+      badge: 'Novo: o Nexow por voz, telemóveis na cloud e widgets com backend',
       title: 'Descreva.\nO Nexow constrói.',
       subtitle:
         'Widgets em direto, dashboards completos e agentes de IA a partir de uma frase, num canvas que o acompanha do browser ao computador e ao telemóvel.',
@@ -109,7 +109,7 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
       eyebrow: 'Agentes',
       title: 'Uma equipa que trabalha enquanto descansa',
       subtitle:
-        'O Copilot, o Kwami e os widgets de app fazem o trabalho: pesquisam, constroem, vigiam e agem, e perguntam antes de tudo o que importa.',
+        'O Copilot, o Nexow e os widgets de app fazem o trabalho: pesquisam, constroem, vigiam e agem, e perguntam antes de tudo o que importa.',
       tiles: [
         {
           id: 'copilot',
@@ -119,11 +119,11 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
           alt: 'O Copilot a executar vários agentes em simultâneo enquanto um widget é construído no canvas',
         },
         {
-          id: 'kwami',
+          id: 'voice',
           icon: 'activity',
-          title: 'Kwami, por voz',
-          body: 'Diga «Hey Kwami» para usar a app sem mãos, perguntar o que mexeu nos seus mercados ou enviar uma mensagem depois de confirmar.',
-          alt: 'O Kwami, o companheiro de voz, a responder com um avatar 3D em direto',
+          title: 'Nexow, por voz',
+          body: 'Diga «Hey Nexow» para usar a app sem mãos, perguntar o que mexeu nos seus mercados ou enviar uma mensagem depois de confirmar.',
+          alt: 'O Nexow, o companheiro de voz, a responder com um avatar 3D em direto',
         },
         {
           id: 'appwidget',
@@ -166,7 +166,7 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
         {
           id: 'mobile',
           title: 'iOS e Android',
-          body: 'Uma app nativa com os seus widgets no ecrã principal e no ecrã de bloqueio, a loja de widgets, o Kwami e as mensagens.',
+          body: 'Uma app nativa com os seus widgets no ecrã principal e no ecrã de bloqueio, a loja de widgets, o Nexow e as mensagens.',
           points: ['Widgets no ecrã principal e no ecrã de bloqueio', 'Partilhe de qualquer app diretamente para um board'],
           cta: 'Ver a app móvel',
           alt: 'A app móvel do Nexow',
@@ -176,7 +176,7 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
       phoneScreens: [
         'Widgets organizados no ecrã do telemóvel, como apps',
         'A loja de widgets com avaliações e instalações',
-        'O Kwami a falar, com um avatar 3D em direto',
+        'O Nexow a falar, com um avatar 3D em direto',
         'Mensagens com grupos e conversas',
         'O Copilot a pedir autorização antes de enviar uma mensagem',
       ],
@@ -196,7 +196,7 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
     meta: {
       title: 'Funcionalidades — Nexow',
       description:
-        'Todas as funcionalidades do Nexow num tour 3D: widgets criados por IA, o canvas em direto, Copilot e Kwami, bots e agentes, ligações, comunidade, marketplace e apps para todos os ecrãs.',
+        'Todas as funcionalidades do Nexow num tour 3D: widgets criados por IA, o canvas em direto, Copilot e Nexow, bots e agentes, ligações, comunidade, marketplace e apps para todos os ecrãs.',
     },
     hero: {
       badge: 'Funcionalidades',
@@ -363,7 +363,7 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
       {
         id: 'agents',
         title: 'Agentes',
-        body: 'Copilot, Kwami, bots e agentes que continuam a trabalhar depois de fechar o separador.',
+        body: 'Copilot, Nexow, bots e agentes que continuam a trabalhar depois de fechar o separador.',
         items: [
           {
             id: 'copilot',
@@ -378,14 +378,14 @@ export const pt: { landing: LandingCopy; features: FeaturesCopy } = {
             ],
           },
           {
-            id: 'kwami',
+            id: 'voice',
             icon: 'activity',
-            still: 'mobile/kwami',
+            still: 'mobile/voice',
             isNew: true,
-            title: 'Kwami, por voz',
-            body: 'Diga «Hey Kwami» para usar a app sem mãos, perguntar o que mexeu nos seus mercados ou enviar uma mensagem depois de confirmar.',
+            title: 'Nexow, por voz',
+            body: 'Diga «Hey Nexow» para usar a app sem mãos, perguntar o que mexeu nos seus mercados ou enviar uma mensagem depois de confirmar.',
             steps: [
-              { title: 'Diga «Hey Kwami»', body: 'O Kwami ouve e responde em voz alta.', at: [50, 50] },
+              { title: 'Diga «Hey Nexow»', body: 'O Nexow ouve e responde em voz alta.', at: [50, 50] },
               { title: 'Pergunte pelos seus dados', body: 'Lê os seus widgets e as suas ligações.', at: [50, 25] },
               { title: 'Controlo sem mãos', body: 'Abre ecrãs e envia mensagens depois de confirmar.', at: [50, 91] },
             ],

@@ -14,7 +14,7 @@ import { localizePath } from '../../i18n/utils';
 import { CONNECTOR_LIVE_COUNT } from '../../data/connectors';
 import livePlanet from '../../assets/dashboards/live-planet.jpeg';
 import perpDesk from '../../assets/dashboards/perp-desk.jpeg';
-import kwamiStill from '../../assets/stills/web-copilot.jpeg';
+import voiceStill from '../../assets/stills/web-copilot.jpeg';
 import Layout from '../../layouts/Layout.astro';
 import AppVideo from '../AppVideo.astro';
 import Button from '../Button.astro';
@@ -46,7 +46,7 @@ const wall = [covers.slice(0, half), covers.slice(half)];
 // Until then it renders its copy alone, never an empty "Recording coming soon" card.
 const recorded = (slug: string) =>
   existsSync(`public/video/${slug}.mp4`) && existsSync(`public/video/${slug}.webm`);
-const TILE_STILL: Partial<Record<string, ImageMetadata>> = { kwami: kwamiStill };
+const TILE_STILL: Partial<Record<string, ImageMetadata>> = { voice: voiceStill };
 const buildMedia = recorded('home-build');
 
 const SURFACE = {
