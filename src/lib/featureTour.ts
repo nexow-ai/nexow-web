@@ -386,10 +386,17 @@ export function mountTour(root: HTMLElement): () => void {
     camera.aspect = w / h;
     const narrow = camera.aspect < 0.9;
     const tan = Math.tan((camera.fov * Math.PI) / 360);
-    // The front screen takes ~56% of the width (90% on a phone) and at most ~46% of the height.
-    const dist = Math.max(W / ((narrow ? 0.9 : 0.56) * 2 * tan * camera.aspect), H / (0.46 * 2 * tan));
-    // Centre it between the title and the caption: a touch low on a desktop, high on a phone.
-    baseY = (narrow ? -0.05 : 0.04) * 2 * dist * tan;
+    // The free band between the lowest title and the highest caption, measured, since both wrap
+    // differently per device and language (cards are fixed to the viewport, the intro to the stage).
+    const edge = (sel: string, end: boolean) =>
+      [...root.querySelectorAll<HTMLElement>(sel)].map((e) => e.offsetTop + (end ? e.offsetHeight : 0));
+    const top = Math.max(0, ...edge('.tour-intro, .tour-card__head', true)) + 12;
+    const bottom = Math.min(h, ...edge('.tour-card__foot', false)) - 12;
+    // The front screen takes ~56% of the width (90% on a phone), at most ~46% of the height, and
+    // fits the band; it sits in the band's middle.
+    const px = Math.max(h * 0.2, Math.min(((narrow ? 0.9 : 0.56) * w) / ASPECT, 0.46 * h, bottom - top));
+    const dist = (H * h) / (px * 2 * tan);
+    baseY = (((top + bottom) / 2 - h / 2) / h) * 2 * dist * tan;
     camera.position.set(0, baseY + 0.25, dist);
     camera.updateProjectionMatrix();
   };
@@ -398,6 +405,7 @@ export function mountTour(root: HTMLElement): () => void {
 
   const ro = new ResizeObserver(resize);
   ro.observe(stage);
+  void document.fonts.ready.then(resize); // the titles' wrap, and so the band, settles with the font
   const io = new IntersectionObserver(([e]) => {
     cancelAnimationFrame(raf);
     raf = 0;
