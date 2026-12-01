@@ -92,9 +92,10 @@ const shared = c.home.hero;
   </div>
 
   <div class="container-page relative mt-16 sm:mt-20">
-    <div class="enter relative mx-auto max-w-6xl pr-10 sm:pr-24 lg:pr-36" style="--enter-delay:0.7s">
+    <!-- max-w-4xl keeps the 720px-wide home-stage clip near 1:1 instead of upscaled. -->
+    <div class="enter relative mx-auto max-w-4xl pr-10 sm:pr-24 lg:pr-36" style="--enter-delay:0.7s">
       <div data-motion="tilt">
-        <AppVideo slug="home-stage" alt={t.stageAlt} frame="desktop" title="x.nexow.ai" still={cryptoMarket} eager />
+        <AppVideo slug="home-stage" alt={t.stageAlt} frame="desktop" title="x.nexow.ai" still={cryptoMarket} width={1440} height={900} eager />
       </div>
       <div class="absolute -bottom-10 right-0 w-28 sm:w-44 lg:w-56" data-motion="lead">
         <PhoneReel alts={l.everywhere.phoneScreens} eager />

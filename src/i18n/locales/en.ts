@@ -175,7 +175,7 @@ export const en: SiteContent = {
       note: 'Free account · 100K AI credits to start · No card needed',
       platforms: ['Web', 'macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Chrome', 'MCP'],
       stageAlt:
-        'Nexow on the web: a live crypto heatmap, a Fear & Greed gauge, stablecoin supply and a Solana token desk',
+        'A live quant trading dashboard: a trade feed, a neural-network visual of the strategy and running quant metrics',
     },
     build: {
       eyebrow: 'Build',
