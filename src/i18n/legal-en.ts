@@ -6,8 +6,7 @@ const ADDRESS = SITE.address;
 const WEB = SITE.url;
 const APP = SITE.appUrl;
 const EMAIL = SITE.email;
-const UPDATED = 'Last updated: 29 July 2026';
-const PRIVACY_UPDATED = 'Last updated: 4 December 2026';
+const UPDATED = 'Last updated: 4 December 2026';
 
 const CONTACT_BLOCK = `${ENTITY}, ${ADDRESS}. Email: ${EMAIL}. Web: ${WEB}.`;
 
@@ -26,7 +25,7 @@ export const privacyPage: LegalPageContent = {
     description:
       'Privacy Policy for Nexow, Inc.: data we collect, how we use it, cookies, and your privacy rights under GDPR, CCPA/CPRA, and other applicable laws.',
   },
-  updated: PRIVACY_UPDATED,
+  updated: UPDATED,
   governingNote:
     'This Privacy Policy is provided in English, which is the governing language. Translated summaries, if any, are for convenience only.',
   sections: [
