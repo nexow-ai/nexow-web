@@ -7,6 +7,7 @@ const WEB = SITE.url;
 const APP = SITE.appUrl;
 const EMAIL = SITE.email;
 const UPDATED = 'Last updated: 29 July 2026';
+const PRIVACY_UPDATED = 'Last updated: 4 December 2026';
 
 const CONTACT_BLOCK = `${ENTITY}, ${ADDRESS}. Email: ${EMAIL}. Web: ${WEB}.`;
 
@@ -25,7 +26,7 @@ export const privacyPage: LegalPageContent = {
     description:
       'Privacy Policy for Nexow, Inc.: data we collect, how we use it, cookies, and your privacy rights under GDPR, CCPA/CPRA, and other applicable laws.',
   },
-  updated: UPDATED,
+  updated: PRIVACY_UPDATED,
   governingNote:
     'This Privacy Policy is provided in English, which is the governing language. Translated summaries, if any, are for convenience only.',
   sections: [
@@ -51,6 +52,8 @@ export const privacyPage: LegalPageContent = {
         'Workspace and product data: widgets, prompts, generated code or configurations, versions, logs, library items, sync state, collaboration metadata, and related content you create or upload in the Services.',
         'Connection data: tokens, API keys, or OAuth credentials you supply for third-party connectors (handled as described in “Connections and credentials”), plus technical metadata needed to maintain those connections.',
         'Usage and device data: IP address, browser type, device or OS information, approximate location derived from IP, referrer, pages viewed, feature usage, performance and diagnostic events, and similar telemetry needed to operate and secure the Services.',
+        'Mobile app data: a notification token, an app installation identifier, crash reports, and approximate location derived from your IP address, used to deliver notifications and to find and fix problems.',
+        'Voice data: when you choose to talk to our voice assistant, your microphone audio is sent to our AI provider, OpenAI, to understand your request and reply. The resulting text is processed as part of your conversation. You can use the Services without voice features.',
         'Communications: messages you send to us (support, privacy, or legal requests), and related correspondence.',
         'Payment data: if you purchase a paid plan, payment method and billing details are typically processed by our payment processor; we receive limited billing metadata (e.g., plan, status, last four digits or similar tokens) rather than full card numbers where the processor allows.',
         'Cookies and similar technologies: see our Cookie Policy for details.',
