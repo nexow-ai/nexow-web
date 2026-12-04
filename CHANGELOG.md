@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+# [1.14.0](https://github.com/nexow-ai/nexow-web/compare/v1.13.0...v1.14.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* **legal:** share one update date across the policies ([dd25dae](https://github.com/nexow-ai/nexow-web/commit/dd25dae17eb2a103fc6c6453d3962e01ca2bab1d))
+
 ## [1.13.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.13.0...v1.13.1-dev.1) (2026-12-04)
 
 
