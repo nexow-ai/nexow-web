@@ -25,7 +25,7 @@ export const privacyPage: LegalPageContent = {
     description:
       'Privacy Policy for Nexow, Inc.: data we collect, how we use it, cookies, and your privacy rights under GDPR, CCPA/CPRA, and other applicable laws.',
   },
-  updated: UPDATED,
+  updated: 'Last updated: 7 December 2026',
   governingNote:
     'This Privacy Policy is provided in English, which is the governing language. Translated summaries, if any, are for convenience only.',
   sections: [
@@ -76,6 +76,12 @@ export const privacyPage: LegalPageContent = {
       paragraphs: [
         'Where a third-party service permits it, Nexow may connect directly from your browser so credentials are used primarily to talk to that service. Some services require a proxy or server-side component; in those cases we process only what is needed to fulfill the request and operate the connector.',
         'You are responsible for ensuring you have the right to connect each service and for configuring least-privilege credentials. Revoke access in the third-party service and in Nexow when you no longer need a connection.',
+        'Google user data. When you choose “Connect with Google” for a Google connector, and only with your permission on Google’s consent screen, Nexow receives your Google account email address and access to the data of the connector you enabled: Gmail (read your messages and send replies you ask Nexow to send), Google Calendar (view, create, and edit events you ask for), and read-only access to Google Docs, Google Slides, Google Tasks, Google Contacts, your YouTube channel and YouTube Analytics, Google Analytics, and Google Search Console.',
+        'We use Google user data only to provide the features you request: showing and working with your own data in your workspace, widgets, and Copilot, and performing the actions you confirm (such as sending a Gmail reply or creating a calendar event). Google data is available only to you; it is never exposed through widgets, feeds, or APIs you publish to others.',
+        'Google data is fetched from Google when you use a connector and is not stored on our servers beyond what you choose to save in your workspace. The OAuth tokens that let Nexow reach Google are kept server-side, encrypted at rest, and never sent to your browser. When you ask an AI feature to work with Google data, only the relevant portion is sent to our AI model provider, solely to produce that result.',
+        'We do not sell Google user data, use it for advertising, use it to develop, improve, or train generalized AI or machine-learning models, or allow humans to read it, except with your explicit consent, for security purposes such as investigating abuse, to comply with law, or when the data is aggregated and anonymized for internal operations.',
+        'Nexow’s use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.',
+        'You can disconnect Google at any time in Nexow, which revokes Nexow’s access with Google and deletes the stored tokens, or remove Nexow at https://myaccount.google.com/permissions. To have any related data deleted, contact us as described in “Your rights” below.',
       ],
     },
     {
