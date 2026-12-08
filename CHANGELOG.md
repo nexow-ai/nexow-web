@@ -2,6 +2,22 @@
 
 All notable changes to this project are documented here. This file is generated from the commit history by semantic-release — do not edit it by hand.
 
+## [1.15.1-dev.1](https://github.com/nexow-ai/nexow-web/compare/v1.15.0...v1.15.1-dev.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **connectors:** show a single close button in the connector modal ([3101f37](https://github.com/nexow-ai/nexow-web/commit/3101f374ddb2ea46589a332ed0f7f5942c512a12))
+
+
+### Features
+
+* **connectors:** add modal banners for the 41 connectors that had none ([248c97b](https://github.com/nexow-ai/nexow-web/commit/248c97b77db7070cca1d0ba454076f1057faa3d1))
+* **connectors:** add services filter chips for the new venue kinds ([f62ea4b](https://github.com/nexow-ai/nexow-web/commit/f62ea4b3962b617484cd89fc3573e498dd84a865))
+* **connectors:** show a beta chip and hide the empty coming-soon filter ([ae5571c](https://github.com/nexow-ai/nexow-web/commit/ae5571cc060857a30d243edf172375de0d51ff39))
+* **connectors:** sync the catalog with the app, 201 live and 95 in beta ([3c34a80](https://github.com/nexow-ai/nexow-web/commit/3c34a809383c825bc376aad995df25e321719c5f))
+* **i18n:** announce 200+ connectors and label the new connector kinds ([08c292a](https://github.com/nexow-ai/nexow-web/commit/08c292a13cacda664f194667e8e383ffe84ca5c8))
+
 # [1.15.0](https://github.com/nexow-ai/nexow-web/compare/v1.14.0...v1.15.0) (2026-12-07)
 
 
