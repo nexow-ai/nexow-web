@@ -449,10 +449,23 @@ describe('ConnectorCard', () => {
   });
 
   it('marks a coming-soon venue', async () => {
-    const connector = CONNECTORS.find((c) => c.status === 'soon')!;
+    // The catalog may be all live; a staged venue still has to render its chip.
+    const base = CONNECTORS[0]!;
+    const connector = { ...base, status: 'soon' as const, beta: false };
     const html = await render(ConnectorCard, '/connectors', { props: { c: connector, t } });
     expect(html).toContain(connector.name);
     expect(html).toContain(t.comingSoon);
+    expect(html).not.toContain('cc-pill-beta');
+  });
+
+  it('marks a live beta venue, and only that one', async () => {
+    const beta = CONNECTORS.find((c) => c.beta)!;
+    const html = await render(ConnectorCard, '/connectors', { props: { c: beta, t } });
+    expect(html).toContain(t.beta);
+    expect(html).toContain('data-beta="yes"');
+    const proven = CONNECTORS.find((c) => !c.beta)!;
+    const plain = await render(ConnectorCard, '/connectors', { props: { c: proven, t } });
+    expect(plain).not.toContain('cc-pill-beta');
   });
 
   it('renders every connector in the catalog without leaking undefined', async () => {

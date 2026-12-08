@@ -129,10 +129,10 @@ test.describe('filters', () => {
     await openFilters(page);
     await expect(page.locator('#connector-filters-badge')).toBeHidden();
 
-    await page.locator('[data-filter-status="soon"]').click();
+    await page.locator('[data-filter-capability="trading"]').click();
     await expect(page.locator('#connector-filters-badge')).toBeVisible();
 
-    await page.locator('[data-filter-status="all"]').click();
+    await page.locator('[data-filter-capability="all"]').click();
     await expect(page.locator('#connector-filters-badge')).toBeHidden();
   });
 
@@ -206,7 +206,9 @@ test.describe('detail modal', () => {
   });
 
   test('marks a coming-soon venue as unavailable', async ({ page }) => {
-    const soon = CONNECTORS.find((c) => c.status === 'soon')!;
+    const soon = CONNECTORS.find((c) => c.status === 'soon');
+    test.skip(!soon, 'every connector in the catalog is live');
+    if (!soon) return;
     // Search by id: names can carry punctuation the haystack normalises away.
     await page.fill('#connector-search', soon.id);
     await expect(visibleCards(page)).toHaveCount(1);
