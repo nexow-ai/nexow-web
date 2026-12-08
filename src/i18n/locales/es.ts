@@ -685,7 +685,7 @@ export const es: SiteContent = {
       title: 'Incluido en todos los planes',
       items: [
         'Pantallas, espacios y widgets ilimitados',
-        '90 conectores de datos de mercado en vivo',
+        '200+ conectores en vivo',
         'Runtime de widgets en sandbox',
         'Copilot global (próximamente)',
         'Acceso a comunidad y marketplace',
@@ -1183,7 +1183,7 @@ export const es: SiteContent = {
     meta: {
       title: 'Conectores — Nexow',
       description:
-        'Explora todos los conectores de Nexow — 90 en vivo y 155 en el catálogo. Brokers, exchanges, DEX, mercados de predicción, proveedores de datos, bases de datos y redes sociales. Busca, filtra y conecta.',
+        'Explora todos los conectores de Nexow — 201 en vivo y 201 en el catálogo. Brokers, exchanges, DEX, mercados de predicción, proveedores de datos, bases de datos y redes sociales. Busca, filtra y conecta.',
     },
     hero: {
       badge: 'Conectores',
@@ -1234,6 +1234,12 @@ export const es: SiteContent = {
       analytics: 'Analítica',
       observability: 'Observabilidad',
       payments: 'Pagos',
+      commerce: 'Comercio',
+      travel: 'Viajes',
+      sports: 'Deportes',
+      productivity: 'Productividad',
+      smart_home: 'Hogar inteligente',
+      custom_api: 'API propia',
     },
     assets: {
       equities: 'Acciones',
@@ -1250,6 +1256,8 @@ export const es: SiteContent = {
     comingSoon: 'Próximamente',
     comingSoonHint: 'Este conector aún no está disponible en la app.',
     tradingBadge: 'Trading',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'Conectar en Nexow',
     visitWebsite: 'Visitar sitio web',
     close: 'Cerrar',
@@ -1442,7 +1450,7 @@ export const es: SiteContent = {
       {
         icon: 'plug',
         title: 'Conecta datos en vivo',
-        body: 'Explora 90 conectores de mercados, wallets, redes sociales y bases de datos.',
+        body: 'Explora 200+ conectores de mercados, wallets, redes sociales y bases de datos.',
         href: '/connectors',
         cta: 'Ver conectores',
       },

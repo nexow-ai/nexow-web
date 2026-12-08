@@ -140,6 +140,13 @@ const { t } = Astro.props;
 </div>
 
 <style>
+  /* populate() toggles `hidden` on parts that also carry a display utility
+   * (inline-flex, flex). Tailwind emits those after `hidden`, so on its own
+   * `hidden` lost and both close buttons showed. This rule makes it win. */
+  .connector-modal .hidden {
+    display: none;
+  }
+
   .connector-modal[data-open='true'] {
     pointer-events: auto;
     opacity: 1;

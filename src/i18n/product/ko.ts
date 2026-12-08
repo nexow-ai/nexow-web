@@ -4,7 +4,7 @@ export const ko: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: '시작',
-      badge: '새 기능: Nexow 음성, 클라우드 폰, 백엔드를 갖춘 위젯',
+      badge: '새 소식: 200개 이상의 커넥터 — Stripe, Shopify, Bloomberg, Notion 등',
       title: '설명하세요.\nNexow가 만듭니다.',
       subtitle:
         '문장 하나로 라이브 위젯, 대시보드 전체, AI 에이전트까지. 브라우저에서 데스크톱, 휴대폰까지 따라오는 캔버스 위에서.',

@@ -54,6 +54,12 @@ export const SUBCATEGORIES_BY_CATEGORY: Record<ConnectorCategory, ConnectorSubca
     { key: 'knowledge', icon: 'bookOpen', labelFrom: 'kinds' },
     { key: 'news', icon: 'newspaper', labelFrom: 'kinds' },
     { key: 'observability', icon: 'monitor', labelFrom: 'kinds' },
+    { key: 'productivity', icon: 'check', labelFrom: 'kinds' },
+    { key: 'commerce', icon: 'store', labelFrom: 'kinds' },
+    { key: 'travel', icon: 'plane', labelFrom: 'kinds' },
+    { key: 'sports', icon: 'trophy', labelFrom: 'kinds' },
+    { key: 'smart_home', icon: 'house', labelFrom: 'kinds' },
+    { key: 'custom_api', icon: 'code', labelFrom: 'kinds' },
   ],
   data: [
     { key: 'data', icon: 'lineChart', labelFrom: 'kinds' },

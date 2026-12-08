@@ -685,7 +685,7 @@ export const tr = {
       title: 'Her Planda Dahil',
       items: [
         'Sınırsız Ekran, Çalışma Alanı ve Widget',
-        '90 canlı pazar veri bağlantısı',
+        '200+ canlı bağlayıcı',
         'Korumalı Widget Çalışma Zamanı',
         'Genel Copilot (yakında)',
         'Topluluk ve Pazaryeri Erişimi',
@@ -883,7 +883,7 @@ export const tr = {
     meta: {
       title: 'Bağlantılar — Nexow',
       description:
-        'Her Nexow Bağlantısını Gözden Geçir — 90 Canlı ve 155 Katalogda. Aracılar, Borsalar, DEX\'ler, Tahmin Piyasaları, Veri Sağlayıcıları, Veritabanları ve Sosyal Ortam Kaynakları. Ara, Filtrele ve Bağlan.',
+        'Her Nexow Bağlantısını Gözden Geçir — 201 Canlı ve 201 Katalogda. Aracılar, Borsalar, DEX\'ler, Tahmin Piyasaları, Veri Sağlayıcıları, Veritabanları ve Sosyal Ortam Kaynakları. Ara, Filtrele ve Bağlan.',
     },
     hero: {
       badge: 'Bağlantılar',
@@ -934,6 +934,12 @@ export const tr = {
       analytics: 'Analitik',
       observability: 'Gözlemlenebilirlik',
       payments: 'Ödemeler',
+      commerce: 'Ticaret',
+      travel: 'Seyahat',
+      sports: 'Spor',
+      productivity: 'Verimlilik',
+      smart_home: 'Akıllı ev',
+      custom_api: 'Özel API',
     },
     assets: {
       equities: 'Hisse Senedi',
@@ -950,6 +956,8 @@ export const tr = {
     comingSoon: 'Yakında',
     comingSoonHint: 'Bu bağlayıcı henüz uygulamada kullanılamıyor.',
     tradingBadge: 'Alım satım',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'Nexow\'da bağlan',
     visitWebsite: 'Siteyi ziyaret et',
     close: 'Kapat',
@@ -1142,7 +1150,7 @@ export const tr = {
       {
         icon: 'plug',
         title: 'Canlı veriyi bağlayın',
-        body: 'Piyasalar, cüzdanlar, sosyal ağlar ve veritabanları için 90 bağlantıya göz atın.',
+        body: 'Piyasalar, cüzdanlar, sosyal ağlar ve veritabanları için 200+ bağlantıya göz atın.',
         href: '/connectors',
         cta: 'Bağlantılara göz at',
       },

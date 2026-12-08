@@ -4,7 +4,7 @@ export const ar: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'ابدأ',
-      badge: 'جديد: Nexow بالصوت، وهواتف سحابية، وودجات بواجهة خلفية',
+      badge: 'جديد: أكثر من 200 موصل — Stripe وShopify وBloomberg وNotion والمزيد',
       title: 'صِفه.\nوNexow يبنيه.',
       subtitle:
         'ودجات حية ولوحات معلومات كاملة ووكلاء ذكاء اصطناعي من جملة واحدة، على لوحة ترافقك من المتصفح إلى حاسوبك وهاتفك.',

@@ -685,7 +685,7 @@ export const pl = {
       title: 'W każdym planie',
       items: [
         'Nielimitowane ekrany, przestrzenie i widżety',
-        '90 konektorów na żywo',
+        '200+ konektorów na żywo',
         'Widżety w sandboksie',
         'Synchronizacja w chmurze między urządzeniami',
         'Biblioteka widżetów wielokrotnego użytku',
@@ -934,6 +934,12 @@ export const pl = {
       analytics: 'Analityka',
       observability: 'Obserwowalność',
       payments: 'Płatności',
+      commerce: 'Handel',
+      travel: 'Podróże',
+      sports: 'Sport',
+      productivity: 'Produktywność',
+      smart_home: 'Inteligentny dom',
+      custom_api: 'Własne API',
     },
     assets: {
       equities: 'Akcje',
@@ -950,6 +956,8 @@ export const pl = {
     comingSoon: 'Wkrótce',
     comingSoonHint: 'Ten konektor nie jest jeszcze dostępny w aplikacji.',
     tradingBadge: 'Handel',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'Połącz w Nexow',
     visitWebsite: 'Odwiedź stronę',
     close: 'Zamknij',
@@ -1142,7 +1150,7 @@ export const pl = {
       {
         icon: 'plug',
         title: 'Podłącz dane na żywo',
-        body: 'Przeglądaj 90 konektorów do rynków, portfeli, serwisów społecznościowych i baz danych.',
+        body: 'Przeglądaj 200+ konektorów do rynków, portfeli, serwisów społecznościowych i baz danych.',
         href: '/connectors',
         cta: 'Przeglądaj konektory',
       },

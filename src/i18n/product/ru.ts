@@ -4,7 +4,7 @@ export const ru: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Старт',
-      badge: 'Новое: голос Nexow, облачные телефоны и виджеты с бэкендом',
+      badge: 'Новое: более 200 коннекторов — Stripe, Shopify, Bloomberg, Notion и другие',
       title: 'Опишите идею.\nNexow её соберёт.',
       subtitle:
         'Живые виджеты, целые дашборды и ИИ-агенты из одного предложения — на холсте, который следует за вами из браузера на компьютер и телефон.',

@@ -685,7 +685,7 @@ export const ms = {
       title: 'Termasuk dalam setiap pelan',
       items: [
         'Skrin, ruang kerja & widget tanpa had',
-        '90 penyambung data pasaran langsung',
+        '200+ penyambung langsung',
         'Masa jalan widget sandbok',
         'Copilot global (akan datang segera)',
         'Akses komuniti & pasaran',
@@ -883,7 +883,7 @@ export const ms = {
     meta: {
       title: 'Penyambung — Nexow',
       description:
-        'Layari setiap penyambung Nexow — 90 langsung dan 155 dalam katalog. Broker, pertukaran, DEX, pasaran ramalan, pembekal data, pangkalan data dan suapan sosial. Cari, tapis dan sambung.',
+        'Layari setiap penyambung Nexow — 201 langsung dan 201 dalam katalog. Broker, pertukaran, DEX, pasaran ramalan, pembekal data, pangkalan data dan suapan sosial. Cari, tapis dan sambung.',
     },
     hero: {
       badge: 'Penyambung',
@@ -934,6 +934,12 @@ export const ms = {
       analytics: 'Analitik',
       observability: 'Kebolehcerapan',
       payments: 'Pembayaran',
+      commerce: 'Perdagangan',
+      travel: 'Perjalanan',
+      sports: 'Sukan',
+      productivity: 'Produktiviti',
+      smart_home: 'Rumah pintar',
+      custom_api: 'API tersuai',
     },
     assets: {
       equities: 'Ekuiti',
@@ -950,6 +956,8 @@ export const ms = {
     comingSoon: 'Akan datang',
     comingSoonHint: 'Penyambung ini belum tersedia dalam apl.',
     tradingBadge: 'Dagangan',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'Sambung dalam Nexow',
     visitWebsite: 'Lawati laman web',
     close: 'Tutup',
@@ -1142,7 +1150,7 @@ export const ms = {
       {
         icon: 'plug',
         title: 'Sambungkan data langsung',
-        body: 'Layari 90 penyambung merentas pasaran, dompet, sosial dan pangkalan data.',
+        body: 'Layari 200+ penyambung merentas pasaran, dompet, sosial dan pangkalan data.',
         href: '/connectors',
         cta: 'Layari penyambung',
       },

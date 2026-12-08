@@ -681,7 +681,7 @@ export const zh: SiteContent = {
       title: '每个方案都包含',
       items: [
         '无限屏幕、工作区和组件',
-        '90 个实时市场数据连接器',
+        '200+ 个实时连接器',
         '沙箱化组件运行时',
         '全局 Copilot（即将推出）',
         '社区与市场访问权',
@@ -1179,7 +1179,7 @@ export const zh: SiteContent = {
     meta: {
       title: '连接器 — Nexow',
       description:
-        '浏览 Nexow 的每一个连接器——90 个已上线，目录中共 155 个。券商、交易所、DEX、预测市场、数据提供方、数据库和社交信息流。搜索、筛选并连接。',
+        '浏览 Nexow 的每一个连接器——201 个已上线，目录中共 201 个。券商、交易所、DEX、预测市场、数据提供方、数据库和社交信息流。搜索、筛选并连接。',
     },
     hero: {
       badge: '连接器',
@@ -1230,6 +1230,12 @@ export const zh: SiteContent = {
       analytics: '分析',
       observability: '可观测性',
       payments: '支付',
+      commerce: '电商',
+      travel: '出行',
+      sports: '体育',
+      productivity: '效率',
+      smart_home: '智能家居',
+      custom_api: '自定义 API',
     },
     assets: {
       equities: '股票',
@@ -1246,6 +1252,8 @@ export const zh: SiteContent = {
     comingSoon: '即将推出',
     comingSoonHint: '此连接器尚未在应用中开放。',
     tradingBadge: '交易',
+    /** Card chip for connectors still in beta. */
+    beta: '测试版',
     connect: '在 Nexow 中连接',
     visitWebsite: '访问网站',
     close: '关闭',
@@ -1438,7 +1446,7 @@ export const zh: SiteContent = {
       {
         icon: 'plug',
         title: '接入实时数据',
-        body: '浏览覆盖市场、钱包、社交与数据库的 90 个连接器。',
+        body: '浏览覆盖市场、钱包、社交与数据库的 200+ 个连接器。',
         href: '/connectors',
         cta: '浏览连接器',
       },

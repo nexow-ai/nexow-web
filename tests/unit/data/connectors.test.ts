@@ -36,7 +36,9 @@ describe('CONNECTORS catalog', () => {
 
   it('lists every live connector before the coming-soon block, which is the render order', () => {
     // ConnectorsPage and ConnectorMarquee both map the catalog as-is.
-    const firstSoon = CONNECTORS.findIndex((c) => c.status === 'soon');
+    // An all-live catalog is valid: the coming-soon block is then empty.
+    const idx = CONNECTORS.findIndex((c) => c.status === 'soon');
+    const firstSoon = idx === -1 ? CONNECTORS.length : idx;
     expect(firstSoon).toBeGreaterThan(0);
     expect(CONNECTORS.slice(0, firstSoon).every((c) => c.status === 'live')).toBe(true);
     expect(CONNECTORS.slice(firstSoon).every((c) => c.status === 'soon')).toBe(true);
@@ -68,6 +70,8 @@ describe.each(CONNECTORS.map((c): [string, Connector] => [c.id, c]))('connector 
     expect(STATUSES).toContain(c.status);
     expect(LOGO_FITS).toContain(c.logoFit);
     expect(typeof c.trading).toBe('boolean');
+    expect(typeof c.beta).toBe('boolean');
+    if (c.beta) expect(c.status, 'only live connectors carry the beta chip').toBe('live');
   });
 
   it('declares a kind that has an i18n label', () => {

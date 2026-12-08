@@ -685,7 +685,7 @@ export const de: SiteContent = {
       title: 'In jedem Tarif enthalten',
       items: [
         'Unbegrenzte Screens, Workspaces & Widgets',
-        '90 Live-Marktdaten-Konnektoren',
+        '200+ Live-Konnektoren',
         'Sandboxed Widget-Runtime',
         'Globaler Copilot (demnächst)',
         'Zugang zu Community & Marketplace',
@@ -1183,7 +1183,7 @@ export const de: SiteContent = {
     meta: {
       title: 'Konnektoren — Nexow',
       description:
-        'Durchstöbere jeden Nexow-Konnektor — 90 live und 155 im Katalog. Broker, Börsen, DEXs, Prognosemärkte, Datenanbieter, Datenbanken und Social-Feeds. Suchen, filtern und verbinden.',
+        'Durchstöbere jeden Nexow-Konnektor — 201 live und 201 im Katalog. Broker, Börsen, DEXs, Prognosemärkte, Datenanbieter, Datenbanken und Social-Feeds. Suchen, filtern und verbinden.',
     },
     hero: {
       badge: 'Konnektoren',
@@ -1234,6 +1234,12 @@ export const de: SiteContent = {
       analytics: 'Analytik',
       observability: 'Observability',
       payments: 'Zahlungen',
+      commerce: 'Handel',
+      travel: 'Reisen',
+      sports: 'Sport',
+      productivity: 'Produktivität',
+      smart_home: 'Smart Home',
+      custom_api: 'Eigene API',
     },
     assets: {
       equities: 'Aktien',
@@ -1250,6 +1256,8 @@ export const de: SiteContent = {
     comingSoon: 'Demnächst',
     comingSoonHint: 'Dieser Connector ist in der App noch nicht verfügbar.',
     tradingBadge: 'Trading',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'In Nexow verbinden',
     visitWebsite: 'Website besuchen',
     close: 'Schließen',
@@ -1442,7 +1450,7 @@ export const de: SiteContent = {
       {
         icon: 'plug',
         title: 'Live-Daten anbinden',
-        body: 'Durchstöbere 90 Konnektoren für Märkte, Wallets, Socials und Datenbanken.',
+        body: 'Durchstöbere 200+ Konnektoren für Märkte, Wallets, Socials und Datenbanken.',
         href: '/connectors',
         cta: 'Konnektoren ansehen',
       },

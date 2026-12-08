@@ -685,7 +685,7 @@ export const fr: SiteContent = {
       title: 'Inclus dans chaque plan',
       items: [
         'Écrans, espaces et widgets illimités',
-        '90 connecteurs de données de marché en direct',
+        '200+ connecteurs en direct',
         'Runtime de widgets en bac à sable',
         'Copilot global (bientôt)',
         'Accès communauté et marketplace',
@@ -1183,7 +1183,7 @@ export const fr: SiteContent = {
     meta: {
       title: 'Connecteurs — Nexow',
       description:
-        'Parcourez tous les connecteurs Nexow — 90 en direct et 155 au catalogue. Brokers, exchanges, DEX, marchés de prédiction, fournisseurs de données, bases de données et réseaux sociaux. Cherchez, filtrez et connectez.',
+        'Parcourez tous les connecteurs Nexow — 201 en direct et 201 au catalogue. Brokers, exchanges, DEX, marchés de prédiction, fournisseurs de données, bases de données et réseaux sociaux. Cherchez, filtrez et connectez.',
     },
     hero: {
       badge: 'Connecteurs',
@@ -1234,6 +1234,12 @@ export const fr: SiteContent = {
       analytics: 'Analytique',
       observability: 'Observabilité',
       payments: 'Paiements',
+      commerce: 'Commerce',
+      travel: 'Voyages',
+      sports: 'Sports',
+      productivity: 'Productivité',
+      smart_home: 'Maison connectée',
+      custom_api: 'API personnalisée',
     },
     assets: {
       equities: 'Actions',
@@ -1250,6 +1256,8 @@ export const fr: SiteContent = {
     comingSoon: 'Bientôt',
     comingSoonHint: 'Ce connecteur n\'est pas encore disponible dans l\'app.',
     tradingBadge: 'Trading',
+    /** Card chip for connectors still in beta. */
+    beta: 'Bêta',
     connect: 'Connecter dans Nexow',
     visitWebsite: 'Visiter le site',
     close: 'Fermer',
@@ -1442,7 +1450,7 @@ export const fr: SiteContent = {
       {
         icon: 'plug',
         title: 'Brancher des données live',
-        body: 'Parcourez 90 connecteurs pour marchés, wallets, réseaux sociaux et bases de données.',
+        body: 'Parcourez 200+ connecteurs pour marchés, wallets, réseaux sociaux et bases de données.',
         href: '/connectors',
         cta: 'Voir les connecteurs',
       },

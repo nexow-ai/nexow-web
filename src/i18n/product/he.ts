@@ -4,7 +4,7 @@ export const he: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'התחלה',
-      badge: 'חדש: Nexow בקול, טלפונים בענן וווידג׳טים עם בקאנד',
+      badge: 'חדש: יותר מ-200 מחברים — Stripe, Shopify, Bloomberg, Notion ועוד',
       title: 'תארו את זה.\nNexow בונה את זה.',
       subtitle:
         'ווידג׳טים חיים, דשבורדים שלמים וסוכני AI ממשפט אחד, על קנבס שהולך איתכם מהדפדפן למחשב ולטלפון.',
