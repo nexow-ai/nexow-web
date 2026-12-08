@@ -34,7 +34,8 @@ const categoryFilters = [
 const statusFilters = [
   { key: 'all', label: t.status.all },
   { key: 'live', label: t.status.live },
-  { key: 'soon', label: t.status.soon },
+  // Offered only while something is staged: an empty "coming soon" chip is a dead end.
+  ...(CONNECTOR_LIVE_COUNT < CONNECTOR_COUNT ? [{ key: 'soon', label: t.status.soon }] : []),
 ];
 const capabilityFilters = [
   { key: 'all', label: t.capability.all },
