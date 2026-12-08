@@ -39,7 +39,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://acleddata.com/",
     "logo": "/connectors/acled.svg",
-    "banner": "",
+    "banner": "/connectors/banners/acled.webp",
     "logoFit": "cover",
     "notes": "ACLED — systematically coded political violence, conflict and protest events worldwide since 1997, with coordinates, actors and fatalities. Free key on registration."
   },
@@ -99,7 +99,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://airtable.com/",
     "logo": "/connectors/airtable.svg",
-    "banner": "",
+    "banner": "/connectors/banners/airtable.webp",
     "logoFit": "cover",
     "notes": "Your Airtable bases, tables and records (read-only) for trackers, CRMs and research logs."
   },
@@ -391,7 +391,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://bsky.app/",
     "logo": "/connectors/bluesky.svg",
-    "banner": "",
+    "banner": "/connectors/banners/bluesky.webp",
     "logoFit": "cover",
     "notes": "Read the Discover feed or an account's posts via the public Bluesky AppView API. Keyless — no signup. Read from a widget with ctx.data.feed({ provider: 'bluesky' }) or ({ channel: 'handle.bsky.social' }). Keyword search needs an authenticated session, so it is not offered."
   },
@@ -611,7 +611,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.coingecko.com/",
     "logo": "/connectors/coingecko.svg",
-    "banner": "",
+    "banner": "/connectors/banners/coingecko.webp",
     "logoFit": "contain",
     "notes": "Crypto prices, market caps, volumes, OHLC history, trending coins and global market stats — keyless or with your Demo/Pro key."
   },
@@ -631,7 +631,7 @@ export const CONNECTORS: Connector[] = [
     ],
     "url": "https://ctrader.com/",
     "logo": "/connectors/ctrader.svg",
-    "banner": "",
+    "banner": "/connectors/banners/ctrader.webp",
     "logoFit": "contain",
     "notes": "cTrader accounts at prop firms and brokers via the cTrader Open API: balance, equity and open positions (read-only). Create a free app at openapi.ctrader.com, add this site's /oauth/ctrader as its redirect URI, paste its Client ID + Secret and authorize with your cTID."
   },
@@ -663,7 +663,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://nexow.ai/",
     "logo": "/connectors/custom_api.svg",
-    "banner": "",
+    "banner": "/connectors/banners/custom_api.webp",
     "logoFit": "cover",
     "notes": "Bring your own REST API. Point a widget at any base URL — with an optional header, bearer, or query-parameter API key — and read it with ctx.data.customApi({ path, params }). GET-only; the request never leaves the base URL you configure here."
   },
@@ -775,7 +775,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://defillama.com/",
     "logo": "/connectors/defillama.svg",
-    "banner": "",
+    "banner": "/connectors/banners/defillama.webp",
     "logoFit": "contain",
     "notes": "DeFi TVL by protocol and chain, DEX volumes, fees, stablecoin supply, yields and token prices — keyless."
   },
@@ -822,7 +822,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://dev.to/",
     "logo": "/connectors/devto.svg",
-    "banner": "",
+    "banner": "/connectors/banners/devto.webp",
     "logoFit": "cover",
     "notes": "Read the latest developer articles, one tag, or one author via the public Forem API. Keyless — no signup. Read from a widget with ctx.data.feed({ provider: 'devto', query: 'rust' }) or ({ channel: 'username' }). `query` is matched as a TAG — the public API has no full-text search."
   },
@@ -869,7 +869,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://duffel.com/",
     "logo": "/connectors/duffel.svg",
-    "banner": "",
+    "banner": "/connectors/banners/duffel.webp",
     "logoFit": "contain",
     "notes": "Live flight offers and fares from 300+ airlines through your Duffel account — search routes and track prices (no booking)."
   },
@@ -889,7 +889,7 @@ export const CONNECTORS: Connector[] = [
     ],
     "url": "https://dx.trade/",
     "logo": "/connectors/dxtrade.svg",
-    "banner": "",
+    "banner": "/connectors/banners/dxtrade.webp",
     "logoFit": "contain",
     "notes": "DXtrade accounts at prop firms and brokers: balance, equity, open P/L and positions from the account metrics (read-only). Use your firm's DXtrade address, username and password; the domain is almost always \"default\". The firm must allow REST access."
   },
@@ -904,7 +904,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.ebay.com/",
     "logo": "/connectors/ebay.svg",
-    "banner": "",
+    "banner": "/connectors/banners/ebay.webp",
     "logoFit": "cover",
     "notes": "eBay marketplace search, item prices and categories through your own developer app — track resale and collectible prices."
   },
@@ -1007,7 +1007,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.etsy.com/",
     "logo": "/connectors/etsy.svg",
-    "banner": "",
+    "banner": "/connectors/banners/etsy.webp",
     "logoFit": "cover",
     "notes": "Etsy public listings, shops and reviews through your own Open API app — research niches and pricing."
   },
@@ -1037,7 +1037,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.facebook.com/",
     "logo": "/connectors/facebook.svg",
-    "banner": "",
+    "banner": "/connectors/banners/facebook.webp",
     "logoFit": "cover",
     "notes": "Your Facebook Pages — posts with reactions, comments and shares, follower counts and Page insights (read-only Graph API)."
   },
@@ -1122,7 +1122,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.flightaware.com/",
     "logo": "/connectors/flightaware.svg",
-    "banner": "",
+    "banner": "/connectors/banners/flightaware.webp",
     "logoFit": "cover",
     "notes": "Real-time flight status, positions, airport boards and schedules from FlightAware AeroAPI (billed per query by FlightAware)."
   },
@@ -1152,7 +1152,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.football-data.org/",
     "logo": "/connectors/football_data.svg",
-    "banner": "",
+    "banner": "/connectors/banners/football_data.webp",
     "logoFit": "cover",
     "notes": "Football fixtures, live scores, standings and scorers for the top leagues and cups (free tier available)."
   },
@@ -1246,7 +1246,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.gdeltproject.org/",
     "logo": "/connectors/gdelt.svg",
-    "banner": "",
+    "banner": "/connectors/banners/gdelt.webp",
     "logoFit": "cover",
     "notes": "GDELT — worldwide news and event monitoring, machine-extracted and geocoded, updated every 15 minutes across 100+ languages. Returns GeoJSON you can map directly."
   },
@@ -1276,7 +1276,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://github.com/",
     "logo": "/connectors/github.svg",
-    "banner": "",
+    "banner": "/connectors/banners/github.webp",
     "logoFit": "cover",
     "notes": "Your repositories, pull requests, issues, Actions runs and notifications (read-only REST and GraphQL)."
   },
@@ -1306,7 +1306,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://analytics.google.com/",
     "logo": "/connectors/google_analytics.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_analytics.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read your Google Analytics 4 properties and run reports (read-only)."
   },
@@ -1336,7 +1336,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://contacts.google.com/",
     "logo": "/connectors/google_contacts.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_contacts.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read your contacts and contact groups via the People API (read-only)."
   },
@@ -1351,7 +1351,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://docs.google.com/",
     "logo": "/connectors/google_docs.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_docs.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read your Google Docs (read-only) from widgets, agents and Copilot."
   },
@@ -1366,7 +1366,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://search.google.com/search-console",
     "logo": "/connectors/google_search_console.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_search_console.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read search performance, sitemaps and URL inspection for your verified sites (read-only)."
   },
@@ -1381,7 +1381,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.google.com/sheets/about/",
     "logo": "/connectors/google_sheets.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_sheets.webp",
     "logoFit": "contain",
     "notes": "Your own Google spreadsheets read as tables — ctx.data.sheet({ spreadsheet, sheet, range }) returns { columns, rows, rowCount } like a SQL result, and ctx.data.sheetTabs({ spreadsheet }) lists a file's tabs. Connect a service-account JSON key (then share the file with its client_email) for private spreadsheets, or a plain Google API key for files shared as \"anyone with the link can view\". Read-only."
   },
@@ -1396,7 +1396,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://slides.google.com/",
     "logo": "/connectors/google_slides.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_slides.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read your Google Slides decks and slide thumbnails (read-only)."
   },
@@ -1411,7 +1411,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://tasks.google.com/",
     "logo": "/connectors/google_tasks.svg",
-    "banner": "",
+    "banner": "/connectors/banners/google_tasks.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read your task lists and tasks (read-only)."
   },
@@ -1456,7 +1456,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://news.ycombinator.com/",
     "logo": "/connectors/hackernews.svg",
-    "banner": "",
+    "banner": "/connectors/banners/hackernews.webp",
     "logoFit": "cover",
     "notes": "Read the front page, search stories, or follow a user's submissions via the Algolia HN Search API. Keyless — no signup. Read from a widget with ctx.data.feed({ provider: 'hackernews' }) or ({ query: '...' })."
   },
@@ -1486,7 +1486,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.home-assistant.io/",
     "logo": "/connectors/home_assistant.svg",
-    "banner": "",
+    "banner": "/connectors/banners/home_assistant.webp",
     "logoFit": "cover",
     "notes": "Sensor states, history and logbook of your Home Assistant (read-only, over its public URL) — energy, climate and presence dashboards."
   },
@@ -1501,7 +1501,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.hubspot.com/",
     "logo": "/connectors/hubspot.svg",
-    "banner": "",
+    "banner": "/connectors/banners/hubspot.webp",
     "logoFit": "cover",
     "notes": "Your HubSpot CRM — deals, pipeline, contacts, companies and owners (read-only) for sales dashboards."
   },
@@ -1533,7 +1533,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.instagram.com/",
     "logo": "/connectors/instagram.svg",
-    "banner": "",
+    "banner": "/connectors/banners/instagram.webp",
     "logoFit": "cover",
     "notes": "Your Instagram professional account — posts, likes, comments, followers and insights (read-only)."
   },
@@ -1755,7 +1755,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://join-lemmy.org/",
     "logo": "/connectors/lemmy.svg",
-    "banner": "",
+    "banner": "/connectors/banners/lemmy.webp",
     "logoFit": "cover",
     "notes": "Read an instance's hot posts, one community, or a keyword search via the public Lemmy API (default instance lemmy.world). Keyless — no signup. Read from a widget with ctx.data.feed({ provider: 'lemmy', channel: 'technology' }) or ({ query: '...' })."
   },
@@ -1872,7 +1872,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://joinmastodon.org/",
     "logo": "/connectors/mastodon.svg",
-    "banner": "",
+    "banner": "/connectors/banners/mastodon.webp",
     "logoFit": "cover",
     "notes": "Read an instance's trending statuses, a hashtag, or one account's posts via the public Mastodon REST API (default instance mastodon.social). Keyless — no signup. Read from a widget with ctx.data.feed({ provider: 'mastodon', query: '#fintech' }) or ({ channel: '@user' })."
   },
@@ -1892,7 +1892,7 @@ export const CONNECTORS: Connector[] = [
     ],
     "url": "https://match-trader.com/",
     "logo": "/connectors/match_trader.svg",
-    "banner": "",
+    "banner": "/connectors/banners/match_trader.webp",
     "logoFit": "contain",
     "notes": "Match-Trader accounts at forex prop firms and brokers: balance, equity and open positions (read-only). Use the address you log in at (your firm's Match-Trader URL) with your e-mail and password; the broker id is read from the platform automatically."
   },
@@ -1912,7 +1912,7 @@ export const CONNECTORS: Connector[] = [
     ],
     "url": "https://metaapi.cloud/",
     "logo": "/connectors/metaapi.svg",
-    "banner": "",
+    "banner": "/connectors/banners/metaapi.webp",
     "logoFit": "contain",
     "notes": "MetaTrader 4/5 accounts — the platform of most forex prop firms — through the MetaApi cloud bridge. Add your MT accounts at app.metaapi.cloud (the read-only investor password is enough), then paste a MetaApi API token: every account is listed with live balance, equity, margin and open positions (read-only). MetaApi is a paid service."
   },
@@ -1957,7 +1957,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.microsoft.com/microsoft-365",
     "logo": "/connectors/microsoft365.svg",
-    "banner": "",
+    "banner": "/connectors/banners/microsoft365.webp",
     "logoFit": "cover",
     "notes": "Outlook mail and calendars, OneDrive/SharePoint files, Excel ranges and the directory of your Microsoft 365 tenant (read-only, through your own Entra app)."
   },
@@ -2238,7 +2238,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://overpass-turbo.eu/",
     "logo": "/connectors/overpass.svg",
-    "banner": "",
+    "banner": "/connectors/banners/overpass.webp",
     "logoFit": "cover",
     "notes": "Overpass API — query OpenStreetMap's raw feature database: every node, way and relation matching a tag filter inside an area. Fair-use endpoint: bound every query and cache the result."
   },
@@ -2514,7 +2514,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.reddit.com/",
     "logo": "/connectors/reddit.svg",
-    "banner": "",
+    "banner": "/connectors/banners/reddit.webp",
     "logoFit": "cover",
     "notes": "Read a subreddit's hot posts or search site-wide via the Reddit listing API. Needs a free app Client ID + Secret from reddit.com/prefs/apps — Reddit no longer serves its public JSON listings to unauthenticated clients. Read from a widget with ctx.data.feed({ provider: 'reddit', channel: 'r/wallstreetbets' }) or ({ query: '...' })."
   },
@@ -2666,7 +2666,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://www.shopify.com/",
     "logo": "/connectors/shopify.svg",
-    "banner": "",
+    "banner": "/connectors/banners/shopify.webp",
     "logoFit": "cover",
     "notes": "Your Shopify store's orders, products, customers and inventory (read-only Admin API) for sales and ops dashboards."
   },
@@ -2900,7 +2900,7 @@ export const CONNECTORS: Connector[] = [
     ],
     "url": "https://www.topstep.com/",
     "logo": "/connectors/topstepx.svg",
-    "banner": "",
+    "banner": "/connectors/banners/topstepx.webp",
     "logoFit": "cover",
     "notes": "Topstep's futures platform on the ProjectX Gateway API. Watch Trading Combine and funded accounts: live balance and open positions (read-only). Needs your TopstepX username and an API key from TopstepX → Settings → API (ProjectX API add-on)."
   },
@@ -2920,7 +2920,7 @@ export const CONNECTORS: Connector[] = [
     ],
     "url": "https://tradelocker.com/",
     "logo": "/connectors/tradelocker.svg",
-    "banner": "",
+    "banner": "/connectors/banners/tradelocker.webp",
     "logoFit": "cover",
     "notes": "TradeLocker accounts at brokers and forex prop firms: balance, equity, P/L and open positions (read-only) with your platform login. The server name is the one shown on the TradeLocker login screen."
   },
@@ -3149,7 +3149,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://query.wikidata.org/",
     "logo": "/connectors/wikidata.svg",
-    "banner": "",
+    "banner": "/connectors/banners/wikidata.webp",
     "logoFit": "cover",
     "notes": "Wikidata SPARQL — structured facts about almost any notable entity on Earth, most carrying coordinates, dates, counts and an image. The general-purpose source for \"map every X\" when no topic-specific venue covers the request."
   },
@@ -3194,7 +3194,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://woocommerce.com/",
     "logo": "/connectors/woocommerce.svg",
-    "banner": "",
+    "banner": "/connectors/banners/woocommerce.webp",
     "logoFit": "cover",
     "notes": "Your WooCommerce store's orders, products, customers and sales reports (read-only REST API)."
   },
@@ -3254,7 +3254,7 @@ export const CONNECTORS: Connector[] = [
     "assets": [],
     "url": "https://studio.youtube.com/",
     "logo": "/connectors/youtube_studio.svg",
-    "banner": "",
+    "banner": "/connectors/banners/youtube_studio.webp",
     "logoFit": "contain",
     "notes": "Sign in with Google to read your own YouTube channel: videos, playlists, comments and YouTube Analytics reports (read-only)."
   }
