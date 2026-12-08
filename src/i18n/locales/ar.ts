@@ -684,7 +684,7 @@ export const ar: SiteContent = {
       title: 'مدرج في كل خطة',
       items: [
         'شاشات ومساحات عمل وأدوات غير محدودة',
-        '90 موصلات بيانات السوق الحية',
+        '200+ موصل مباشر',
         'وقت تشغيل الأداة المعزول',
         'Copilot عام (قريبا)',
         'وصول المجتمع والسوق',
@@ -1182,7 +1182,7 @@ export const ar: SiteContent = {
     meta: {
       title: 'الموصلات — Nexow',
       description:
-        'تصفح كل موصل Nexow — 90 حي و 155 في الكتالوج. وسطاء وتبادلات و DEXs وأسواق التنبؤ وموفرو البيانات والقواعس والبثات الاجتماعية. البحث والتصفية والاتصال.',
+        'تصفح كل موصل Nexow — 201 حي و 201 في الكتالوج. وسطاء وتبادلات و DEXs وأسواق التنبؤ وموفرو البيانات والقواعس والبثات الاجتماعية. البحث والتصفية والاتصال.',
     },
     hero: {
       badge: 'الموصلات',
@@ -1233,6 +1233,12 @@ export const ar: SiteContent = {
       analytics: 'التحليلات',
       observability: 'المراقبة',
       payments: 'المدفوعات',
+      commerce: 'التجارة',
+      travel: 'السفر',
+      sports: 'الرياضة',
+      productivity: 'الإنتاجية',
+      smart_home: 'المنزل الذكي',
+      custom_api: 'واجهة API مخصصة',
     },
     assets: {
       equities: 'الأسهم',
@@ -1249,6 +1255,8 @@ export const ar: SiteContent = {
     comingSoon: 'قريبًا',
     comingSoonHint: 'هذا الموصل غير متاح بعد في التطبيق.',
     tradingBadge: 'تداول',
+    /** Card chip for connectors still in beta. */
+    beta: 'تجريبي',
     connect: 'الاتصال في Nexow',
     visitWebsite: 'زيارة الموقع',
     close: 'إغلاق',
@@ -1441,7 +1449,7 @@ export const ar: SiteContent = {
       {
         icon: 'plug',
         title: 'اربط البيانات الحية',
-        body: 'تصفح 90 موصلًا عبر الأسواق والمحافظ والشبكات الاجتماعية وقواعد البيانات.',
+        body: 'تصفح 200+ موصلًا عبر الأسواق والمحافظ والشبكات الاجتماعية وقواعد البيانات.',
         href: '/connectors',
         cta: 'تصفح الموصلات',
       },

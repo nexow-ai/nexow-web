@@ -4,7 +4,7 @@ export const ja: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'スタート',
-      badge: '新登場：Nexow の音声、クラウドスマホ、バックエンド付きウィジェット',
+      badge: '新着：200 以上のコネクタ — Stripe、Shopify、Bloomberg、Notion など',
       title: '説明するだけ。\nNexow がつくる。',
       subtitle:
         'ひとことで、ライブウィジェットもダッシュボードまるごとも AI エージェントも。キャンバスはブラウザからデスクトップ、スマホまでついてきます。',

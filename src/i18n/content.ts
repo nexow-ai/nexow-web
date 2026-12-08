@@ -651,6 +651,8 @@ export interface SiteContent {
     comingSoonHint: string;
     /** Card chip for connectors that support order routing. */
     tradingBadge: string;
+    /** Card chip for connectors still in beta. */
+    beta: string;
     /** Primary modal CTA — opens the app with this connector selected. */
     connect: string;
     /** Secondary modal CTA — venue website in a new tab. */

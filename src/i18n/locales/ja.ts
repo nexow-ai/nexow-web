@@ -685,7 +685,7 @@ export const ja: SiteContent = {
       title: 'すべてのプランに含まれるもの',
       items: [
         '無制限のスクリーン、ワークスペース、ウィジェット',
-        '90のライブ市場データコネクタ',
+        '200+のライブコネクタ',
         'サンドボックスウィジェットランタイム',
         'グローバル Copilot（近日公開）',
         'コミュニティとマーケットプレイスへのアクセス',
@@ -1183,7 +1183,7 @@ export const ja: SiteContent = {
     meta: {
       title: 'コネクタ — Nexow',
       description:
-        'Nexow のすべてのコネクタを閲覧 — 90 がライブ、155 がカタログに。ブローカー、取引所、DEX、予測市場、データプロバイダー、データベース、ソーシャルフィード。検索、フィルタ、接続。',
+        'Nexow のすべてのコネクタを閲覧 — 201 がライブ、201 がカタログに。ブローカー、取引所、DEX、予測市場、データプロバイダー、データベース、ソーシャルフィード。検索、フィルタ、接続。',
     },
     hero: {
       badge: 'コネクタ',
@@ -1234,6 +1234,12 @@ export const ja: SiteContent = {
       analytics: 'アナリティクス',
       observability: 'オブザーバビリティ',
       payments: '決済',
+      commerce: 'コマース',
+      travel: '旅行',
+      sports: 'スポーツ',
+      productivity: '生産性',
+      smart_home: 'スマートホーム',
+      custom_api: 'カスタム API',
     },
     assets: {
       equities: '株式',
@@ -1250,6 +1256,8 @@ export const ja: SiteContent = {
     comingSoon: '近日公開',
     comingSoonHint: 'このコネクタはアプリでまだ利用できません。',
     tradingBadge: '取引',
+    /** Card chip for connectors still in beta. */
+    beta: 'ベータ',
     connect: 'Nexowで接続',
     visitWebsite: 'ウェブサイトを見る',
     close: '閉じる',
@@ -1442,7 +1450,7 @@ export const ja: SiteContent = {
       {
         icon: 'plug',
         title: 'ライブデータをつなぐ',
-        body: 'マーケット、ウォレット、ソーシャル、データベースにまたがる 90 のコネクタを見る。',
+        body: 'マーケット、ウォレット、ソーシャル、データベースにまたがる 200+ のコネクタを見る。',
         href: '/connectors',
         cta: 'コネクタを見る',
       },

@@ -685,7 +685,7 @@ export const it: SiteContent = {
       title: 'Incluso in ogni piano',
       items: [
         'Schermate, workspace e widget illimitati',
-        '90 connettori di dati di mercato attivi',
+        '200+ connettori attivi',
         'Runtime dei widget in sandbox',
         'Copilot globale (in arrivo)',
         'Accesso a community e marketplace',
@@ -1183,7 +1183,7 @@ export const it: SiteContent = {
     meta: {
       title: 'Connettori — Nexow',
       description:
-        'Sfoglia ogni connettore Nexow — 90 attivi e 155 nel catalogo. Broker, exchange, DEX, prediction market, provider di dati, database e feed social. Cerca, filtra e connetti.',
+        'Sfoglia ogni connettore Nexow — 201 attivi e 201 nel catalogo. Broker, exchange, DEX, prediction market, provider di dati, database e feed social. Cerca, filtra e connetti.',
     },
     hero: {
       badge: 'Connettori',
@@ -1234,6 +1234,12 @@ export const it: SiteContent = {
       analytics: 'Analytics',
       observability: 'Observability',
       payments: 'Pagamenti',
+      commerce: 'Commercio',
+      travel: 'Viaggi',
+      sports: 'Sport',
+      productivity: 'Produttività',
+      smart_home: 'Casa intelligente',
+      custom_api: 'API personalizzata',
     },
     assets: {
       equities: 'Azioni',
@@ -1250,6 +1256,8 @@ export const it: SiteContent = {
     comingSoon: 'Prossimamente',
     comingSoonHint: 'Questo connettore non è ancora disponibile nell\'app.',
     tradingBadge: 'Trading',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'Connetti in Nexow',
     visitWebsite: 'Visita il sito',
     close: 'Chiudi',
@@ -1442,7 +1450,7 @@ export const it: SiteContent = {
       {
         icon: 'plug',
         title: 'Collega dati in tempo reale',
-        body: 'Sfoglia 90 connettori per mercati, wallet, social e database.',
+        body: 'Sfoglia 200+ connettori per mercati, wallet, social e database.',
         href: '/connectors',
         cta: 'Sfoglia i connettori',
       },
