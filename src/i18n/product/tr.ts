@@ -4,7 +4,7 @@ export const tr: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Başla',
-      badge: 'Yeni: Nexow sesi, bulut telefonlar ve backend’li widget’lar',
+      badge: 'Yeni: 200\'den fazla bağlantı — Stripe, Shopify, Bloomberg, Notion ve daha fazlası',
       title: 'Siz anlatın.\nNexow yapsın.',
       subtitle:
         'Tek cümleyle canlı widget’lar, eksiksiz paneller ve yapay zekâ ajanları; tarayıcıdan masaüstünüze ve telefonunuza kadar sizi takip eden bir kanvasta.',

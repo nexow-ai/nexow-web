@@ -4,7 +4,7 @@ export const zh: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: '开始',
-      badge: '新功能：Nexow 语音、云手机和带后端的组件',
+      badge: '新功能：200 多个连接器——Stripe、Shopify、Bloomberg、Notion 等',
       title: '描述它。\nNexow 来构建。',
       subtitle:
         '一句话，生成实时组件、完整仪表盘和 AI 智能体。画布随你从浏览器到桌面，再到手机。',

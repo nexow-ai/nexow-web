@@ -165,7 +165,7 @@ export const en: SiteContent = {
   landing: {
     hero: {
       rail: 'Start',
-      badge: 'New: Nexow voice, cloud phones and widgets with a backend',
+      badge: 'New: 200+ connectors — Stripe, Shopify, Bloomberg, Notion and more',
       title: 'Describe it.\nNexow builds it.',
       subtitle:
         'Live widgets, whole dashboards and AI agents from one sentence, on a canvas that follows you from the browser to your desktop and your phone.',
@@ -1269,7 +1269,7 @@ export const en: SiteContent = {
       title: 'Included in every plan',
       items: [
         'Unlimited screens, workspaces & widgets',
-        '90 live connectors',
+        '200+ live connectors',
         'Sandboxed widget runtime',
         'Cross-device cloud sync',
         'Reusable widget library',
@@ -1802,6 +1802,29 @@ export const en: SiteContent = {
       analytics: 'Analytics',
       observability: 'Observability',
       payments: 'Payments',
+      commerce: 'Commerce',
+      travel: 'Travel',
+      sports: 'Sports',
+      productivity: 'Productivity',
+      smart_home: 'Smart home',
+      custom_api: 'Custom API',
+      science: 'Science & nature',
+      health: 'Health & food',
+      entertainment: 'Entertainment',
+      culture: 'Books, art & images',
+      language: 'Language',
+      jobs: 'Jobs',
+      company: 'Company data',
+      developer: 'Developer & security',
+      accounting: 'Accounting',
+      crm: 'CRM & support',
+      marketing: 'Marketing & analytics',
+      content: 'Content & design',
+      communication: 'Communication',
+      projects: 'Projects & tasks',
+      hr: 'HR & recruiting',
+      cloud: 'Cloud & hosting',
+      ai_services: 'AI services',
     },
     assets: {
       equities: 'Equities',
@@ -1818,6 +1841,8 @@ export const en: SiteContent = {
     comingSoon: 'Coming soon',
     comingSoonHint: 'This connector isn’t available in the app yet.',
     tradingBadge: 'Trading',
+    /** Card chip for connectors still in beta. */
+    beta: 'Beta',
     connect: 'Connect in Nexow',
     visitWebsite: 'Visit website',
     close: 'Close',
@@ -1958,7 +1983,7 @@ export const en: SiteContent = {
       {
         icon: 'plug',
         title: 'Wire live data',
-        body: 'Browse 90 connectors across markets, wallets, socials and databases.',
+        body: 'Browse 200+ connectors across markets, wallets, socials and databases.',
         href: '/connectors',
         cta: 'Browse connectors',
       },
@@ -1983,11 +2008,11 @@ export const en: SiteContent = {
   },
   surfacePages: {
     web: {
-      summary: 'Prompt-to-widget builds, wires, 90+ connectors, Copilot and Nexow, bots, a marketplace and live collaboration.',
+      summary: 'Prompt-to-widget builds, wires, 200+ connectors, Copilot and Nexow, bots, a marketplace and live collaboration.',
       meta: {
         title: 'Nexow for web — Describe it, see it built, run it live',
         description:
-          'The full Nexow web app on a free-form canvas: prompt-to-widget builds, wires, 90+ connectors, Copilot and Nexow voice, bots, cloud machines, a marketplace and live collaboration.',
+          'The full Nexow web app on a free-form canvas: prompt-to-widget builds, wires, 200+ connectors, Copilot and Nexow voice, bots, cloud machines, a marketplace and live collaboration.',
       },
       hero: {
         badge: 'Web app',
@@ -2056,7 +2081,7 @@ export const en: SiteContent = {
           id: 'data',
           icon: 'plug',
           eyebrow: 'Feed it',
-          title: '90+ connectors, and data that works on day one',
+          title: '200+ connectors, and data that works on day one',
           body: 'Brokers, exchanges, prediction markets, wallets, databases and socials plug in with scoped credentials. Keyless open data means your first widgets show something real before you connect anything.',
           points: [
             'Scoped, least-privilege credentials per connector.',

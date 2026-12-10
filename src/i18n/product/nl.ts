@@ -4,7 +4,7 @@ export const nl: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Beginnen',
-      badge: 'Nieuw: Nexow met je stem, cloudtelefoons en widgets met een backend',
+      badge: 'Nieuw: meer dan 200 connectoren — Stripe, Shopify, Bloomberg, Notion en meer',
       title: 'Beschrijf het.\nNexow bouwt het.',
       subtitle:
         'Live widgets, complete dashboards en AI-agents uit één zin, op een canvas dat met je meegaat van de browser naar je desktop en je telefoon.',

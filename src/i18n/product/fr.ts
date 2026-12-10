@@ -4,7 +4,7 @@ export const fr: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Commencer',
-      badge: 'Nouveau : la voix de Nexow, des téléphones cloud et des widgets avec backend',
+      badge: 'Nouveau : plus de 200 connecteurs — Stripe, Shopify, Bloomberg, Notion et plus',
       title: 'Décrivez-le.\nNexow le construit.',
       subtitle:
         'Des widgets en direct, des dashboards complets et des agents IA à partir d’une seule phrase, sur un canvas qui vous suit du navigateur à votre ordinateur et à votre téléphone.',

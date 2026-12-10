@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Custom API">
+  <rect width="128" height="128" rx="24" fill="#334155"/>
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 36 28 64l20 28"/><path d="m80 36 20 28-20 28"/><path d="M70 32 58 96"/>
+  </g>
+</svg>
