@@ -6,8 +6,13 @@
  */
 import { CONNECTORS } from '../data/connectors';
 
-const mid = Math.ceil(CONNECTORS.length / 2);
-const rows = [CONNECTORS.slice(0, mid), CONNECTORS.slice(mid)];
+// The catalog has grown past 500 connectors; every tile is rendered twice for the
+// loop, so sample an even spread across the alphabet instead of all of them.
+const MARQUEE_MAX = 160;
+const step = Math.max(1, CONNECTORS.length / MARQUEE_MAX);
+const shown = Array.from({ length: Math.min(MARQUEE_MAX, CONNECTORS.length) }, (_, i) => CONNECTORS[Math.floor(i * step)]!);
+const mid = Math.ceil(shown.length / 2);
+const rows = [shown.slice(0, mid), shown.slice(mid)];
 interface Props {
   /** `light` uses gold-tinted borders for white page backgrounds. */
   tone?: 'dark' | 'light';

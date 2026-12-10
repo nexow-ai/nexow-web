@@ -4,7 +4,7 @@ export const ms: { landing: LandingCopy; features: FeaturesCopy } = {
   landing: {
     hero: {
       rail: 'Mula',
-      badge: 'Baharu: suara Nexow, telefon awan dan widget dengan backend sendiri',
+      badge: 'Baharu: lebih 200 penyambung — Stripe, Shopify, Bloomberg, Notion dan banyak lagi',
       title: 'Terangkan.\nNexow membinanya.',
       subtitle:
         'Widget langsung, papan pemuka penuh dan ejen AI daripada satu ayat, pada kanvas yang mengikut anda dari pelayar ke desktop dan telefon anda.',
