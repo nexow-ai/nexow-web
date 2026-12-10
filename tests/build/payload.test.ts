@@ -87,10 +87,14 @@ describe.skipIf(!built)('shipped payload', () => {
     /* The home pages used to be the big ones — past 1 MB, most of it the
        forty-nine hidden SVG dashboards the world field rasterised into its
        atlas. With the atlas gone the home page is ~530 KB and the biggest
-       page is a connectors catalogue at ~615 KB. 1060 → 650 holds that. */
+       page was a connectors catalogue at ~615 KB, so the cap went 1060 → 650.
+       Raised 2026-12-10: the catalogue grew from 201 to 565 connectors (364
+       official API connectors), each a server-rendered card plus its catalog
+       and ItemList entry. The biggest page (el/connectors) is now ~1175 KB,
+       ~133 KB gzip. 650 → 1300 holds that with room for a few more. */
     const pages = walk(DIST).filter((f) => f.endsWith('.html'));
     const oversized = pages
-      .filter((f) => fs.statSync(f).size > 650 * 1024)
+      .filter((f) => fs.statSync(f).size > 1300 * 1024)
       .map((f) => `${path.relative(DIST, f)} (${kb(fs.statSync(f).size)} KB)`);
     expect(oversized).toEqual([]);
   });
